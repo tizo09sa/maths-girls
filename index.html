@@ -30,32 +30,32 @@ const YEARS = [
     ["Lines, angles, constructions","Angle facts, compass and protractor"],["Triangles and quadrilaterals","Angle sums and properties"],
     ["Perimeter and area","Rectangles, triangles, circles"],["Statistics 1","Charts, mean, median, mode, range"],
     ["Probability 1","Probability scale, simple experiments"],["Coordinate plane","Plotting points in four quadrants"]]},
-  {id:"year-3", tab:"2nd and 3rd year", title:"Second and third year", sub:"The Junior Cert course, chapter by chapter in the same order as the Text & Tests 2 Higher Level book. Chapters with a video and 8 step-by-step questions are ready now; the rest are on the way.", feature:"quadratics-q1",
+  {id:"year-3", tab:"2nd and 3rd year", title:"Second and third year", sub:"The Junior Cert course, chapter by chapter in the same order as the Text & Tests 2 Higher Level book. Every chapter has 8 step-by-step questions, from easy to exam style. Nine also have a narrated video.", feature:"quadratics-q1",
     topics:[
-    ["Algebra 1","Chapter 1 · Simplifying, brackets, evaluating, linear equations, algebraic division, inequalities"],
-    ["Factors","Chapter 2 · Common factors, grouping, difference of two squares, quadratics, algebraic fractions"],
-    ["Sets","Chapter 3 · Set difference, Venn diagrams with three sets, problems"],
+    ["Algebra 1","Chapter 1 · Simplifying, brackets, evaluating, linear equations, algebraic division, inequalities","questions/algebra1.html"],
+    ["Factors","Chapter 2 · Common factors, grouping, difference of two squares, quadratics, algebraic fractions","questions/factors.html"],
+    ["Sets","Chapter 3 · Set difference, Venn diagrams with three sets, problems","questions/sets.html"],
     ["Applied Arithmetic","Chapter 4 · VAT, profit and loss, household bills, income tax, currency, compound interest","questions/arithmetic.html","arithmetic-q7"],
-    ["Statistics 1: Collecting Data","Chapter 5 · Statistical questions, sampling"],
-    ["Perimeter, Area, Volume","Chapter 6 · Parallelogram, circles, rectangular solids, prisms, scale drawing"],
+    ["Statistics 1: Collecting Data","Chapter 5 · Statistical questions, sampling","questions/stats1.html"],
+    ["Perimeter, Area, Volume","Chapter 6 · Parallelogram, circles, rectangular solids, prisms, scale drawing","questions/area.html"],
     ["Statistics 2: Averages and Variability","Chapter 7 · Summary statistics, mean, which average, frequency tables, range","questions/stats.html","stats-q5"],
-    ["Geometry 1: Triangles, Quadrilaterals, Theorems","Chapter 8 · Angles, quadrilaterals, congruent triangles, Pythagoras, proofs of theorems 1, 2, 3, 5, 10, 13, 15"],
+    ["Geometry 1: Triangles, Quadrilaterals, Theorems","Chapter 8 · Angles, quadrilaterals, congruent triangles, Pythagoras, proofs of theorems 1, 2, 3, 5, 10, 13, 15","questions/geometry1.html"],
     ["Probability","Chapter 9 · Outcomes, probability scale, sample spaces, experiments, Venn and tree diagrams","questions/prob.html","prob-q7"],
-    ["Simultaneous Equations","Chapter 10 · Solving by algebra and by graph"],
+    ["Simultaneous Equations","Chapter 10 · Solving by algebra and by graph","questions/simultaneous.html"],
     ["Coordinate Geometry: the Line","Chapter 11 · Distance, midpoint, slope, y = mx + c, parallel and perpendicular, intersection, rates of change","questions/coord.html","coord-q7"],
-    ["Ratio, Time, Speed","Chapter 12 · Ratio and proportion, timetables, speed, distance, time"],
-    ["Statistics 3: Presenting Data","Chapter 13 · Line plots, bar and pie charts, histograms, stem and leaf, misleading graphs"],
-    ["Indices, Standard Form, Surds","Chapter 14 · Laws of indices, fractional indices, surds, standard form, significant figures"],
+    ["Ratio, Time, Speed","Chapter 12 · Ratio and proportion, timetables, speed, distance, time","questions/ratio.html"],
+    ["Statistics 3: Presenting Data","Chapter 13 · Line plots, bar and pie charts, histograms, stem and leaf, misleading graphs","questions/stats3.html"],
+    ["Indices, Standard Form, Surds","Chapter 14 · Laws of indices, fractional indices, surds, standard form, significant figures","questions/indices.html"],
     ["Quadratic Equations","Chapter 15 · Factors, the quadratic formula, problems, forming from roots","questions/quadratics.html","quadratics-q1"],
     ["Geometry 2: Similar Triangles, Circles, Theorems","Chapter 16 · Similar triangles, transversals, angles and circles, proofs of theorems 4, 6, 9, 14, 19","questions/geometry.html","geometry-q7"],
-    ["Cylinder, Sphere","Chapter 17 · Cylinder, sphere and hemisphere, rates of flow"],
-    ["Patterns and Sequences","Chapter 18 · Repeating patterns, linear sequences, nth term, quadratic sequences, graphs"],
-    ["Functions","Chapter 19 · Mapping diagrams, function notation, finding coefficients"],
-    ["Drawing and Interpreting Real-life Graphs","Chapter 20 · Distance-time graphs, direct proportion, real-life graphs"],
+    ["Cylinder, Sphere","Chapter 17 · Cylinder, sphere and hemisphere, rates of flow","questions/cylinder.html"],
+    ["Patterns and Sequences","Chapter 18 · Repeating patterns, linear sequences, nth term, quadratic sequences, graphs","questions/sequences.html"],
+    ["Functions","Chapter 19 · Mapping diagrams, function notation, finding coefficients","questions/functions19.html"],
+    ["Drawing and Interpreting Real-life Graphs","Chapter 20 · Distance-time graphs, direct proportion, real-life graphs","questions/graphs.html"],
     ["Algebra 2","Chapter 21 · Algebraic fractions, equations with fractions, rearranging and writing formulae","questions/fractions.html","fractions-q4"],
     ["Trigonometry","Chapter 22 · Pythagoras, sin cos tan, calculator, right-angled triangles, problems","questions/trig.html","trig-q6"],
     ["Graphing Functions","Chapter 23 · Linear, quadratic and exponential graphs, real-life problems","questions/functions.html","functions-q7"],
-    ["Geometry 3: Transformations, Constructions","Chapter 24 · Translations, symmetry, rotation, constructions"],
+    ["Geometry 3: Transformations, Constructions","Chapter 24 · Translations, symmetry, rotation, constructions","questions/transformations.html"],
     ["CBA 1 and CBA 2","Mathematical and statistical investigations"],
     ["Revision and past papers","Mixed questions for June"]]},
   {id:"ty", tab:"Transition Year", title:"Transition Year", sub:"Eight bridge units that close the gap between Junior Cert and Leaving Cert maths.", topics:[
@@ -106,7 +106,7 @@ function render(){
     const [name, note, doc, vid, label] = t;
     let links = "";
     if (vid) links += `<a class="pill v" href="#${y.id}/${vid}"${vid === pick ? ' aria-current="true"' : ""}>${vid === pick ? "Playing" : "Video"}</a>`;
-    links += doc ? `<a class="pill q" href="${D + doc}">${label || "Questions"}</a>` : `<span class="pill soon">Coming soon</span>`;
+    links += doc ? `<a class="pill q" href="${doc}">${label || "Questions"}</a>` : `<span class="pill soon">Coming soon</span>`;
     return `<div class="row"><span class="num">${String(i+1).padStart(2,"0")}</span><div class="t"><b>${esc(name)}</b><small>${esc(note)}</small></div><div class="links">${links}</div></div>`;
   }).join("") + `</div>`;
   view.innerHTML = h;
