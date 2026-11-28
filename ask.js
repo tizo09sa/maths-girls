@@ -1,7 +1,7 @@
 // "Ask a question" box. The question goes to the family's Formspree form, which emails it on.
 // No names or personal details are collected. Set FORM to the Formspree link to switch it on.
 (function () {
-  var FORM = ''; // e.g. https://formspree.io/f/abcd1234
+  var FORM = 'https://formspree.io/f/xljbklze';
   if (!FORM) return;
   var css = '.askfab{position:fixed;right:16px;bottom:16px;z-index:50;background:#b0306a;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 16px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}' +
     '.askp{position:fixed;right:16px;bottom:72px;z-index:51;width:min(380px,calc(100vw - 32px));background:#fff;color:#1f2a6b;border:2px solid #e58ab0;border-radius:16px;padding:14px 16px;box-shadow:0 8px 28px rgba(0,0,0,.2);font:16px system-ui,sans-serif;display:none}' +
