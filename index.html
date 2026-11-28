@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maths Girls</title>
+<meta name="description" content="Free step-by-step maths for Irish secondary school, 1st year to 6th year, with narrated videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head><body>
+
+
+<div class="wrap">
+  <header>
+    <h1>Maths <span>Girls</span></h1>
+    <p class="tag">Irish secondary school maths, 1st year to 6th year</p>
+  </header>
+  <nav id="years" aria-label="School year"></nav>
+  <main id="view"></main>
+  <p class="note">Topic order follows a common school plan, not a fixed rule, so a class may do things in a different order. <b>HL</b> marks Higher level only.</p>
+</div>
+
+<script>
+const D = "";
+const YEARS = [
+  {id:"year-1", tab:"1st year", title:"First year", sub:"Building number sense and the language of algebra and geometry.", topics:[
+    ["Sets","Venn diagrams, union, intersection"],["Natural numbers and integers","BIMDAS, factors, primes, HCF and LCM"],
+    ["Fractions, decimals, percentages","Converting and calculating"],["Patterns","Spotting and describing patterns"],
+    ["Introduction to algebra","Simplifying, substituting, expanding"],["Linear equations","One-step and two-step equations"],
+    ["Lines, angles, constructions","Angle facts, compass and protractor"],["Triangles and quadrilaterals","Angle sums and properties"],
+    ["Perimeter and area","Rectangles, triangles, circles"],["Statistics 1","Charts, mean, median, mode, range"],
+    ["Probability 1","Probability scale, simple experiments"],["Coordinate plane","Plotting points in four quadrants"]]},
+  {id:"year-2", tab:"2nd year", title:"Second year", sub:"Deeper algebra, money maths, coordinate geometry and CBA 1.", topics:[
+    ["Indices and roots","Rules of indices, scientific notation"],["Applied arithmetic","Ratio, VAT, bills, profit and loss"],
+    ["Algebra 2","Factorising: common factor, grouping, difference of two squares"],["Equations 2","Fractions, simultaneous equations, inequalities"],
+    ["Functions and graphs","Linear graphs and real-life graphs"],["Coordinate geometry","Distance, midpoint, slope, y = mx + c"],
+    ["Pythagoras' theorem","Finding a missing side"],["Area and volume","Circles, nets, prisms, cylinders"],
+    ["Transformations","Translations, symmetry, rotations"],["Statistics 2","Stem and leaf, histograms"],
+    ["Probability 2","Two-way tables, sample spaces"],["CBA 1: Mathematical Investigation","Classroom project"]]},
+  {id:"year-3", tab:"3rd year", title:"Third year", sub:"The Junior Cert year. Nine topics have a narrated video and 8 step-by-step questions each, from easy to exam style.", feature:"quadratics-q1",
+    topics:[
+    ["Quadratic equations","Factorising, the formula (HL)","questions/quadratics.html","quadratics-q1"],
+    ["Algebraic fractions and changing the subject","Common denominators, rearranging","questions/fractions.html","fractions-q4"],
+    ["Functions and graphs","Roots, turning points, exponential (HL)","questions/functions.html","functions-q7"],
+    ["Trigonometry","SOH CAH TOA, elevation and depression","questions/trig.html","trig-q6"],
+    ["Geometry theorems","Angle rules, similar triangles, proof (HL)","questions/geometry.html","geometry-q7"],
+    ["Coordinate geometry","Lines, parallel and perpendicular","questions/coord.html","coord-q7"],
+    ["Applied arithmetic","Speed, currency, tax, depreciation (HL)","questions/arithmetic.html","arithmetic-q7"],
+    ["Statistics","Averages, bias, comparing data, CBA 2","questions/stats.html","stats-q5"],
+    ["Probability","Sample spaces, two dice, combined events","questions/prob.html","prob-q7"],
+    ["Revision and past papers","Mixed questions for June"]]},
+  {id:"ty", tab:"Transition Year", title:"Transition Year", sub:"Eight bridge units that close the gap between Junior Cert and Leaving Cert maths.", topics:[
+    ["Bridge units","Planned in the Leaving Cert topic map","",0,"Topic map"]]},
+  {id:"year-5", tab:"5th year", title:"Fifth year", sub:"Leaving Cert maths, first year of two. Paper 1 and Paper 2 topics.", topics:[
+    ["Algebra: expressions, factorising, equations","Paper 1"],["Algebra: simultaneous equations and cubics","Paper 1"],
+    ["Inequalities","Paper 1"],["Coordinate geometry of the line","Paper 2"],["Indices, logs and surds","Paper 1"],
+    ["Complex numbers: basics and Argand diagram","Paper 1"],["Trigonometry: sine and cosine rules, sectors","Paper 2"],
+    ["Counting and probability","Paper 2"],["Arithmetic and financial maths","Paper 1"],
+    ["Synthetic geometry: theorems, constructions, proofs","Paper 2"],["Sequences and series","Paper 1"],["Functions and graphs","Paper 1"]]},
+  {id:"year-6", tab:"6th year", title:"Sixth year", sub:"Leaving Cert maths, the exam year.", topics:[
+    ["Differential calculus: first principles and rules","Paper 1"],["Differential calculus: max/min and rates","Paper 1"],
+    ["Coordinate geometry of the circle","Paper 2"],["Statistics: data, measures, correlation","Paper 2"],
+    ["Trigonometry: radians, graphs, identities","Paper 2 · HL"],["Complex numbers: polar form and De Moivre","Paper 1 · HL"],
+    ["Proof by induction","Paper 1 · HL"],["Integral calculus","Paper 1 · HL"],
+    ["Normal distribution and hypothesis tests","Paper 2 · HL"],["Exam technique: Paper 1 walkthrough","Paper 1"],["Exam technique: Paper 2 walkthrough","Paper 2"]]},
+];
+
+const VIDEOS = {
+  "quadratics-q1":{name:"Quadratic equations",q:"Solve x² + 5x + 6 = 0",len:"about 1½ minutes",try:"Solve x² + x − 12 = 0",answer:"(x + 4)(x − 3) = 0, so x = −4 or x = 3"},
+  "fractions-q4":{name:"Algebraic fractions",q:"Solve (x + 1)/2 + (x − 2)/3 = 4",len:"about 1¼ minutes",try:"Make h the subject of A = ½bh",answer:"Multiply by 2: 2A = bh, so h = 2A ÷ b"},
+  "functions-q7":{name:"Functions and graphs",q:"Phone plan: €10 a month + 5c per text. How many texts cost €25?",len:"about 1 minute",try:"Find the roots of x² − 5x + 6",answer:"(x − 2)(x − 3) = 0, so x = 2 or x = 3"},
+  "trig-q6":{name:"Trigonometry",q:"Stand 20 m from a tree. The angle of elevation is 35°. How tall is the tree?",len:"about 1 minute",try:"A 5 m ladder makes 70° with the ground. How high does it reach?",answer:"sin 70° = h ÷ 5, so h = 5 × sin 70° ≈ 4.7 m"},
+  "geometry-q7":{name:"Similar triangles",q:"ABC and DEF are similar. AB = 4, BC = 6, DE = 10. Find EF.",len:"about 1 minute",try:"A triangle has angles x, 2x and 3x. Find x.",answer:"x + 2x + 3x = 180, so 6x = 180 and x = 30°"},
+  "coord-q7":{name:"Coordinate geometry",q:"Where do y = 2x + 1 and y = −x + 7 meet?",len:"about 1 minute",try:"Find the slope of the line through (0, 0) and (4, 2)",answer:"Slope = rise ÷ run = (2 − 0) ÷ (4 − 0) = ½"},
+  "arithmetic-q7":{name:"Income tax",q:"Pay €40,000. 20% on the first €35,000, 40% on the rest. Credits €3,750. Find the tax.",len:"about 1¼ minutes",try:"€1 = £0.85. Change £170 into euro.",answer:"170 ÷ 0.85 = €200"},
+  "stats-q5":{name:"Statistics",q:"Goals in 15 games: 0 goals ×4, 1 ×6, 2 ×3, 3 ×2. Find the mean.",len:"about 1 minute",try:"Find the mean of 10, 20 and 30",answer:"(10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20"},
+  "prob-q7":{name:"Probability",q:"Two dice are rolled and added. Find P(total = 7).",len:"about 1 minute",try:"A letter is picked from MATHS. Find P(vowel).",answer:"Only A is a vowel, so P = 1/5"}
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nav = document.getElementById("years"), view = document.getElementById("view");
+nav.innerHTML = YEARS.map(y => `<a href="#${y.id}">${y.tab}</a>`).join("");
+
+function render(){
+  const y = YEARS.find(y => "#" + y.id === location.hash.split("/")[0]) || YEARS[2];
+  nav.querySelectorAll("a").forEach(a => { if (a.getAttribute("href") === "#" + y.id) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  const ready = y.topics.filter(t => t[2]).length;
+  let h = `<div class="yearhead"><h2>${y.title}</h2></div><p class="sub">${esc(y.sub)}</p>`;
+  const pick = (location.hash.split("/")[1]) || y.feature;
+  const f = VIDEOS[pick];
+  if (f && y.topics.some(t => t[3] === pick)){
+    h += `<section class="feature" id="player" aria-label="Video"><video controls preload="metadata" playsinline poster="videos/${pick}.jpg" src="videos/${pick}.mp4"></video>
+      <div class="cap"><b>${esc(f.name)}</b><span class="tag">${esc(f.len)}</span></div>
+      <p style="margin:0;padding:0 18px 10px">${esc(f.q)}</p>
+      <details class="try"><summary>Your turn: ${esc(f.try)}</summary><p style="margin:8px 0 0">${esc(f.answer)}</p></details></section>`; }
+  h += `<div class="list">` + y.topics.map((t,i) => {
+    const [name, note, doc, vid, label] = t;
+    let links = "";
+    if (vid) links += `<a class="pill v" href="#${y.id}/${vid}"${vid === pick ? ' aria-current="true"' : ""}>${vid === pick ? "Playing" : "Video"}</a>`;
+    links += doc ? `<a class="pill q" href="${D + doc}">${label || "Questions"}</a>` : `<span class="pill soon">Coming soon</span>`;
+    return `<div class="row"><span class="num">${String(i+1).padStart(2,"0")}</span><div class="t"><b>${esc(name)}</b><small>${esc(note)}</small></div><div class="links">${links}</div></div>`;
+  }).join("") + `</div>`;
+  view.innerHTML = h;
+}
+addEventListener("hashchange", () => { render(); if (location.hash.includes("/")) document.getElementById("player")?.scrollIntoView({behavior:"smooth"}); });
+render();
+</script>
+
+</body></html>
