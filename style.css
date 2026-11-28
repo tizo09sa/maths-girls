@@ -65,7 +65,7 @@ article .copybook .wl{text-align:right;white-space:nowrap}
 article .copybook .we{text-align:center}
 article .copybook .wv{white-space:nowrap}
 article .copybook .wf{grid-column:1 / 4;white-space:nowrap}
-article .copybook .wn{font-size:16px;color:#c2417a;padding-left:16px}
+article .copybook .wn{font-size:16px;color:#c2417a;padding-left:16px;white-space:nowrap}
 article .copybook .fin .wv,article .copybook .fin .wf{justify-self:start}
 article .copybook .fin .wv,article .copybook .fin .wf{border:2px solid #1f2a6b;border-radius:6px;padding:0 8px;line-height:32px}
 @media (prefers-color-scheme:dark){article .copybook{filter:none}}
