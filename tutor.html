@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maths tutor · Maths Girls</title>
+<meta name="description" content="Talk a maths question through with a friendly voice tutor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head><body>
+<div class="wrap"><a class="back" href="./">← Maths Girls</a><article>
+<h1>Talk to the maths tutor 🎙️</h1>
+<p>Stuck on a question? Talk it through with Seán, a friendly voice tutor. He explains one small step at a time and checks you follow before moving on. You can talk out loud or type.</p>
+<ul><li>Say which topic or question you're on, and what part you don't get.</li><li>Have your copy and a pen ready so you can write the steps as you go.</li><li>Please don't say your name, your school or any personal details.</li><li>Each chat can last up to 10 minutes, and there are a few chats each day.</li></ul>
+<div id="gate" class="formula" style="display:block;max-width:420px">
+<p style="margin:0 0 8px"><b>Enter the family code to start</b></p>
+<form id="gf"><input id="gc" type="password" autocomplete="off" style="font:16px system-ui;padding:8px;border:1px solid #ccc;border-radius:8px;width:60%"> <button style="font:600 15px system-ui;padding:8px 14px;border:0;border-radius:999px;background:#b0306a;color:#fff">Start</button></form>
+<p id="gm" style="margin:6px 0 0;color:#b0306a"></p></div>
+<div id="tut"></div>
+<p style="font-size:14px;color:#6b6478">The tutor can make mistakes, so check its answers with the worked solutions on this site. Chats are kept by ElevenLabs for 30 days.</p>
+</article></div>
+<script>
+(function(){var H='e59ac83840294e82ac6c11c2ad9d6499e38d6f03d0ee412b59581e4c4e3b2a4d';
+function go(){document.getElementById('gate').style.display='none';var t=document.getElementById('tut');
+t.innerHTML='<elevenlabs-convai agent-id="agent_5301m8hj8288f59t2hsd8m7wrq0t" variant="expanded"></elevenlabs-convai>';
+var s=document.createElement('script');s.src='https://unpkg.com/@elevenlabs/convai-widget-embed@0.25.1';s.async=true;document.body.appendChild(s);}
+try{if(localStorage.getItem('mgcode')===H){go();return}}catch(e){}
+document.getElementById('gf').onsubmit=function(e){e.preventDefault();var v=document.getElementById('gc').value.trim().toLowerCase();
+crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(b){var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');
+if(h===H){try{localStorage.setItem('mgcode',H)}catch(e){}go()}else{document.getElementById('gm').textContent='That code is not right. Ask at home for the family code.'}})};})();
+</script>
+
+<script src="ask.js" defer></script>
+</body></html>
