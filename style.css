@@ -69,4 +69,12 @@ article .copybook .wn{font-size:16px;color:#c2417a;padding-left:16px;white-space
 article .copybook .fin .wv,article .copybook .fin .wf{justify-self:start}
 article .copybook .fin .wv,article .copybook .fin .wf{border:2px solid #1f2a6b;border-radius:6px;padding:0 8px;line-height:32px}
 @media (prefers-color-scheme:dark){article .copybook{filter:none}}
+.rhymes{background:#fff0f6;border:2px dashed #e58ab0;border-radius:14px;padding:6px 16px 10px;margin:16px 0}
+.rhymes h2,.rhymes h3{margin:8px 0 4px;border:0;padding:0;font-size:20px;color:#b0306a}
+.rhymes .rh{padding:6px 0;border-top:1px solid #f6c9dc}.rhymes .rh:first-of-type{border-top:0}
+.rhymes .rl{font-family:"Patrick Hand","Comic Sans MS",cursive;font-size:23px;line-height:1.3;color:#1f2a6b;margin:4px 0}
+.rhymes .rx{font-size:14px;color:#6b5a66;margin:2px 0 4px}
+.rhymes .rx::before{content:"e.g. ";font-weight:600}
+article h3 a{color:var(--accent);text-decoration:none}
+.rlink{display:inline-block;margin-top:6px;background:#fff0f6;color:#b0306a;border:1px solid #e58ab0;border-radius:999px;padding:4px 12px;font-weight:600;text-decoration:none}
 article video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;margin:8px 0 4px}
