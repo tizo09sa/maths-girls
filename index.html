@@ -173,15 +173,15 @@ const VIDEOS = {
   "lc-normal-q4":{name: "The normal distribution", q: "Using Q1, find the percentage of people taller than 172 cm.", len: "under 1 minute", try: "Find P(z > 2) from the tables", answer: "1 − 0.9772 = 0.0228"},
   "lc-paper1-q4":{name: "Paper 1 walkthrough", q: "Solve x + y = 7 and xy = 12.", len: "under 1 minute", try: "Solve 3ˣ = 81", answer: "81 = 3⁴, so x = 4"},
   "lc-paper2-q2":{name: "Paper 2 walkthrough", q: "A bag has 4 red and 6 green sweets. Two are taken without replacement. Find P(both red).", len: "under 1 minute", try: "Find the midpoint of (−4, 2) and (6, 8)", answer: "(1, 5)"},
-  "quadratics-q1":{name:"Quadratic equations",q:"Solve x² + 5x + 6 = 0",len:"about 1½ minutes",try:"Solve x² + x − 12 = 0",answer:"(x + 4)(x − 3) = 0, so x = −4 or x = 3"},
-  "fractions-q4":{name:"Algebraic fractions",q:"Solve (x + 1)/2 + (x − 2)/3 = 4",len:"about 1¼ minutes",try:"Make h the subject of A = ½bh",answer:"Multiply by 2: 2A = bh, so h = 2A ÷ b"},
-  "functions-q7":{name:"Functions and graphs",q:"Phone plan: €10 a month + 5c per text. How many texts cost €25?",len:"about 1 minute",try:"Find the roots of x² − 5x + 6",answer:"(x − 2)(x − 3) = 0, so x = 2 or x = 3"},
-  "trig-q6":{name:"Trigonometry",q:"Stand 20 m from a tree. The angle of elevation is 35°. How tall is the tree?",len:"about 1 minute",try:"A 5 m ladder makes 70° with the ground. How high does it reach?",answer:"sin 70° = h ÷ 5, so h = 5 × sin 70° ≈ 4.7 m"},
-  "geometry-q7":{name:"Similar triangles",q:"ABC and DEF are similar. AB = 4, BC = 6, DE = 10. Find EF.",len:"about 1 minute",try:"A triangle has angles x, 2x and 3x. Find x.",answer:"x + 2x + 3x = 180, so 6x = 180 and x = 30°"},
-  "coord-q7":{name:"Coordinate geometry",q:"Where do y = 2x + 1 and y = −x + 7 meet?",len:"about 1 minute",try:"Find the slope of the line through (0, 0) and (4, 2)",answer:"Slope = rise ÷ run = (2 − 0) ÷ (4 − 0) = ½"},
+  "quadratics-q1":{name:"Quadratic equations",q:"Solve x² + 5x + 6 = 0",len:"under 1 minute",try:"Solve x² + x − 12 = 0",answer:"(x + 4)(x − 3) = 0, so x = −4 or x = 3"},
+  "fractions-q4":{name:"Algebraic fractions",q:"Solve (x + 1)/2 + (x − 2)/3 = 4",len:"about 1 minute",try:"Make h the subject of A = ½bh",answer:"Multiply by 2: 2A = bh, so h = 2A ÷ b"},
+  "functions-q7":{name:"Functions and graphs",q:"Phone plan: €10 a month + 5c per text. How many texts cost €25?",len:"under 1 minute",try:"Find the roots of x² − 5x + 6",answer:"(x − 2)(x − 3) = 0, so x = 2 or x = 3"},
+  "trig-q6":{name:"Trigonometry",q:"Stand 20 m from a tree. The angle of elevation is 35°. How tall is the tree?",len:"under 1 minute",try:"A 5 m ladder makes 70° with the ground. How high does it reach?",answer:"sin 70° = h ÷ 5, so h = 5 × sin 70° ≈ 4.7 m"},
+  "geometry-q7":{name:"Similar triangles",q:"ABC and DEF are similar. AB = 4, BC = 6, DE = 10. Find EF.",len:"under 1 minute",try:"A triangle has angles x, 2x and 3x. Find x.",answer:"x + 2x + 3x = 180, so 6x = 180 and x = 30°"},
+  "coord-q7":{name:"Coordinate geometry",q:"Where do y = 2x + 1 and y = −x + 7 meet?",len:"under 1 minute",try:"Find the slope of the line through (0, 0) and (4, 2)",answer:"Slope = rise ÷ run = (2 − 0) ÷ (4 − 0) = ½"},
   "arithmetic-q7":{name:"Income tax",q:"Pay €40,000. 20% on the first €35,000, 40% on the rest. Credits €3,750. Find the tax.",len:"about 1¼ minutes",try:"€1 = £0.85. Change £170 into euro.",answer:"170 ÷ 0.85 = €200"},
-  "stats-q5":{name:"Statistics",q:"Goals in 15 games: 0 goals ×4, 1 ×6, 2 ×3, 3 ×2. Find the mean.",len:"about 1 minute",try:"Find the mean of 10, 20 and 30",answer:"(10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20"},
-  "prob-q7":{name:"Probability",q:"Two dice are rolled and added. Find P(total = 7).",len:"about 1 minute",try:"A letter is picked from MATHS. Find P(vowel).",answer:"Only A is a vowel, so P = 1/5"}
+  "stats-q5":{name:"Statistics",q:"Goals in 15 games: 0 goals ×4, 1 ×6, 2 ×3, 3 ×2. Find the mean.",len:"under 1 minute",try:"Find the mean of 10, 20 and 30",answer:"(10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20"},
+  "prob-q7":{name:"Probability",q:"Two dice are rolled and added. Find P(total = 7).",len:"under 1 minute",try:"A letter is picked from MATHS. Find P(vowel).",answer:"Only A is a vowel, so P = 1/5"}
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const nav = document.getElementById("years"), view = document.getElementById("view");
