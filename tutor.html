@@ -12,18 +12,40 @@
 <div class="wrap"><a class="back" href="./">← Maths Girls</a><article>
 <h1>Talk to the maths tutor 🎙️</h1>
 <p>Stuck on a question? Talk it through with Seán, a friendly voice tutor. He explains one small step at a time and checks you follow before moving on. You can talk out loud or type.</p>
-<ul><li>Say which topic or question you're on, and what part you don't get.</li><li>Have your copy and a pen ready so you can write the steps as you go.</li><li>Please don't say your name, your school or any personal details.</li><li>Each chat can last up to 10 minutes, and there are a few chats each day.</li></ul>
+<ul><li>Say which topic or question you're on, and what part you don't get.</li><li>Seán writes his working on the board below as he talks. Copy it into your copy as you go.</li><li>Please don't say your name, your school or any personal details.</li><li>Each chat can last up to 10 minutes, and there are a few chats each day.</li></ul>
 <div id="gate" class="formula" style="display:block;max-width:420px">
 <p style="margin:0 0 8px"><b>Enter the family code to start</b></p>
 <form id="gf"><input id="gc" type="password" autocomplete="off" style="font:16px system-ui;padding:8px;border:1px solid #ccc;border-radius:8px;width:60%"> <button style="font:600 15px system-ui;padding:8px 14px;border:0;border-radius:999px;background:#b0306a;color:#fff">Start</button></form>
 <p id="gm" style="margin:6px 0 0;color:#b0306a"></p></div>
+<section id="board" class="board" hidden><div class="bhead"><b>📋 Seán's board</b><button type="button" id="bclear">Clear</button></div><div id="bbody" class="copybook bcb"><p class="bempty">Seán writes the working here as he explains it.</p></div></section>
+<style>.board{margin:14px 0 18px;border:2px solid #e58ab0;border-radius:14px;background:#fff;overflow:hidden;max-width:680px}
+.bhead{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#fff0f6;color:#b0306a}
+.bhead button{border:1px solid #e58ab0;background:#fff;color:#b0306a;border-radius:999px;padding:3px 12px;font:600 14px system-ui;cursor:pointer}
+article .bcb{display:block;margin:0;border:0;border-radius:0;max-width:none;min-height:200px;max-height:60vh;overflow-y:auto;padding:0 14px 40px 58px}
+.bcb .bt{font-weight:700;color:#b0306a;line-height:40px;white-space:normal}
+.bcb .bl{line-height:40px;white-space:pre-wrap}
+.bcb .bn{font-size:17px;color:#c2417a;line-height:40px}
+.bcb .bf{display:inline-block;border:2px solid #1f2a6b;border-radius:6px;padding:0 8px;line-height:32px}
+.bcb .bempty{color:#8a8296;font-size:18px;line-height:40px;margin:0}
+.bcb .bnew{animation:bin .5s ease}@keyframes bin{from{opacity:0;transform:translateY(6px)}to{opacity:1}}</style>
 <div id="tut"></div>
 <p style="font-size:14px;color:#6b6478">The tutor can make mistakes, so check its answers with the worked solutions on this site. Chats are kept by ElevenLabs for 30 days.</p>
 </article></div>
 <script>
 (function(){var H='e59ac83840294e82ac6c11c2ad9d6499e38d6f03d0ee412b59581e4c4e3b2a4d';
-function go(){document.getElementById('gate').style.display='none';var t=document.getElementById('tut');
+var bb=document.getElementById('bbody');
+function esc(x){return String(x==null?'':x).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function add(cls,txt){var d=document.createElement('div');d.className=cls+' bnew';d.innerHTML=txt;bb.appendChild(d);bb.scrollTop=bb.scrollHeight;}
+function show(p){p=p||{};var e=bb.querySelector('.bempty');if(e)e.remove();
+if(p.title){bb.innerHTML='';add('bt',esc(p.title));}
+var ls=p.lines||[];if(typeof ls==='string')ls=[ls];
+ls.forEach(function(l,i){var fin=p.final&&i===ls.length-1;add('bl',fin?'<span class="bf">'+esc(l)+'</span>':esc(l));});
+if(p.note)add('bn','✏️ '+esc(p.note));
+document.getElementById('board').scrollIntoView({block:'nearest',behavior:'smooth'});return 'shown';}
+document.getElementById('bclear').onclick=function(){bb.innerHTML='<p class="bempty">Seán writes the working here as he explains it.</p>'};
+function go(){document.getElementById('gate').style.display='none';document.getElementById('board').hidden=false;var t=document.getElementById('tut');
 t.innerHTML='<elevenlabs-convai agent-id="agent_5301m8hj8288f59t2hsd8m7wrq0t" variant="expanded"></elevenlabs-convai>';
+t.firstChild.addEventListener('elevenlabs-convai:call',function(ev){ev.detail.config.clientTools={show_working:show};});
 var s=document.createElement('script');s.src='https://unpkg.com/@elevenlabs/convai-widget-embed@0.25.1';s.async=true;document.body.appendChild(s);}
 try{if(localStorage.getItem('mgcode')===H){go();return}}catch(e){}
 document.getElementById('gf').onsubmit=function(e){e.preventDefault();var v=document.getElementById('gc').value.trim().toLowerCase();
