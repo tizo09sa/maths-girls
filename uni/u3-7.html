@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.7 Indeterminate Forms and l&#x27;Hospital&#x27;s Rule: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="3.7 Indeterminate Forms and l&#x27;Hospital&#x27;s Rule worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>3.7 Indeterminate Forms and l&#x27;Hospital&#x27;s Rule: step-by-step questions</h1>
+<p>Chapter 3, Inverse Functions. When a limit gives \(\frac00\) or \(\frac\infty\infty\), l'Hospital's Rule lets you differentiate the top and bottom separately and try again. Other forms (\(0\cdot\infty\), \(\infty - \infty\), \(1^\infty\), \(0^0\), \(\infty^0\)) must be rearranged first.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Nought over nought or infinity twice?<br>Differentiate top and bottom, that&#x27;s the advice.</p><p class="rx">\(\lim\frac fg = \lim\frac{f'}{g'}\)</p></div><div class="rh"><p class="rl">Power forms like one to the infinity?<br>Take logs first, then find the limit with ease.</p><p class="rx">\(y = (1+\frac1x)^x \Rightarrow \ln y = x\ln(1+\frac1x)\)</p></div></section>
+<p><b>Key idea:</b> If \(\lim\frac{f}{g}\) is \(\frac00\) or \(\frac{\pm\infty}{\pm\infty}\), then \(\lim\frac fg = \lim\frac{f'}{g'}\). Differentiate separately (NOT the quotient rule). Check the form before each use. \(0\cdot\infty\): rewrite as a fraction. \(\infty - \infty\): combine into one fraction. Powers: take \(\ln\), find the limit, then exponentiate.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\lim_{x\to0}\dfrac{\sin 3x}{x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Form \(\displaystyle \frac00\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{3\cos3x}{1}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3\)</span></p>
+<p class="q"><b>Q2. Find \(\lim_{x\to\infty}\dfrac{\ln x}{x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Form \(\displaystyle \frac\infty\infty\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1/x}{1}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p class="q"><b>Q3. Find \(\lim_{x\to1}\dfrac{\ln x}{x - 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1/x}{1}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(\lim_{x\to\infty}\dfrac{e^x}{x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{e^x}{2x}\)</span><span class="wn">still ∞/∞</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{e^x}{2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \infty\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\infty\) (exponentials beat powers)</span></p>
+<p class="q"><b>Q5. Find \(\lim_{x\to0}\dfrac{1 - \cos x}{x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{\sin x}{2x}\)</span><span class="wn">still 0/0</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{\cos x}{2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12\)</span></p>
+<p class="q"><b>Q6. Find \(\lim_{x\to0^+}x\ln x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Form \(\displaystyle 0\cdot(-\infty)\): rewrite</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{\ln x}{1/x}\)</span><span class="wn">now −∞/∞</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1/x}{-1/x^2} = \lim(-x)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find \(\lim_{x\to\infty}\left(1 + \frac{3}{x}\right)^x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\ln\left(1 + \frac3x\right) = \frac{\ln(1 + 3/x)}{1/x}\)</span><span class="wn">0/0</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{\frac{1}{1 + 3/x}\cdot\left(-\frac{3}{x^2}\right)}{-\frac{1}{x^2}} = \lim\frac{3}{1 + 3/x} = 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(e^3\)</span></p>
+<p class="q"><b>Q8. Find \(\lim_{x\to0^+}x^x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\ln x\to0\)</span><span class="wn">from Q6</span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^0 = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p><b>Try it yourself:</b> Find \(\lim_{x\to0}\frac{e^x - 1}{x}\). (Answer: \(\frac{e^x}{1}\to1\))</p>
+<section class="quiz" id="quiz" data-slug="u3-7"><script type="application/json">[{"q": "lim (x → 0) of sin(5x)/x?", "s": ["5cos 5x / 1"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "lim (x → 0) of (e^(2x) − 1)/x?", "s": ["2e^(2x) → 2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "lim (x → 0) of (1 − cos x)/x²?", "s": ["→ 1/2"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "lim (x → ∞) of x/eˣ?", "s": ["1/eˣ → 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "lim (x → ∞) of (1 + 1/x)ˣ (3 decimals)?", "s": ["e ≈ 2.718"], "hl": false, "u": "", "t": "num", "a": 2.7183}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

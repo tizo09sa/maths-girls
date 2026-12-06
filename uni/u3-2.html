@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2 Inverse Functions and Logarithms: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="3.2 Inverse Functions and Logarithms worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>3.2 Inverse Functions and Logarithms: step-by-step questions</h1>
+<p>Chapter 3, Inverse Functions. A one-to-one function can be undone by its inverse \(f^{-1}\). The inverse of \(b^x\) is \(\log_bx\), and the inverse of \(e^x\) is the natural log \(\ln x\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Swap x and y, then solve for y:<br>that&#x27;s the inverse, give it a try.</p><p class="rx">\(y = 2x + 3 \Rightarrow x = 2y + 3\)</p></div><div class="rh"><p class="rl">Log of a product is a sum of logs;<br>a power comes out front, like logs off a dog&#x27;s.</p><p class="rx">\(\ln(ab) = \ln a + \ln b\), \(\ln a^r = r\ln a\)</p></div></section>
+<p><b>Key idea:</b> \(f^{-1}(x) = y \iff f(y) = x\). To find it, swap \(x\) and \(y\), then solve for \(y\). \(\ln x = y \iff e^y = x\). Laws: \(\ln(xy) = \ln x + \ln y\), \(\ln\frac xy = \ln x - \ln y\), \(\ln x^r = r\ln x\). Change of base: \(\log_bx = \frac{\ln x}{\ln b}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the inverse of \(f(x) = 2x + 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2y + 3\)</span><span class="wn">swap x and y</span></div><div class="wr"><span class="wl">\(\displaystyle 2y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x - 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f^{-1}(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x - 3}{2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{x-3}{2}\)</span></p>
+<p class="q"><b>Q2. Solve \(e^{2x} = 7\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln7\)</span><span class="wn">take ln of both sides</span></div><div class="wr fin"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\ln7}{2} \approx 0.973\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{\ln7}{2}\)</span></p>
+<p class="q"><b>Q3. Write \(\ln a + 2\ln b - \ln c\) as a single log.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln a + \ln b^2 - \ln c\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln\frac{ab^2}{c}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln\frac{ab^2}{c}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Solve \(\ln(x + 1) - \ln x = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln\frac{x+1}{x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{x+1}{x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle e\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x + 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle ex \Rightarrow x(e - 1) = 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{e - 1} \approx 0.582\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac1{e-1}\)</span></p>
+<p class="q"><b>Q5. Find the inverse of \(f(x) = \dfrac{x}{x + 2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{y}{y + 2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle xy + 2x\)</span><span class="we">=</span><span class="wv">\(\displaystyle y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y(x - 1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f^{-1}(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-2x}{x - 1} = \frac{2x}{1 - x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2x}{1-x}\)</span></p>
+<p class="q"><b>Q6. Find \((f^{-1})'(5)\) if \(f(x) = x^3 + x + 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Use \(\displaystyle (f^{-1})'(a) = \frac{1}{f'(f^{-1}(a))}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5\), so \(\displaystyle f^{-1}(5) = 1\)</span><span class="wn">spot it by trying x = 1</span></div><div class="wr"><span class="wl">\(\displaystyle f'(x) = 3x^2 + 1\), \(\displaystyle f'(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle (f^{-1})'(5)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac14\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac14\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Solve \(2^{x+1} = 3^{x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle (x+1)\ln2\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\ln3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x(\ln3 - \ln2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\ln2}{\ln(3/2)} \approx 1.710\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{\ln2}{\ln1.5} \approx 1.71\)</span></p>
+<p class="q"><b>Q8. Find \(\lim_{x\to0^+}\ln(\sin x)\) and \(\lim_{x\to\infty}[\ln(2 + x) - \ln(1 + x)]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \sin x\to0^+\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln(\sin x)\to-\infty\)</span><span class="wn"></span></div><div class="wr"><span class="wl">second</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\ln\frac{2 + x}{1 + x} = \ln1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\infty\) and \(0\)</span></p>
+<p><b>Try it yourself:</b> Solve \(\ln x = 3\). (Answer: \(x = e^3 \approx 20.09\))</p>
+<section class="quiz" id="quiz" data-slug="u3-2"><script type="application/json">[{"q": "Solve eˣ = 1.", "s": ["x = ln 1"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "Solve ln x = 2 (2 decimals).", "s": ["x = e²"], "hl": false, "u": "", "t": "num", "a": 7.389}, {"q": "log₂ 32 = ?", "s": ["2⁵ = 32"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "f(x) = 3x − 6. f⁻¹(0)?", "s": ["x = 3y − 6 → y = (x + 6)/3"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "ln(e⁷) = ?", "s": ["ln and e undo each other"], "hl": false, "u": "", "t": "num", "a": 7.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

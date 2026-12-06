@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.4 Exponential Growth and Decay: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="3.4 Exponential Growth and Decay worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>3.4 Exponential Growth and Decay: step-by-step questions</h1>
+<p>Chapter 3, Inverse Functions. When a quantity grows (or decays) at a rate proportional to its size, \(\frac{dy}{dt} = ky\), the answer is always \(y = y_0e^{kt}\). Populations, radioactive decay, cooling and compound interest all work this way.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Rate proportional to the amount?<br>Then y-nought e to the kt is what counts.</p><p class="rx">\(\frac{dy}{dt} = ky \Rightarrow y = y_0e^{kt}\)</p></div><div class="rh"><p class="rl">Half-life known? Then k is found:<br>ln of a half over the time, all round.</p><p class="rx">\(k = \frac{\ln(1/2)}{T}\)</p></div></section>
+<p><b>Key idea:</b> \(\frac{dy}{dt} = ky\) has solution \(y = y_0e^{kt}\) (\(k > 0\) growth, \(k < 0\) decay). Find \(k\) from a second data point by taking \(\ln\). Newton's cooling: \(T - T_s = (T_0 - T_s)e^{kt}\). Continuous compounding: \(A = A_0e^{rt}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. A population is \(P = 200e^{0.03t}\). Find \(P(10)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P(10)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 200e^{0.3}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 270\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 270\)</span></p>
+<p class="q"><b>Q2. Solve \(\frac{dy}{dt} = -0.5y\) with \(y(0) = 40\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 40e^{-0.5t}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 40e^{-0.5t}\)</span></p>
+<p class="q"><b>Q3. €1000 is invested at 4% compounded continuously. How much after 5 years?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1000e^{0.04\times5} = 1000e^{0.2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle €1221.40\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(€1221.40\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. A culture grows from 100 to 420 in 1 hour. Find \(k\) and the population after 3 hours.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 420\)</span><span class="we">=</span><span class="wv">\(\displaystyle 100e^{k}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle k\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln4.2 \approx 1.435\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle P(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 100e^{3\ln4.2} = 100(4.2)^3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 7409\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(k = \ln4.2\), \(P(3) \approx 7409\)</span></p>
+<p class="q"><b>Q5. Radium has a half-life of 1590 years. What fraction remains after 1000 years?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle k\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\ln(1/2)}{1590} \approx -0.000436\)</span><span class="wn"></span></div><div class="wr"><span class="wl">fraction</span><span class="we">=</span><span class="wv">\(\displaystyle e^{1000k} = \left(\frac12\right)^{1000/1590}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 0.647\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> About \(64.7\%\)</span></p>
+<p class="q"><b>Q6. How long until 90% of the radium has decayed?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left(\frac12\right)^{t/1590}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{t}{1590}\ln\frac12\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln0.1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1590\cdot\frac{\ln0.1}{\ln0.5} \approx 5282\) years</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> About 5282 years</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A drink at 72°C is in a 20°C room. After 5 minutes it is 60°C. When will it be 40°C?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle T - 20\)</span><span class="we">=</span><span class="wv">\(\displaystyle 52e^{kt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 40\)</span><span class="we">=</span><span class="wv">\(\displaystyle 52e^{5k} \Rightarrow k = \frac15\ln\frac{40}{52}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 20\)</span><span class="we">=</span><span class="wv">\(\displaystyle 52e^{kt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\ln(20/52)}{k} = 5\cdot\frac{\ln(20/52)}{\ln(40/52)}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 18.2\) min</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> About \(18.2\) minutes</span></p>
+<p class="q"><b>Q8. Carbon-14 has a half-life of 5730 years. A bone has 30% of its original C-14. How old is it?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left(\frac12\right)^{t/5730}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5730\cdot\frac{\ln0.3}{\ln0.5}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 9953\) years</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> About 9950 years</span></p>
+<p><b>Try it yourself:</b> A quantity doubles every 4 years. Find \(k\). (Answer: \(e^{4k} = 2\), so \(k = \frac{\ln2}{4} \approx 0.173\))</p>
+<section class="quiz" id="quiz" data-slug="u3-4"><script type="application/json">[{"q": "y = 50e^(0.1t). y(0)?", "s": ["e⁰ = 1"], "hl": false, "u": "", "t": "num", "a": 50.0}, {"q": "Doubling time 10 years: k = ln2/10. k (4 decimals)?", "s": ["0.6931/10"], "hl": false, "u": "", "t": "num", "a": 0.0693}, {"q": "Half-life 3 days. Fraction left after 9 days (as a fraction like 1/8)?", "s": ["3 half-lives: (1/2)³"], "hl": false, "u": "", "t": "num", "a": 0.125}, {"q": "€500 at 5% continuously for 10 years (in euro, 2 decimals)?", "s": ["500e^0.5 ≈ 824.36"], "hl": false, "u": "", "t": "num", "a": 824.36}, {"q": "dy/dt = 3y, y(0) = 2. y(t) = 2e^(kt). k = ?", "s": ["k is the rate constant"], "hl": false, "u": "", "t": "num", "a": 3.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
