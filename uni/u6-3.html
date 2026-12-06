@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.3 Partial Fractions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="6.3 Partial Fractions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>6.3 Partial Fractions: step-by-step questions</h1>
+<p>Chapter 6, Techniques of Integration. A fraction of polynomials can be split into simple pieces, each of which integrates to a log or an inverse tangent.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Top too big? Divide it first,<br>then split the bottom, factors burst.</p><p class="rx">\(\frac{x^2}{x+1} = x - 1 + \frac{1}{x+1}\)</p></div><div class="rh"><p class="rl">Cover up the factor, put its root in the rest,<br>that gives its number, quick and best.</p><p class="rx">\(\frac{5}{(x-2)(x+3)}\): \(A = \frac{5}{2+3} = 1\)</p></div></section>
+<p><b>Key idea:</b> If the top's degree is at least the bottom's, divide first. Factor the bottom. Distinct linear factors: \(\frac{A}{x - a} + \frac{B}{x - b}\). Repeated factor: \(\frac{A}{x} + \frac{B}{x^2}\). Irreducible quadratic: \(\frac{Bx + C}{x^2 + 1}\), which gives a log and an \(\tan^{-1}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int\frac{dx}{x(x + 1)}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac1{x(x + 1)}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac1x - \frac1{x + 1}\)</span><span class="wn">cover-up: A = 1, B = −1</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln|x| - \ln|x + 1| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln\left|\frac{x}{x+1}\right| + C\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int\frac{5}{(x - 2)(x + 3)}dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac5{2 + 3} = 1\)</span><span class="wn">put x = 2 in the rest</span></div><div class="wr"><span class="wl">\(\displaystyle B\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac5{-3 - 2} = -1\)</span><span class="wn">put x = −3</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln|x - 2| - \ln|x + 3| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln|x-2| - \ln|x+3| + C\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int\frac{x + 5}{x^2 + x - 2}dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 + x - 2\)</span><span class="we">=</span><span class="wv">\(\displaystyle (x - 1)(x + 2)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1 + 5}{1 + 2} = 2\)</span><span class="wn">for 1/(x − 1)</span></div><div class="wr"><span class="wl">\(\displaystyle B\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-2 + 5}{-2 - 1} = -1\)</span><span class="wn">for 1/(x + 2)</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\ln|x - 1| - \ln|x + 2| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\ln|x-1| - \ln|x+2| + C\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int\frac{x^2}{x + 1}dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{x^2}{x + 1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle x - 1 + \frac1{x + 1}\)</span><span class="wn">long division first</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}2 - x + \ln|x + 1| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{x^2}{2} - x + \ln|x+1| + C\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\int\frac{dx}{x^2(x + 1)}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac1{x^2(x + 1)}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac Ax + \frac B{x^2} + \frac C{x + 1}\)</span><span class="wn">repeated factor x²</span></div><div class="wr"><span class="wl">\(\displaystyle B = 1,\ C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">put x = 0, then x = −1</span></div><div class="wr"><span class="wl">\(\displaystyle A + C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow A = -1\)</span><span class="wn">match the x² terms</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\ln|x| - \frac1x + \ln|x + 1| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln\left|\frac{x+1}{x}\right| - \frac1x + C\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int\frac{dx}{x(x^2 + 1)}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac1{x(x^2 + 1)}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac Ax + \frac{Bx + C}{x^2 + 1}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle A(x^2 + 1) + (Bx + C)x\)</span><span class="wn">x = 0: A = 1</span></div><div class="wr"><span class="wl">\(\displaystyle A + B = 0,\ C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">so B = −1</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\left(\frac1x - \frac x{x^2 + 1}\right)dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln|x| - \frac12\ln(x^2 + 1) + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln|x| - \frac12\ln(x^2+1) + C\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int_2^3\frac{dx}{x^2 - 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac1{(x - 1)(x + 1)}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\left(\frac1{x - 1} - \frac1{x + 1}\right)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\left[\ln\frac{x - 1}{x + 1}\right]_2^3 = \frac12\left(\ln\frac12 - \ln\frac13\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\ln\frac32 \approx 0.2027\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12\ln\frac32\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int\frac{3x + 1}{(x - 1)(x^2 + 1)}dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 3x + 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle A(x^2 + 1) + (Bx + C)(x - 1)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3 + 1}2 = 2\)</span><span class="wn">x = 1</span></div><div class="wr"><span class="wl">\(\displaystyle x^2:\ 0 = 2 + B\), so \(\displaystyle B\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">constant: \(\displaystyle 1 = 2 - C\), so \(\displaystyle C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\left(\frac2{x - 1} - \frac{2x}{x^2 + 1} + \frac1{x^2 + 1}\right)dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\ln|x - 1| - \ln(x^2 + 1) + \tan^{-1}x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\ln|x-1| - \ln(x^2+1) + \tan^{-1}x + C\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int\frac{dx}{x^2 - 4}\). (Answer: \(\frac14\ln\left|\frac{x-2}{x+2}\right| + C\))</p>
+<section class="quiz" id="quiz" data-slug="u6-3"><script type="application/json">[{"q": "∫₁² dx/(x(x + 1)) (3 decimals)?", "s": ["[ln x − ln(x + 1)] = ln(4/3)"], "hl": false, "u": "", "t": "num", "a": 0.2877}, {"q": "In 5/((x − 2)(x + 3)) = A/(x − 2) + B/(x + 3), A = ?", "s": ["cover-up, x = 2: 5/5"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "In (x + 5)/((x − 1)(x + 2)), the number over (x − 1) is?", "s": ["cover-up, x = 1: 6/3"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "∫₀¹ 2/((x + 1)(x + 3)) dx (3 decimals)?", "s": ["split: 1/(x + 1) − 1/(x + 3), gives ln(3/2)"], "hl": false, "u": "", "t": "num", "a": 0.4055}, {"q": "The right form for 1/(x²(x + 1)) is?", "s": ["a repeated factor needs both powers"], "hl": false, "u": "", "t": "mc", "c": ["A/x² + B/(x + 1)", "A/x + B/x² + C/(x + 1)", "(Ax + B)/x² only"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

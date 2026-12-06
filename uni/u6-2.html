@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.2 Trigonometric Integrals and Substitutions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="6.2 Trigonometric Integrals and Substitutions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>6.2 Trigonometric Integrals and Substitutions: step-by-step questions</h1>
+<p>Chapter 6, Techniques of Integration. Powers of sine, cosine, tangent and secant are tamed with identities. Square roots like \(\sqrt{a^2 - x^2}\) are tamed by letting \(x\) be a trig function.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Odd power of sine? Save one, the rest turn to cos;<br>both powers even? Half angles, no loss.</p><p class="rx">\(\sin^2x = \frac12(1 - \cos2x)\)</p></div><div class="rh"><p class="rl">a² minus x², let x be a sine;<br>plus means tangent, minus a² means secant&#x27;s fine.</p><p class="rx">\(\sqrt{a^2 - x^2}\): \(x = a\sin\theta\)</p></div></section>
+<p><b>Key idea:</b> Identities: \(\sin^2x + \cos^2x = 1\), \(\sin^2x = \frac12(1 - \cos2x)\), \(\cos^2x = \frac12(1 + \cos2x)\), \(1 + \tan^2x = \sec^2x\). Trig substitution: \(\sqrt{a^2 - x^2}\) use \(x = a\sin\theta\); \(\sqrt{a^2 + x^2}\) use \(x = a\tan\theta\); \(\sqrt{x^2 - a^2}\) use \(x = a\sec\theta\). Draw a right triangle to switch back to \(x\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int\sin^2x\cos x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \sin x\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int u^2\,du\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\sin^3x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13\sin^3x + C\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int\sin^2x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac12(1 - \cos2x)\,dx\)</span><span class="wn">half-angle identity</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac x2 - \frac14\sin2x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{x}{2} - \frac{\sin 2x}{4} + C\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int\tan^2x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int(\sec^2x - 1)\,dx\)</span><span class="wn">1 + tan² = sec²</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \tan x - x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\tan x - x + C\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int\sin^3x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int(1 - \cos^2x)\sin x\,dx\)</span><span class="wn">save one sine</span></div><div class="wr"><span class="wl">\(\displaystyle u = \cos x\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\sin x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\int(1 - u^2)\,du = -u + \frac{u^3}3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\cos x + \frac13\cos^3x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\cos x + \frac13\cos^3 x + C\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\int\tan^3x\sec^2x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \tan x\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sec^2x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int u^3du = \frac14\tan^4x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac14\tan^4x + C\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int\frac{dx}{x^2\sqrt{9 - x^2}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = 3\sin\theta\), \(\displaystyle dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\cos\theta\,d\theta\)</span><span class="wn">√(9 − x²) = 3cos θ</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac{3\cos\theta\,d\theta}{9\sin^2\theta\cdot3\cos\theta} = \frac19\int\csc^2\theta\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac19\cot\theta\)</span><span class="wn">triangle: cot θ = √(9 − x²)/x</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{\sqrt{9 - x^2}}{9x} + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{\sqrt{9-x^2}}{9x} + C\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int_0^1\sqrt{1 - x^2}\,dx\) with a substitution, and check it with geometry.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = \sin\theta\), \(\displaystyle dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos\theta\,d\theta\)</span><span class="wn">limits 0 to π/2</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{\pi/2}\cos^2\theta\,d\theta = \left[\frac\theta2 + \frac{\sin2\theta}4\right]_0^{\pi/2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: a quarter of a circle of radius 1 has area \(\displaystyle \frac\pi4\)</span><span class="wn">matches</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac\pi4\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int\frac{dx}{\sqrt{x^2 + 4}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = 2\tan\theta\), \(\displaystyle dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\sec^2\theta\,d\theta\)</span><span class="wn">√(x² + 4) = 2sec θ</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac{2\sec^2\theta}{2\sec\theta}d\theta = \int\sec\theta\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln|\sec\theta + \tan\theta| = \ln\left|\frac{\sqrt{x^2 + 4}}2 + \frac x2\right|\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln\left(x + \sqrt{x^2 + 4}\right) + C\)</span><span class="wn">the −ln 2 joins C</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln\left(x + \sqrt{x^2+4}\right) + C\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int\cos^3x\,dx\). (Answer: \(\sin x - \frac13\sin^3x + C\))</p>
+<section class="quiz" id="quiz" data-slug="u6-2"><script type="application/json">[{"q": "∫₀^(π/2) sin²x dx (3 decimals)?", "s": ["half-angle: [x/2 − sin 2x/4] = π/4"], "hl": false, "u": "", "t": "num", "a": 0.7854}, {"q": "∫₀^(π/2) sin³x dx (3 decimals)?", "s": ["[−cos x + cos³x/3] = 0 − (−1 + 1/3)"], "hl": false, "u": "", "t": "num", "a": 0.6667}, {"q": "∫₀^(π/4) tan x sec²x dx = ?", "s": ["u = tan x: ∫₀¹ u du"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "∫₀² √(4 − x²) dx (3 decimals)?", "s": ["x = 2 sin θ, or a quarter circle of radius 2: π"], "hl": false, "u": "", "t": "num", "a": 3.1416}, {"q": "For √(9 + x²), which substitution?", "s": ["plus sign means tangent"], "hl": false, "u": "", "t": "mc", "c": ["x = 3 sin θ", "x = 3 tan θ", "x = 3 sec θ"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

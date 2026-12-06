@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.5 Approximate Integration: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="6.5 Approximate Integration worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>6.5 Approximate Integration: step-by-step questions</h1>
+<p>Chapter 6, Techniques of Integration. When an integral has no nice antiderivative, or you only have data, estimate it. The midpoint, trapezoidal and Simpson's rules are the standard tools, and error bounds tell you how many strips you need.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Trapezoid: ends once, the middle ones twice;<br>Simpson: one, four, two, four, one is nice.</p><p class="rx">\(S_n = \frac{\Delta x}{3}(f_0 + 4f_1 + 2f_2 + \dots + f_n)\)</p></div><div class="rh"><p class="rl">Midpoint beats trapezoid, about twice as near;<br>Simpson needs n even, and cubics come out clear.</p><p class="rx">\(\int_0^2x^3dx\) by Simpson, \(n = 2\): exact</p></div></section>
+<p><b>Key idea:</b> \(\Delta x = \frac{b - a}n\). Midpoint: \(M_n = \Delta x\,[f(\bar x_1) + \dots + f(\bar x_n)]\). Trapezoidal: \(T_n = \frac{\Delta x}2[f_0 + 2f_1 + \dots + 2f_{n-1} + f_n]\). Simpson (\(n\) even): \(S_n = \frac{\Delta x}3[f_0 + 4f_1 + 2f_2 + \dots + 4f_{n-1} + f_n]\). Error bounds, if \(|f''| \le K\): \(|E_T| \le \frac{K(b - a)^3}{12n^2}\), \(|E_M| \le \frac{K(b - a)^3}{24n^2}\); if \(|f^{(4)}| \le K\): \(|E_S| \le \frac{K(b - a)^5}{180n^4}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use the trapezoidal rule with \(n = 4\) to estimate \(\int_1^2\frac1x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.25\)</span><span class="wn">x = 1, 1.25, 1.5, 1.75, 2</span></div><div class="wr"><span class="wl">\(\displaystyle f\) values</span><span class="we">=</span><span class="wv">\(\displaystyle 1,\ 0.8,\ 0.66667,\ 0.57143,\ 0.5\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle T_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.125\,[1 + 2(0.8 + 0.66667 + 0.57143) + 0.5]\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.6970\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0.6970\)</span></p>
+<p class="q"><b>Q2. Use the midpoint rule with \(n = 4\) for the same integral.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">midpoints</span><span class="we">=</span><span class="wv">\(\displaystyle 1.125,\ 1.375,\ 1.625,\ 1.875\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\) values</span><span class="we">=</span><span class="wv">\(\displaystyle 0.88889,\ 0.72727,\ 0.61538,\ 0.53333\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle M_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.25 \times 2.76488\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.6912\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0.6912\)</span></p>
+<p class="q"><b>Q3. Use Simpson's rule with \(n = 4\) for the same integral.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle S_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{0.25}3\,[1 + 4(0.8) + 2(0.66667) + 4(0.57143) + 0.5]\)</span><span class="wn">1, 4, 2, 4, 1</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{0.25}3 \times 8.31905\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.69325\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0.69325\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. The exact value is \(\ln2 \approx 0.693147\). Find the error in each estimate above.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle E_T\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.693147 - 0.697024 = -0.00388\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle E_M\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.693147 - 0.691220 = 0.00193\)</span><span class="wn">about half of E_T, other sign</span></div><div class="wr"><span class="wl">\(\displaystyle E_S\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.693147 - 0.693254 = -0.00011\)</span><span class="wn">far better</span></div><div class="wr fin full"><span class="wf">Simpson is the most accurate</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(E_T \approx -0.0039\), \(E_M \approx 0.0019\), \(E_S \approx -0.0001\)</span></p>
+<p class="q"><b>Q5. Estimate \(\int_0^2x^2\,dx\) with the trapezoidal rule, \(n = 4\), and compare with the exact value.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5\)</span><span class="wn">f: 0, 0.25, 1, 2.25, 4</span></div><div class="wr"><span class="wl">\(\displaystyle T_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.25\,[0 + 2(0.25 + 1 + 2.25) + 4] = 0.25 \times 11\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2.75\)</span><span class="wn"></span></div><div class="wr"><span class="wl">exact</span><span class="we">=</span><span class="wv">\(\displaystyle \frac83 \approx 2.667\)</span><span class="wn">T overestimates: curve bends up</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(T_4 = 2.75\), exact \(\frac83\)</span></p>
+<p class="q"><b>Q6. Use Simpson's rule with \(n = 2\) on \(\int_0^2x^3\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">f: 0, 1, 8</span></div><div class="wr"><span class="wl">\(\displaystyle S_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac13(0 + 4\cdot1 + 8)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Exact: \(\displaystyle \left[\frac{x^4}4\right]_0^2 = 4\)</span><span class="wn">Simpson is exact for cubics</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\) (exact)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. How large must \(n\) be so the trapezoidal rule gives \(\int_1^2\frac1x\,dx\) to within \(0.0001\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f''(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac2{x^3} \le 2\) on \(\displaystyle [1, 2]\)</span><span class="wn">so K = 2</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{2(1)^3}{12n^2}\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle 0.0001\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle n^2\)</span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle 1666.7\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle n\)</span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle 41\)</span><span class="wn">round up</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(n = 41\) is enough</span></p>
+<p class="q"><b>Q8. A car's speed (m/s) is read every second: \(t = 0, 1, 2, 3, 4\) gives \(v = 0, 4, 7, 9, 10\). Estimate the distance travelled with Simpson's rule.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">distance</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^4v\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\,[0 + 4(4) + 2(7) + 4(9) + 10]\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{76}3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 25.3\text{ m}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> about \(25.3\) m</span></p>
+<p><b>Try it yourself:</b> Use the midpoint rule with \(n = 2\) to estimate \(\int_0^2x^2\,dx\). (Answer: \(2.5\))</p>
+<section class="quiz" id="quiz" data-slug="u6-5"><script type="application/json">[{"q": "Trapezoidal rule, n = 4, for ∫₀² x² dx?", "s": ["Δx = 0.5: 0.25[0 + 2(3.5) + 4]"], "hl": false, "u": "", "t": "num", "a": 2.75}, {"q": "Simpson, n = 2, for ∫₀² x³ dx?", "s": ["(1/3)(0 + 4 + 8)"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "Midpoint rule, n = 2, for ∫₀² x² dx?", "s": ["midpoints 0.5 and 1.5: 1 × (0.25 + 2.25)"], "hl": false, "u": "", "t": "num", "a": 2.5}, {"q": "Smallest n so the trapezoidal error for ∫₁² 1/x dx is at most 0.0001?", "s": ["K = 2: 2/(12n²) ≤ 0.0001, n² ≥ 1666.7"], "hl": false, "u": "", "t": "num", "a": 41.0}, {"q": "Speeds 0, 4, 7, 9, 10 m/s at t = 0 to 4 s. Simpson's distance (2 decimals)?", "s": ["(1/3)(0 + 16 + 14 + 36 + 10) = 76/3"], "hl": false, "u": "", "t": "num", "a": 25.33}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

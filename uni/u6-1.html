@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.1 Integration by Parts: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="6.1 Integration by Parts worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>6.1 Integration by Parts: step-by-step questions</h1>
+<p>Chapter 6, Techniques of Integration. Integration by parts undoes the product rule. It turns a hard product into an easier integral, as long as you pick the right part to differentiate.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Pick u to differentiate, dv to integrate,<br>uv minus the integral of v du, and it comes out great.</p><p class="rx">\(\int u\,dv = uv - \int v\,du\)</p></div><div class="rh"><p class="rl">Logs, inverse trig, algebra, trig, then e:<br>the first one on the list is u, you&#x27;ll see.</p><p class="rx">LIATE: \(u = x\) in \(\int xe^x dx\)</p></div></section>
+<p><b>Key idea:</b> \(\int u\,dv = uv - \int v\,du\). Choose \(u\) so that \(du\) is simpler (logs, inverse trig and powers of \(x\) are good choices). For definite integrals: \(\int_a^b u\,dv = [uv]_a^b - \int_a^b v\,du\). If the same integral comes back, move it to the left side and solve.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int xe^x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x dx\)</span><span class="wn">du = dx, v = e^x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle xe^x - \int e^x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle xe^x - e^x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((x - 1)e^x + C\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int x\cos x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos x\,dx\)</span><span class="wn">du = dx, v = sin x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x\sin x - \int\sin x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x\sin x + \cos x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x\sin x + \cos x + C\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int\ln x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \ln x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle dx\)</span><span class="wn">du = dx/x, v = x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x\ln x - \int x\cdot\frac1x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x\ln x - x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x\ln x - x + C\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int x^2e^x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x^2\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x dx\)</span><span class="wn">du = 2x dx</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x^2e^x - 2\int xe^x\,dx\)</span><span class="wn">parts again (Q1)</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle x^2e^x - 2(xe^x - e^x)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle e^x(x^2 - 2x + 2) + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(e^x(x^2 - 2x + 2) + C\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\int x\ln x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \ln x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\,dx\)</span><span class="wn">v = x²/2</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}2\ln x - \int\frac{x^2}2\cdot\frac1x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}2\ln x - \frac{x^2}4 + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{x^2}{2}\ln x - \frac{x^2}{4} + C\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int_0^1 xe^{-x}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^{-x}dx\)</span><span class="wn">v = −e^(−x)</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[-xe^{-x}\right]_0^1 + \int_0^1e^{-x}dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -e^{-1} + \left[-e^{-x}\right]_0^1 = -e^{-1} - e^{-1} + 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1 - \frac2e \approx 0.2642\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1 - \frac{2}{e}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int e^x\sin x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle I\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int e^x\sin x\,dx\)</span><span class="wn">u = sin x, dv = eˣdx</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle e^x\sin x - \int e^x\cos x\,dx\)</span><span class="wn">parts again, u = cos x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle e^x\sin x - e^x\cos x - \int e^x\sin x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 2I\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x(\sin x - \cos x)\)</span><span class="wn">I came back: solve for it</span></div><div class="wr fin"><span class="wl">\(\displaystyle I\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12e^x(\sin x - \cos x) + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12e^x(\sin x - \cos x) + C\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int_0^1\tan^{-1}x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \tan^{-1}x\), \(\displaystyle dv\)</span><span class="we">=</span><span class="wv">\(\displaystyle dx\)</span><span class="wn">du = dx/(1 + x²), v = x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[x\tan^{-1}x\right]_0^1 - \int_0^1\frac{x}{1 + x^2}dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4 - \left[\frac12\ln(1 + x^2)\right]_0^1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4 - \frac12\ln2 \approx 0.4388\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac\pi4 - \frac12\ln 2\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int x\sin x\,dx\). (Answer: \(-x\cos x + \sin x + C\))</p>
+<section class="quiz" id="quiz" data-slug="u6-1"><script type="application/json">[{"q": "∫₀¹ x eˣ dx = ?", "s": ["[x eˣ − eˣ] from 0 to 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "∫₀^π x sin x dx (3 decimals)?", "s": ["[−x cos x + sin x] = π"], "hl": false, "u": "", "t": "num", "a": 3.1416}, {"q": "∫₁^e x ln x dx (3 decimals)?", "s": ["[x²/2 ln x − x²/4] = (e² + 1)/4"], "hl": false, "u": "", "t": "num", "a": 2.0973}, {"q": "∫₀^(π/2) x cos x dx (3 decimals)?", "s": ["[x sin x + cos x] = π/2 − 1"], "hl": false, "u": "", "t": "num", "a": 0.5708}, {"q": "In ∫ x e^(2x) dx, which should be u?", "s": ["pick the part that gets simpler when you differentiate"], "hl": false, "u": "", "t": "mc", "c": ["u = e^(2x)", "u = x", "u = x e^(2x)"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
