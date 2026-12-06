@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.1 Functions of Several Variables: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="11.1 Functions of Several Variables worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>11.1 Functions of Several Variables: step-by-step questions</h1>
+<p>Chapter 11, Partial Derivatives. A function like \(f(x, y)\) takes two inputs and gives one output. Its graph is a surface, and its level curves (contour lines, like on a map) show where it has the same height.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">What can go in? Watch roots and logs:<br>no negatives under roots, no zeros in the fogs.</p><p class="rx">\(\sqrt{9-x^2-y^2}\) needs \(x^2+y^2\le9\)</p></div><div class="rh"><p class="rl">Set f to a constant, k,<br>and the level curves come out to play.</p><p class="rx">\(f(x,y) = k\)</p></div></section>
+<p><b>Key idea:</b> The domain is every \((x,y)\) that makes the formula work: inside a square root \(\ge 0\), inside a log \(> 0\), bottom of a fraction \(\ne 0\). Level curves are \(f(x,y) = k\) for different constants \(k\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(f(2, -1)\) for \(f(x,y) = x^2y + 3y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(2,-1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4(-1) + 3(1)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-1\)</span></p>
+<p class="q"><b>Q2. Find the domain of \(f(x, y) = \sqrt{9 - x^2 - y^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 9 - x^2 - y^2\)</span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">root needs ≥ 0</span></div><div class="wr fin"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle 9\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">The disc of radius 3 centred at the origin, edge included</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\{(x,y) : x^2+y^2 \le 9\}\)</span></p>
+<p class="q"><b>Q3. Describe the level curves of \(f(x,y) = x^2 + y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle k\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Circles centred at the origin, radius \(\displaystyle \sqrt k\) (\(\displaystyle k \ge 0\))</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Circles centred at the origin</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the domain of \(f(x, y) = \ln(y - x^2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y - x^2\)</span><span class="we">\(\displaystyle >\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">log needs &gt; 0</span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">\(\displaystyle >\)</span><span class="wv">\(\displaystyle x^2\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">The region strictly above the parabola \(\displaystyle y = x^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\{(x,y) : y > x^2\}\)</span></p>
+<p class="q"><b>Q5. Find the domain of \(f(x,y) = \dfrac{\sqrt{x + y}}{x - 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x + y\)</span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">for the root</span></div><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">\(\displaystyle \ne\)</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">for the bottom</span></div><div class="wr fin full"><span class="wf">On or above the line \(\displaystyle y = -x\), but not on the line \(\displaystyle x = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y \ge -x\) and \(x \ne 1\)</span></p>
+<p class="q"><b>Q6. Describe the level curves of \(f(x,y) = y - 2x\) for \(k = -1, 0, 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x + k\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Parallel lines of slope 2, with \(\displaystyle y\)-intercepts \(\displaystyle -1, 0, 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Parallel lines \(y = 2x + k\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the range of \(f(x, y) = 4 - x^2 - y^2\) and describe its graph.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Range \(\displaystyle (-\infty, 4]\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Graph: \(\displaystyle z = 4 - x^2 - y^2\), a paraboloid opening down with top at \(\displaystyle (0,0,4)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Range \((-\infty, 4]\); downward paraboloid</span></p>
+<p class="q"><b>Q8. Describe the level surfaces of \(f(x,y,z) = x^2 + y^2 + z^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 + y^2 + z^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle k\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Spheres centred at the origin with radius \(\displaystyle \sqrt k\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Spheres centred at the origin</span></p>
+<p><b>Try it yourself:</b> Find \(f(1, 2)\) for \(f(x,y) = e^{xy}\). (Answer: \(e^2\))</p>
+<section class="quiz" id="quiz" data-slug="u11-1"><script type="application/json">[{"q": "f(x, y) = 3x − y². Find f(2, 1).", "s": ["6 − 1"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "f(x, y) = x/(y + 1). Find f(6, 2).", "s": ["6/3"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "Level curve of f = x² + y² at k = 25 is a circle of radius…", "s": ["√25"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "Is (3, 3) in the domain of √(16 − x² − y²)?", "s": ["16 − 9 − 9 = −2 < 0"], "hl": false, "u": "", "t": "mc", "c": ["Yes", "No"], "a": 1}, {"q": "Domain of ln(x − 2) needs x > …", "s": ["x − 2 > 0"], "hl": false, "u": "", "t": "num", "a": 2.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
