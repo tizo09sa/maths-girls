@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.7 Differential Equations: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="7.7 Differential Equations worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>7.7 Differential Equations: step-by-step questions</h1>
+<p>Chapter 7, Applications of Integration. A differential equation links a function to its derivative. Separable ones are solved by putting all the \(y\)'s on one side and the \(x\)'s on the other, then integrating. Euler's method gives numbers when you can't solve exactly.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Separate the variables, y with dy,<br>x with dx, integrate, then C is nearby.</p><p class="rx">\(\frac{dy}{dx} = g(x)h(y) \Rightarrow \int\frac{dy}{h(y)} = \int g(x)\,dx\)</p></div><div class="rh"><p class="rl">Rate is proportional to the amount you&#x27;ve got?<br>Exponential growth or decay, that&#x27;s the lot.</p><p class="rx">\(y' = ky \Rightarrow y = y_0e^{kt}\)</p></div></section>
+<p><b>Key idea:</b> Separable: \(\frac{dy}{dx} = g(x)h(y)\) gives \(\int\frac{dy}{h(y)} = \int g(x)\,dx\); use the initial condition to find \(C\). \(y' = ky\) has solution \(y = y_0e^{kt}\) (growth if \(k > 0\), decay if \(k < 0\)). Newton's cooling: \(T' = -k(T - T_s)\) gives \(T = T_s + (T_0 - T_s)e^{-kt}\). Euler's method: \(y_{n+1} = y_n + h\,F(x_n, y_n)\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Solve \(\frac{dy}{dx} = 2x\), \(y(0) = 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 + C\)</span><span class="wn">use y(0) = 3</span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = x^2 + 3\)</span></p>
+<p class="q"><b>Q2. Solve \(\frac{dy}{dx} = 3y\), \(y(0) = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \int\frac{dy}y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int3\,dx \Rightarrow \ln|y| = 3x + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle Ae^{3x}\), and \(\displaystyle A = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2e^{3x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 2e^{3x}\)</span></p>
+<p class="q"><b>Q3. Solve \(\frac{dy}{dx} = \frac xy\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\,dy\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\,dx\)</span><span class="wn">separate</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{y^2}2\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}2 + C\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + K\)</span><span class="wn">K = 2C</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y^2 = x^2 + K\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Solve \(\frac{dy}{dx} = xy\), \(y(0) = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \int\frac{dy}y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int x\,dx \Rightarrow \ln|y| = \frac{x^2}2 + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle Ae^{x^2/2}\), \(\displaystyle A = 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^{x^2/2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = e^{x^2/2}\)</span></p>
+<p class="q"><b>Q5. A substance has a half-life of 10 years. Starting with 80 g, how much is left after 25 years?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 80\left(\frac12\right)^{t/10}\)</span><span class="wn">halves every 10 years</span></div><div class="wr"><span class="wl">\(\displaystyle m(25)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 80\left(\frac12\right)^{2.5}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 14.1\text{ g}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> about \(14.1\) g</span></p>
+<p class="q"><b>Q6. Tea at 90°C is left in a 20°C room. After 10 minutes it is 60°C. When will it reach 30°C?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle T - 20\)</span><span class="we">=</span><span class="wv">\(\displaystyle 70e^{-kt}\)</span><span class="wn">Newton&#x27;s cooling</span></div><div class="wr"><span class="wl">\(\displaystyle 40\)</span><span class="we">=</span><span class="wv">\(\displaystyle 70e^{-10k} \Rightarrow k = \frac{\ln(7/4)}{10}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 10\)</span><span class="we">=</span><span class="wv">\(\displaystyle 70e^{-kt} \Rightarrow t = \frac{\ln7}k\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{10\ln7}{\ln(7/4)} \approx 34.8\text{ min}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> about \(34.8\) minutes</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Use Euler's method with \(h = 0.1\) to estimate \(y(0.2)\) for \(y' = x + y\), \(y(0) = 1\). Compare with the exact \(y = 2e^x - x - 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y_1\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 0.1(0 + 1) = 1.1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1.1 + 0.1(0.1 + 1.1) = 1.22\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y(0.2)\)</span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 1.22\)</span><span class="wn"></span></div><div class="wr"><span class="wl">exact</span><span class="we">=</span><span class="wv">\(\displaystyle 2e^{0.2} - 1.2 \approx 1.2428\)</span><span class="wn">Euler underestimates here</span></div></div>
+<p><span class="ans"><b>Answer:</b> Euler \(1.22\); exact \(1.2428\)</span></p>
+<p class="q"><b>Q8. A tank holds 100 L of brine with 10 kg of salt. Pure water flows in at 5 L/min and the mixture flows out at 5 L/min. How much salt is left after 20 minutes?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dy}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{y}{100}\cdot5 = -\frac y{20}\)</span><span class="wn">out-rate × concentration</span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10e^{-t/20}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y(20)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10e^{-1}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3.68\text{ kg}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> about \(3.68\) kg</span></p>
+<p><b>Try it yourself:</b> Solve \(\frac{dy}{dx} = \frac{y}{x}\), \(y(1) = 2\). (Answer: \(y = 2x\))</p>
+<section class="quiz" id="quiz" data-slug="u7-7"><script type="application/json">[{"q": "y′ = 3y, y(0) = 2. Find y(1) (2 decimals).", "s": ["y = 2e^(3x)"], "hl": false, "u": "", "t": "num", "a": 40.171}, {"q": "y′ = xy, y(0) = 1. Find y(2) (3 decimals).", "s": ["y = e^(x²/2)"], "hl": false, "u": "", "t": "num", "a": 7.389}, {"q": "Half-life 10 years, start 80 g. Grams after 25 years (2 decimals)?", "s": ["80(1/2)^2.5"], "hl": false, "u": "", "t": "num", "a": 14.142}, {"q": "Euler, h = 0.1, y′ = x + y, y(0) = 1. Estimate of y(0.2)?", "s": ["1.1, then 1.1 + 0.1(1.2)"], "hl": false, "u": "", "t": "num", "a": 1.22}, {"q": "Brine tank, y′ = −y/20, y(0) = 10. Salt after 20 min (2 decimals)?", "s": ["10e^(−1)"], "hl": false, "u": "", "t": "num", "a": 3.679}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.2 Volumes: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="7.2 Volumes worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>7.2 Volumes: step-by-step questions</h1>
+<p>Chapter 7, Applications of Integration. Slice a solid into thin pieces, find the area of each slice, and integrate. Spinning a region around an axis gives disks (or washers, with a hole).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Slice it thin, find the area, add it all up:<br>pi r squared for a disk, then integrate, fill your cup.</p><p class="rx">\(V = \int_a^b A(x)\,dx = \pi\int_a^b r^2\,dx\)</p></div><div class="rh"><p class="rl">A washer has a hole, so outer minus inner,<br>square each radius first, and you&#x27;re a winner.</p><p class="rx">\(V = \pi\int(R^2 - r^2)\,dx\)</p></div></section>
+<p><b>Key idea:</b> \(V = \int_a^bA(x)\,dx\) where \(A(x)\) is the area of the slice. Disk: \(A = \pi r^2\). Washer: \(A = \pi(R^2 - r^2)\), outer radius \(R\), inner \(r\). Spinning about the \(y\)-axis: write radii in terms of \(y\) and integrate \(dy\). About another line: the radius is the distance to that line.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Spin \(y = \sqrt x\), \(0 \le x \le 1\), about the \(x\)-axis. Find the volume.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_0^1(\sqrt x)^2\,dx = \pi\int_0^1x\,dx\)</span><span class="wn">disk, r = √x</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac\pi2\)</span></p>
+<p class="q"><b>Q2. Spin \(y = x\), \(0 \le x \le 2\), about the \(x\)-axis. Find the volume.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_0^2x^2\,dx = \pi\left[\frac{x^3}3\right]_0^2\)</span><span class="wn">a cone</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{8\pi}3\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle \frac13\pi r^2h = \frac13\pi(4)(2)\)</span><span class="wn">cone formula agrees</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{8\pi}{3}\)</span></p>
+<p class="q"><b>Q3. Show that a sphere of radius \(r\) has volume \(\frac43\pi r^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">slice radius\(\displaystyle ^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle r^2 - x^2\)</span><span class="wn">circle x² + y² = r²</span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_{-r}^r(r^2 - x^2)\,dx = \pi\left[r^2x - \frac{x^3}3\right]_{-r}^r\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\left(2r^3 - \frac23r^3\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac43\pi r^3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac43\pi r^3\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Spin the region between \(y = x\) and \(y = x^2\) about the \(x\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle R = x,\ r\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2\)</span><span class="wn">washer, 0 ≤ x ≤ 1</span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_0^1(x^2 - x^4)\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\left(\frac13 - \frac15\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2\pi}{15}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2\pi}{15}\)</span></p>
+<p class="q"><b>Q5. Spin the region between \(y = x^3\), the \(y\)-axis and \(y = 8\) about the \(y\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle y^{1/3}\)</span><span class="wn">radius in terms of y</span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_0^8y^{2/3}\,dy = \pi\left[\frac35y^{5/3}\right]_0^8\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\cdot\frac35\cdot32\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{96\pi}5\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{96\pi}{5}\)</span></p>
+<p class="q"><b>Q6. Spin the region between \(y = x^2\) and \(y = 1\) about the line \(y = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">radius</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - x^2\)</span><span class="wn">distance down to the curve</span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_{-1}^1(1 - x^2)^2\,dx = \pi\int_{-1}^1(1 - 2x^2 + x^4)\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\left(2 - \frac43 + \frac25\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{16\pi}{15}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{16\pi}{15}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A solid has the disk \(x^2 + y^2 \le 1\) as its base. Slices across the \(x\)-axis are squares. Find its volume.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">side</span><span class="we">=</span><span class="wv">\(\displaystyle 2\sqrt{1 - x^2}\)</span><span class="wn">from bottom to top of the circle</span></div><div class="wr"><span class="wl">\(\displaystyle A(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4(1 - x^2)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-1}^14(1 - x^2)\,dx = 4\cdot\frac43\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{16}3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{16}{3}\)</span></p>
+<p class="q"><b>Q8. Show that a pyramid with a square base of side \(L\) and height \(h\) has volume \(\frac13L^2h\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">side at depth \(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{L}hy\)</span><span class="wn">similar triangles, y from the tip</span></div><div class="wr"><span class="wl">\(\displaystyle A(y)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{L^2}{h^2}y^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{L^2}{h^2}\int_0^hy^2\,dy = \frac{L^2}{h^2}\cdot\frac{h^3}3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13L^2h\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13L^2h\)</span></p>
+<p><b>Try it yourself:</b> Spin \(y = x^2\), \(0 \le x \le 2\), about the \(x\)-axis. (Answer: \(\frac{32\pi}{5}\))</p>
+<section class="quiz" id="quiz" data-slug="u7-2"><script type="application/json">[{"q": "Spin y = √x, 0 ≤ x ≤ 4, about the x-axis. Volume (3 decimals)?", "s": ["π ∫₀⁴ x dx = 8π"], "hl": false, "u": "", "t": "num", "a": 25.1327}, {"q": "Region between y = x and y = x², about the x-axis (3 decimals)?", "s": ["washer: π(1/3 − 1/5) = 2π/15"], "hl": false, "u": "", "t": "num", "a": 0.4189}, {"q": "Cone of radius 3 and height 4 by integration (2 decimals)?", "s": ["π ∫₀⁴ (3x/4)² dx = 12π"], "hl": false, "u": "", "t": "num", "a": 37.699}, {"q": "Base x² + y² ≤ 1, square slices. Volume (3 decimals)?", "s": ["∫ 4(1 − x²) dx from −1 to 1"], "hl": false, "u": "", "t": "num", "a": 5.3333}, {"q": "Spin y = x², 0 ≤ x ≤ 2, about the x-axis (3 decimals)?", "s": ["π ∫₀² x⁴ dx = 32π/5"], "hl": false, "u": "", "t": "num", "a": 20.106}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

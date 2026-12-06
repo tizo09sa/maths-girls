@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.5 Area of a Surface of Revolution: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="7.5 Area of a Surface of Revolution worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>7.5 Area of a Surface of Revolution: step-by-step questions</h1>
+<p>Chapter 7, Applications of Integration. Spin a curve around an axis and it sweeps out a surface. Each tiny piece of curve sweeps a thin band: its circumference times its slanted length.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Two pi times radius, times the tiny arc length, ds:<br>add up the bands, and the surface is no guess.</p><p class="rx">\(S = \int2\pi y\,ds\)</p></div><div class="rh"><p class="rl">Gabriel&#x27;s horn holds paint you can pour,<br>but to paint its outside you&#x27;d need ever more.</p><p class="rx">finite volume, infinite surface</p></div></section>
+<p><b>Key idea:</b> Spinning about the \(x\)-axis: \(S = \int_a^b2\pi y\sqrt{1 + (y')^2}\,dx\). About the \(y\)-axis: \(S = \int_a^b2\pi x\sqrt{1 + (y')^2}\,dx\). The radius is the distance from the curve to the axis; \(ds = \sqrt{1 + (y')^2}\,dx\) is the same as in arc length (7.4).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Show that a sphere of radius \(r\) has surface area \(4\pi r^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y = \sqrt{r^2 - x^2}\), \(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-x}{\sqrt{r^2 - x^2}}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\sqrt{1 + (y')^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{r^2 - x^2}\cdot\frac{r}{\sqrt{r^2 - x^2}} = r\)</span><span class="wn">it simplifies to r</span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-r}^r2\pi r\,dx = 2\pi r\cdot2r\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi r^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\pi r^2\)</span></p>
+<p class="q"><b>Q2. Spin \(y = x\), \(0 \le x \le 3\), about the \(x\)-axis (a cone). Find the surface area.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \sqrt{1 + (y')^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^32\pi x\sqrt2\,dx = 2\sqrt2\pi\cdot\frac92\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 9\sqrt2\pi \approx 39.99\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(9\sqrt2\,\pi\)</span></p>
+<p class="q"><b>Q3. Spin \(y = 2\), \(0 \le x \le 5\), about the \(x\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^52\pi(2)\sqrt{1 + 0}\,dx\)</span><span class="wn">a cylinder</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 20\pi\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle 2\pi rh = 2\pi(2)(5)\)</span><span class="wn">matches</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(20\pi\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Spin \(y = x^3\), \(0 \le x \le 1\), about the \(x\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^12\pi x^3\sqrt{1 + 9x^4}\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle u = 1 + 9x^4\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 36x^3dx\)</span><span class="wn">limits 1 to 10</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2\pi}{36}\int_1^{10}u^{1/2}du = \frac\pi{18}\cdot\frac23\left(10^{3/2} - 1\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi{27}\left(10\sqrt{10} - 1\right) \approx 3.563\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{\pi}{27}(10\sqrt{10} - 1)\)</span></p>
+<p class="q"><b>Q5. Spin \(y = \sqrt x\), \(1 \le x \le 4\), about the \(x\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\sqrt{1 + (y')^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt x\sqrt{1 + \frac1{4x}} = \sqrt{x + \frac14}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\int_1^4\left(x + \frac14\right)^{1/2}dx = \frac{4\pi}3\left[\left(x + \frac14\right)^{3/2}\right]_1^4\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4\pi}3\left(\frac{17\sqrt{17}}8 - \frac{5\sqrt5}8\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi6\left(17\sqrt{17} - 5\sqrt5\right) \approx 30.85\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{\pi}{6}(17\sqrt{17} - 5\sqrt5)\)</span></p>
+<p class="q"><b>Q6. Spin \(y = x^2\), \(0 \le x \le 1\), about the \(y\)-axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^12\pi x\sqrt{1 + 4x^2}\,dx\)</span><span class="wn">radius is x now</span></div><div class="wr"><span class="wl">\(\displaystyle u = 1 + 4x^2\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 8x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2\pi}8\cdot\frac23\left(5^{3/2} - 1\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi6\left(5\sqrt5 - 1\right) \approx 5.330\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{\pi}{6}(5\sqrt5 - 1)\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Show that the band of a sphere of radius \(r\) between \(x = a\) and \(x = a + h\) has area \(2\pi rh\), wherever it is cut.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2\pi y\sqrt{1 + (y')^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi r\)</span><span class="wn">from Q1</span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_a^{a+h}2\pi r\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi rh\)</span><span class="wn">does not depend on a</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\pi rh\)</span></p>
+<p class="q"><b>Q8. Spin \(y = \frac1x\), \(x \ge 1\), about the \(x\)-axis. Show the volume is finite but the surface area is infinite.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\int_1^\infty\frac{dx}{x^2} = \pi\)</span><span class="wn">converges (6.6)</span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_1^\infty\frac{2\pi}x\sqrt{1 + \frac1{x^4}}\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">\(\displaystyle \ge\)</span><span class="wv">\(\displaystyle \int_1^\infty\frac{2\pi}x\,dx\)</span><span class="wn">the root is at least 1</span></div><div class="wr fin full"><span class="wf">That diverges, so \(\displaystyle S = \infty\)</span><span class="wn">comparison test</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(V = \pi\), \(S\) infinite</span></p>
+<p><b>Try it yourself:</b> Spin \(y = 3\), \(0 \le x \le 4\), about the \(x\)-axis. (Answer: \(24\pi\))</p>
+<section class="quiz" id="quiz" data-slug="u7-5"><script type="application/json">[{"q": "Surface area of a sphere of radius 2 (2 decimals)?", "s": ["4π(2²)"], "hl": false, "u": "", "t": "num", "a": 50.265}, {"q": "Spin y = 2, 0 ≤ x ≤ 5, about the x-axis (2 decimals)?", "s": ["2π(2)(5) = 20π"], "hl": false, "u": "", "t": "num", "a": 62.832}, {"q": "Spin y = x³, 0 ≤ x ≤ 1, about the x-axis (3 decimals)?", "s": ["(π/27)(10√10 − 1)"], "hl": false, "u": "", "t": "num", "a": 3.5631}, {"q": "Spin y = x², 0 ≤ x ≤ 1, about the y-axis (3 decimals)?", "s": ["(π/6)(5√5 − 1)"], "hl": false, "u": "", "t": "num", "a": 5.3304}, {"q": "Gabriel's horn (y = 1/x, x ≥ 1) has?", "s": ["V = π but S diverges"], "hl": false, "u": "", "t": "mc", "c": ["Finite surface, infinite volume", "Finite volume, infinite surface", "Both finite"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
