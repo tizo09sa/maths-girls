@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.6 Applications to Physics and Engineering: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="7.6 Applications to Physics and Engineering worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>7.6 Applications to Physics and Engineering: step-by-step questions</h1>
+<p>Chapter 7, Applications of Integration. Work, water pressure and balance points are all "add up lots of small pieces" problems. Find what one thin slice contributes, then integrate.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Work is force times distance, slice by slice;<br>for a spring it&#x27;s k x, integrate, that&#x27;s nice.</p><p class="rx">\(W = \int_a^bF(x)\,dx\), \(F = kx\)</p></div><div class="rh"><p class="rl">Pressure grows with depth, rho g d,<br>times the strip&#x27;s area, then add up, you&#x27;ll see.</p><p class="rx">force on a strip \(= \rho g \times \text{depth} \times \text{area}\)</p></div></section>
+<p><b>Key idea:</b> Work: \(W = \int_a^bF(x)\,dx\) (joules). Hooke's law: \(F = kx\). Pumping: work on a slice = weight of slice × distance lifted; water has \(\rho = 1000\) kg/m³, \(g = 9.8\) m/s². Hydrostatic force on a strip at depth \(d\): \(\rho g\,d\times\) (strip area). Centroid of a region under \(y = f(x)\): \(\bar x = \frac1A\int xf\,dx\), \(\bar y = \frac1A\int\frac12f^2\,dx\). Pappus: volume = area × distance travelled by the centroid.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. A force \(F(x) = 3x^2\) newtons moves an object from \(x = 0\) to \(x = 2\) m. Find the work.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^23x^2\,dx = \left[x^3\right]_0^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\text{ J}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\) J</span></p>
+<p class="q"><b>Q2. A force of 10 N stretches a spring 0.2 m. How much work stretches it 0.3 m from its natural length?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 10\)</span><span class="we">=</span><span class="wv">\(\displaystyle k(0.2) \Rightarrow k = 50\) N/m</span><span class="wn">Hooke&#x27;s law</span></div><div class="wr"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{0.3}50x\,dx = 25(0.3)^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2.25\text{ J}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2.25\) J</span></p>
+<p class="q"><b>Q3. Find the centroid of the region under \(y = x^2\), \(0 \le x \le 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1x^2\,dx = \frac13\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \bar x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\int_0^1x\cdot x^2\,dx = \frac34\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \bar y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\int_0^1\frac12x^4\,dx = \frac3{10}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">centroid</span><span class="we">=</span><span class="wv">\(\displaystyle \left(\frac34, \frac3{10}\right)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(\frac34, \frac{3}{10}\right)\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. A 20 m rope weighing 2 N/m hangs from a roof. How much work pulls it all up?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">The piece \(\displaystyle x\) m below the top is lifted \(\displaystyle x\) m</span><span class="wn">slice of length dx</span></div><div class="wr"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{20}2x\,dx = \left[x^2\right]_0^{20}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 400\text{ J}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(400\) J</span></p>
+<p class="q"><b>Q5. A cylindrical tank of radius 1 m and height 3 m is full of water. Find the work to pump it all out over the top.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">slice weight</span><span class="we">=</span><span class="wv">\(\displaystyle 1000\cdot9.8\cdot\pi(1)^2\,dx\)</span><span class="wn">slice at depth x</span></div><div class="wr"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^39800\pi x\,dx = 9800\pi\cdot\frac92\)</span><span class="wn">lifted x metres</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 44100\pi \approx 1.39\times10^5\text{ J}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(44\,100\pi \approx 138\,500\) J</span></p>
+<p class="q"><b>Q6. A vertical rectangular gate 2 m wide and 3 m tall has its top at the water surface. Find the force of the water on it.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">strip force</span><span class="we">=</span><span class="wv">\(\displaystyle \rho g\,x\cdot2\,dx\)</span><span class="wn">depth x, width 2</span></div><div class="wr"><span class="wl">\(\displaystyle F\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^39800\cdot2x\,dx = 19600\cdot\frac92\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 88200\text{ N}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(88\,200\) N</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the centroid of a semicircular region of radius \(r\) (flat side on the \(x\)-axis).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \bar x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">symmetry</span></div><div class="wr"><span class="wl">\(\displaystyle M_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-r}^r\frac12(r^2 - x^2)\,dx = \frac23r^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\pi r^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \bar y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2r^3/3}{\pi r^2/2} = \frac{4r}{3\pi}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(0, \frac{4r}{3\pi}\right)\)</span></p>
+<p class="q"><b>Q8. Use Pappus's theorem to find the volume of a doughnut made by spinning a circle of radius 1 whose centre is 3 from the axis.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">area</span><span class="we">=</span><span class="wv">\(\displaystyle \pi(1)^2 = \pi\)</span><span class="wn"></span></div><div class="wr"><span class="wl">centroid travels</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi(3) = 6\pi\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi\cdot6\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 6\pi^2 \approx 59.2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(6\pi^2\)</span></p>
+<p><b>Try it yourself:</b> A spring needs 6 N to hold it 0.1 m stretched. Find the work to stretch it 0.2 m. (Answer: \(1.2\) J)</p>
+<section class="quiz" id="quiz" data-slug="u7-6"><script type="application/json">[{"q": "Work by F = 3x² N from 0 to 2 m (J)?", "s": ["∫₀² 3x² dx"], "hl": false, "u": "", "t": "num", "a": 8.0}, {"q": "10 N stretches a spring 0.2 m. Work to stretch it 0.3 m (J)?", "s": ["k = 50: 25(0.3)²"], "hl": false, "u": "", "t": "num", "a": 2.25}, {"q": "Work to lift a 20 m rope weighing 2 N/m (J)?", "s": ["∫₀²⁰ 2x dx"], "hl": false, "u": "", "t": "num", "a": 400.0}, {"q": "x̄ for the region under y = x², 0 ≤ x ≤ 1?", "s": ["3 ∫ x³ dx"], "hl": false, "u": "", "t": "num", "a": 0.75}, {"q": "Pappus: circle radius 1, centre 3 from the axis. Volume (2 decimals)?", "s": ["π × 6π"], "hl": false, "u": "", "t": "num", "a": 59.218}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

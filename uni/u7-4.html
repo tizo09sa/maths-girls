@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.4 Arc Length: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="7.4 Arc Length worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>7.4 Arc Length: step-by-step questions</h1>
+<p>Chapter 7, Applications of Integration. To measure a curve, add up tiny straight pieces. By Pythagoras each piece is \(\sqrt{1 + (y')^2}\,dx\) long.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Pythagoras, tiny: one plus slope squared,<br>square-root it, integrate, the length is declared.</p><p class="rx">\(L = \int_a^b\sqrt{1 + (y')^2}\,dx\)</p></div><div class="rh"><p class="rl">Most arc lengths are nasty, so look for a square,<br>one plus slope squared is a perfect pair.</p><p class="rx">\(1 + (y')^2 = (\dots)^2\)</p></div></section>
+<p><b>Key idea:</b> \(L = \int_a^b\sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx\). For \(x = g(y)\): \(L = \int_c^d\sqrt{1 + \left(\frac{dx}{dy}\right)^2}\,dy\). Arc length function: \(s(x) = \int_a^x\sqrt{1 + f'(t)^2}\,dt\). Exam curves are chosen so that \(1 + (y')^2\) is a perfect square; otherwise use Simpson's rule (6.5).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the length of \(y = \frac23x^{3/2}\) from \(x = 0\) to \(x = 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^{1/2}\), so \(\displaystyle 1 + (y')^2 = 1 + x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^3\sqrt{1 + x}\,dx = \left[\frac23(1 + x)^{3/2}\right]_0^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac23(8 - 1)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{14}3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{14}{3}\)</span></p>
+<p class="q"><b>Q2. Find the length of \(y = 2x + 1\) from \(x = 0\) to \(x = 3\), and check it.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^3\sqrt{1 + 4}\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3\sqrt5 \approx 6.708\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: distance from \(\displaystyle (0, 1)\) to \(\displaystyle (3, 7)\) is \(\displaystyle \sqrt{9 + 36} = \sqrt{45}\)</span><span class="wn">same</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3\sqrt5\)</span></p>
+<p class="q"><b>Q3. Use arc length to find a quarter of the unit circle, \(y = \sqrt{1 - x^2}\), \(0 \le x \le 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-x}{\sqrt{1 - x^2}}\), so \(\displaystyle 1 + (y')^2 = \frac1{1 - x^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\frac{dx}{\sqrt{1 - x^2}} = \left[\sin^{-1}x\right]_0^1\)</span><span class="wn">improper at 1, but fine</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac\pi2\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the length of \(y = x^{3/2}\) from \(x = 0\) to \(x = 4\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac32x^{1/2}\), so \(\displaystyle 1 + (y')^2 = 1 + \frac94x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^4\left(1 + \frac94x\right)^{1/2}dx = \left[\frac{8}{27}\left(1 + \frac94x\right)^{3/2}\right]_0^4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{8}{27}\left(10\sqrt{10} - 1\right) \approx 9.073\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{8}{27}(10\sqrt{10} - 1)\)</span></p>
+<p class="q"><b>Q5. Find the length of \(y = \frac{x^3}6 + \frac1{2x}\) from \(x = 1\) to \(x = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}2 - \frac1{2x^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 1 + (y')^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^4}4 + \frac12 + \frac1{4x^4} = \left(\frac{x^2}2 + \frac1{2x^2}\right)^2\)</span><span class="wn">perfect square</span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_1^2\left(\frac{x^2}2 + \frac1{2x^2}\right)dx = \left[\frac{x^3}6 - \frac1{2x}\right]_1^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{13}{12} - \left(-\frac13\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{17}{12}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{17}{12}\)</span></p>
+<p class="q"><b>Q6. Find the length of \(y = \ln(\cos x)\) from \(x = 0\) to \(x = \frac\pi4\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\tan x\), so \(\displaystyle 1 + (y')^2 = \sec^2x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{\pi/4}\sec x\,dx = \left[\ln|\sec x + \tan x|\right]_0^{\pi/4}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln\left(\sqrt2 + 1\right) \approx 0.881\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln(\sqrt2 + 1)\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the arc length function \(s(x)\) for \(y = \frac23x^{3/2}\) starting at \(x = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle s(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^x\sqrt{1 + t}\,dt\)</span><span class="wn">from Q1</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac23\left[(1 + x)^{3/2} - 1\right]\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle s(3) = \frac23(8 - 1) = \frac{14}3\)</span><span class="wn">matches Q1</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(s(x) = \frac23\left[(1+x)^{3/2} - 1\right]\)</span></p>
+<p class="q"><b>Q8. Find the length of the hanging-chain curve \(y = \frac12(e^x + e^{-x})\) from \(x = 0\) to \(x = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(e^x - e^{-x})\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 1 + (y')^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + \frac14(e^{2x} - 2 + e^{-2x}) = \frac14(e^x + e^{-x})^2\)</span><span class="wn">perfect square</span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\frac12(e^x + e^{-x})\,dx = \left[\frac12(e^x - e^{-x})\right]_0^1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\left(e - \frac1e\right) \approx 1.175\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12\left(e - e^{-1}\right)\)</span></p>
+<p><b>Try it yourself:</b> Find the length of \(y = \frac23(x - 1)^{3/2}\) from \(x = 1\) to \(x = 4\). (Answer: \(\frac{14}{3}\))</p>
+<section class="quiz" id="quiz" data-slug="u7-4"><script type="application/json">[{"q": "Length of y = (2/3)x^(3/2), 0 ≤ x ≤ 3 (3 decimals)?", "s": ["∫ √(1 + x) dx = 14/3"], "hl": false, "u": "", "t": "num", "a": 4.6667}, {"q": "Length of y = 2x + 1, 0 ≤ x ≤ 3 (3 decimals)?", "s": ["3√5"], "hl": false, "u": "", "t": "num", "a": 6.7082}, {"q": "Length of y = x³/6 + 1/(2x), 1 ≤ x ≤ 2 (3 decimals)?", "s": ["perfect square: 17/12"], "hl": false, "u": "", "t": "num", "a": 1.4167}, {"q": "Length of y = ln(cos x), 0 ≤ x ≤ π/4 (3 decimals)?", "s": ["∫ sec x dx = ln(√2 + 1)"], "hl": false, "u": "", "t": "num", "a": 0.8814}, {"q": "Length of y = x^(3/2), 0 ≤ x ≤ 4 (3 decimals)?", "s": ["(8/27)(10√10 − 1)"], "hl": false, "u": "", "t": "num", "a": 9.0734}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
