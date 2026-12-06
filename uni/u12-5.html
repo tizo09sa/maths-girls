@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.5 Triple Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="12.5 Triple Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>12.5 Triple Integrals: step-by-step questions</h1>
+<p>Chapter 12, Multiple Integrals. A triple integral \(\iiint_E f\,dV\) adds \(f\) over a solid. Do three single integrals from the inside out. With \(f = 1\) it gives the volume of the solid.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Three integrals stacked, inside to out,<br>z first, then y, then x, no doubt.</p><p class="rx">\(\int\int\int f\,dz\,dy\,dx\)</p></div><div class="rh"><p class="rl">Bottom surface up to the top,<br>then the shadow below, and that&#x27;s your stop.</p><p class="rx">\(z\) from \(u_1(x,y)\) to \(u_2(x,y)\)</p></div></section>
+<p><b>Key idea:</b> For a solid between surfaces \(z = u_1(x,y)\) and \(z = u_2(x,y)\) over a shadow region \(D\): \(\iiint_E f\,dV = \iint_D\left[\int_{u_1}^{u_2}f\,dz\right]dA\). Volume \(= \iiint_E 1\,dV\). Mass, moments and centre of mass work as in 12.4 with \(dV\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int_0^1\int_0^2\int_0^3 xyz\,dz\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1x\,dx\cdot\int_0^2y\,dy\cdot\int_0^3z\,dz\)</span><span class="wn">it splits</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\cdot2\cdot\frac92\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac92\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac92\)</span></p>
+<p class="q"><b>Q2. Find the volume of the box \([0,2]\times[0,3]\times[0,4]\) with a triple integral.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^2\int_0^3\int_0^4 1\,dz\,dy\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\times3\times4 = 24\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(24\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int_0^1\int_0^x\int_0^{y}6\,dz\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle 6y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">middle</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^x 6y\,dy = 3x^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^13x^2dx = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the volume of the tetrahedron bounded by \(x + y + z = 1\) and the coordinate planes.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\) to \(\displaystyle 1 - x - y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^{1-x}(1 - x - y)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(1-x)^2}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\frac{(1-x)^2}{2}dx = \frac16\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac16\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac16\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\iiint_E z\,dV\) where \(E\) is that same tetrahedron.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{1-x-y}z\,dz = \frac{(1-x-y)^2}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">middle</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{1-x}\frac{(1-x-y)^2}{2}dy = \frac{(1-x)^3}{6}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\frac{(1-x)^3}{6}dx = \frac1{24}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac1{24}\)</span></p>
+<p class="q"><b>Q6. Find the volume under \(z = x^2 + y^2\) over the square \([0,1]\times[0,1]\), written as a triple integral.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^1\int_0^{x^2+y^2}dz\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^1(x^2 + y^2)\,dy\,dx = \int_0^1\left(x^2 + \frac13\right)dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac23\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac23\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the centre of mass of the uniform tetrahedron \(x + y + z \le 1\), \(x,y,z\ge0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac16\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle M_{xy}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \iiint z\,dV = \frac1{24}\)</span><span class="wn">from Q5</span></div><div class="wr"><span class="wl">\(\displaystyle \bar z\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1/24}{1/6} = \frac14\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">By symmetry, \(\displaystyle (\bar x, \bar y, \bar z) = \left(\frac14, \frac14, \frac14\right)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(\frac14,\frac14,\frac14\right)\)</span></p>
+<p class="q"><b>Q8. Set up and evaluate the volume of the solid bounded by \(y = x^2\), \(z = 0\), \(y + z = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Shadow: \(\displaystyle x^2 \le y \le 1\), \(\displaystyle -1 \le x \le 1\); \(\displaystyle z\) from 0 to \(\displaystyle 1 - y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-1}^1\int_{x^2}^1(1 - y)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \left[y - \frac{y^2}{2}\right]_{x^2}^1 = \frac12 - x^2 + \frac{x^4}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac x2 - \frac{x^3}{3} + \frac{x^5}{10}\right]_{-1}^1 = 2\left(\frac12 - \frac13 + \frac1{10}\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{8}{15}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac8{15}\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int_0^1\int_0^1\int_0^1(x + y + z)\,dz\,dy\,dx\). (Answer: \(\frac12 + \frac12 + \frac12 = \frac32\))</p>
+<section class="quiz" id="quiz" data-slug="u12-5"><script type="application/json">[{"q": "∫₀¹ ∫₀¹ ∫₀¹ 8 dz dy dx = ?", "s": ["8 × volume 1"], "hl": false, "u": "", "t": "num", "a": 8.0}, {"q": "∫₀² ∫₀² ∫₀² 1 dz dy dx = ?", "s": ["2 × 2 × 2"], "hl": false, "u": "", "t": "num", "a": 8.0}, {"q": "∫₀¹ ∫₀¹ ∫₀¹ z dz dy dx = ?", "s": ["½ × 1 × 1"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Volume of x + y + z ≤ 1, all ≥ 0 (as a fraction like 1/6).", "s": ["base area ½, height 1, ⅓ × ½ × 1"], "hl": false, "u": "", "t": "num", "a": 0.16666666666666666}, {"q": "∫₀¹ ∫₀¹ ∫₀¹ xyz dz dy dx = ?", "s": ["½ × ½ × ½"], "hl": false, "u": "", "t": "num", "a": 0.125}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

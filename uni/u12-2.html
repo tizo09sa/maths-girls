@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.2 Double Integrals over General Regions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="12.2 Double Integrals over General Regions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>12.2 Double Integrals over General Regions: step-by-step questions</h1>
+<p>Chapter 12, Multiple Integrals. When the region isn't a rectangle, the inside limits become functions. Sketch the region first. Sometimes swapping the order of integration turns an impossible integral into an easy one.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Sketch it first, don&#x27;t skip that part,<br>the limits come from the picture&#x27;s art.</p><p class="rx">bottom curve to top curve, then left to right</p></div><div class="rh"><p class="rl">Stuck on the inside? Swap the order round,<br>redraw the region, and new limits are found.</p><p class="rx">\(\int_0^1\int_x^1 e^{y^2}dy\,dx = \int_0^1\int_0^y e^{y^2}dx\,dy\)</p></div></section>
+<p><b>Key idea:</b> Type I: \(\int_a^b\int_{g_1(x)}^{g_2(x)}f\,dy\,dx\) (bottom curve to top curve). Type II: \(\int_c^d\int_{h_1(y)}^{h_2(y)}f\,dx\,dy\) (left curve to right curve). Outer limits are always numbers. Area of \(D = \iint_D 1\,dA\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int_0^1\int_0^x 2y\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle [y^2]_0^x = x^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1x^2\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int_0^2\int_{x^2}^{2x}x\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle x(2x - x^2) = 2x^2 - x^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac{2x^3}{3} - \frac{x^4}{4}\right]_0^2 = \frac{16}{3} - 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac43\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac43\)</span></p>
+<p class="q"><b>Q3. Find the area between \(y = x\) and \(y = x^2\) using a double integral.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">They meet</span><span class="we">=</span><span class="wv">\(\displaystyle x = 0, 1\)</span><span class="wn">x = x²</span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_{x^2}^{x}1\,dy\,dx = \int_0^1(x - x^2)\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12 - \frac13 = \frac16\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac16\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\iint_D xy\,dA\) where \(D\) is bounded by \(y = x\), \(y = 0\), \(x = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle D\):</span><span class="we">=</span><span class="wv">\(\displaystyle 0\le x\le2\), \(\displaystyle 0\le y\le x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^x xy\,dy = \frac{x^3}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^2\frac{x^3}{2}dx = \frac{16}{8}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q5. Reverse the order and evaluate \(\int_0^1\int_x^1 e^{y^2}\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle e^{y^2}\) has no simple antiderivative, so swap</span><span class="wn">key move</span></div><div class="wr full"><span class="wf">Region: \(\displaystyle 0 \le x \le y\), \(\displaystyle 0 \le y \le 1\)</span><span class="wn">triangle</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^y e^{y^2}\,dx\,dy = \int_0^1ye^{y^2}\,dy\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac12e^{y^2}\right]_0^1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(e - 1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{e-1}{2}\)</span></p>
+<p class="q"><b>Q6. Find the volume under \(z = x + 2y\) above the region between \(y = x^2\) and \(y = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-1}^1\int_{x^2}^1(x + 2y)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \left[xy + y^2\right]_{x^2}^1 = x + 1 - x^3 - x^4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">outside</span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac{x^2}{2} + x - \frac{x^4}{4} - \frac{x^5}{5}\right]_{-1}^1\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0 + 2 - 0 - \frac25\)</span><span class="wn">odd powers cancel</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac85\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac85\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Reverse the order: \(\int_0^4\int_{\sqrt x}^2 f(x,y)\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Region: \(\displaystyle \sqrt x \le y \le 2\), \(\displaystyle 0 \le x \le 4\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">So \(\displaystyle 0 \le x \le y^2\) and \(\displaystyle 0 \le y \le 2\)</span><span class="wn">y = √x means x = y²</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^2\int_0^{y^2}f(x,y)\,dx\,dy\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\int_0^2\int_0^{y^2}f\,dx\,dy\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int_0^1\int_{y}^{1}\sin(x^2)\,dx\,dy\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Swap: \(\displaystyle 0 \le y \le x\), \(\displaystyle 0 \le x \le 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^x\sin(x^2)\,dy\,dx = \int_0^1x\sin(x^2)\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[-\frac12\cos(x^2)\right]_0^1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(1 - \cos1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{1-\cos1}{2} \approx 0.230\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int_0^1\int_0^{x}1\,dy\,dx\). (Answer: \(\int_0^1 x\,dx = \frac12\), the area of a triangle)</p>
+<section class="quiz" id="quiz" data-slug="u12-2"><script type="application/json">[{"q": "∫₀¹ ∫₀ˣ 1 dy dx = ?", "s": ["∫₀¹ x dx"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "∫₀¹ ∫₀ʸ 6x dx dy = ?", "s": ["inside 3y²", "∫₀¹ 3y² dy = 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Area between y = 0 and y = 4 − x² (use 2 decimals).", "s": ["∫₋₂² (4 − x²) dx = 32/3"], "hl": false, "u": "", "t": "num", "a": 10.666666666666666}, {"q": "∫₀² ∫₀ˣ y dy dx = ?", "s": ["inside x²/2", "∫₀² x²/2 dx = 8/6"], "hl": false, "u": "", "t": "num", "a": 1.3333333333333333}, {"q": "Reversing ∫₀¹ ∫ₓ¹ f dy dx gives ∫₀¹ ∫₀^? f dx dy. What is the top limit?", "s": ["x ≤ y, so x runs 0 to y"], "hl": false, "u": "", "t": "mc", "c": ["1", "y", "x"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
