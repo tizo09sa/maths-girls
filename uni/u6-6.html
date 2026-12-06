@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.6 Improper Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="6.6 Improper Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>6.6 Improper Integrals: step-by-step questions</h1>
+<p>Chapter 6, Techniques of Integration. An integral is improper when a limit is infinite or the function blows up inside the interval. Replace the bad point with a letter, integrate, then take a limit. If the limit is a finite number the integral converges; if not, it diverges.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Infinity&#x27;s no number, so swap it for t,<br>integrate, take the limit, and see what will be.</p><p class="rx">\(\int_1^\infty\frac{dx}{x^2} = \lim_{t\to\infty}\left(1 - \frac1t\right) = 1\)</p></div><div class="rh"><p class="rl">One over x to the p, from one out to far:<br>p more than one, it converges, there you are.</p><p class="rx">\(\int_1^\infty\frac{dx}{x^p} = \frac{1}{p-1}\) if \(p > 1\)</p></div></section>
+<p><b>Key idea:</b> \(\int_a^\infty f(x)\,dx = \lim_{t\to\infty}\int_a^tf(x)\,dx\). If \(f\) blows up at \(b\): \(\int_a^bf = \lim_{t\to b^-}\int_a^tf\). Both ends infinite: split at any point; both halves must converge. \(\int_1^\infty\frac{dx}{x^p}\) converges only when \(p > 1\). Comparison: if \(0 \le f \le g\) and \(\int g\) converges, so does \(\int f\); if \(\int f\) diverges, so does \(\int g\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int_1^\infty\frac{dx}{x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[-\frac1x\right]_1^t = \lim_{t\to\infty}\left(1 - \frac1t\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">converges</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int_1^\infty\frac{dx}x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[\ln x\right]_1^t = \lim_{t\to\infty}\ln t\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle \ln t \to \infty\), so it diverges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges</span></p>
+<p class="q"><b>Q3. Evaluate \(\int_0^\infty e^{-x}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[-e^{-x}\right]_0^t = \lim_{t\to\infty}\left(1 - e^{-t}\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int_0^1\frac{dx}{\sqrt x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle \frac1{\sqrt x}\) blows up at \(\displaystyle x = 0\)</span><span class="wn">improper at the bottom</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to0^+}\left[2\sqrt x\right]_t^1 = \lim_{t\to0^+}(2 - 2\sqrt t)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\int_{-\infty}^\infty\frac{dx}{1 + x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_{-\infty}^0 + \int_0^\infty\)</span><span class="wn">split at 0</span></div><div class="wr"><span class="wl">\(\displaystyle \int_0^\infty\frac{dx}{1 + x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\tan^{-1}t = \frac\pi2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \int_{-\infty}^0\frac{dx}{1 + x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi2\)</span><span class="wn">by symmetry</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\pi\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int_0^1\ln x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to0^+}\left[x\ln x - x\right]_t^1\)</span><span class="wn">from 6.1</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle (0 - 1) - \lim_{t\to0^+}(t\ln t - t)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{t\to0^+}t\ln t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">l&#x27;Hospital on ln t ÷ (1/t)</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-1\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. For which \(p\) does \(\int_1^\infty\frac{dx}{x^p}\) converge? Find its value then.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle p \ne 1\):</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[\frac{x^{1-p}}{1 - p}\right]_1^t = \lim_{t\to\infty}\frac{t^{1-p} - 1}{1 - p}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">If \(\displaystyle p > 1\), \(\displaystyle t^{1-p} \to 0\)</span><span class="wn">converges</span></div><div class="wr full"><span class="wf">If \(\displaystyle p < 1\), \(\displaystyle t^{1-p} \to \infty\); \(\displaystyle p = 1\) diverges (Q2)</span><span class="wn">diverges</span></div><div class="wr fin"><span class="wl">\(\displaystyle p > 1\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac1{p - 1}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges only for \(p > 1\), to \(\frac{1}{p-1}\)</span></p>
+<p class="q"><b>Q8. Show that \(\int_1^\infty e^{-x^2}\,dx\) converges.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">No antiderivative to use, so compare</span><span class="wn">comparison test</span></div><div class="wr"><span class="wl">\(\displaystyle x \ge 1\): \(\displaystyle x^2 \ge x\), so \(\displaystyle e^{-x^2}\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle e^{-x}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \int_1^\infty e^{-x}\,dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left(e^{-1} - e^{-t}\right) = \frac1e\)</span><span class="wn">converges</span></div><div class="wr fin full"><span class="wf">Smaller than a convergent integral, so it converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges (and its value is less than \(\frac1e\))</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int_0^\infty xe^{-x}\,dx\). (Answer: \(1\))</p>
+<section class="quiz" id="quiz" data-slug="u6-6"><script type="application/json">[{"q": "∫₁^∞ 1/x³ dx = ?", "s": ["[−1/(2x²)] from 1 to ∞"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "∫₀^∞ x e^(−x) dx = ?", "s": ["parts: [−x e^(−x) − e^(−x)] from 0 to ∞"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "∫₀⁴ 1/√x dx = ?", "s": ["[2√x] from 0 to 4"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "∫₁^∞ 1/x⁴ dx (3 decimals)?", "s": ["p = 4: 1/(p − 1)"], "hl": false, "u": "", "t": "num", "a": 0.3333}, {"q": "∫₁^∞ 1/√x dx is?", "s": ["p = 1/2 is not more than 1"], "hl": false, "u": "", "t": "mc", "c": ["2", "1", "divergent"], "a": 2}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
