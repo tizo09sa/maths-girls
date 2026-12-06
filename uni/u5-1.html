@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.1 Areas and Distances: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="5.1 Areas and Distances worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>5.1 Areas and Distances: step-by-step questions</h1>
+<p>Chapter 5, Integrals. To find the area under a curve, chop it into thin rectangles and add their areas. More rectangles give a better estimate; the limit gives the exact area.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Thin rectangles, side by side,<br>add their areas, the space is supplied.</p><p class="rx">\(\sum f(x_i)\Delta x\)</p></div><div class="rh"><p class="rl">Width is b minus a over n,<br>height from the curve, then add again.</p><p class="rx">\(\Delta x = \frac{b-a}{n}\)</p></div></section>
+<p><b>Key idea:</b> \(\Delta x = \frac{b - a}{n}\). Right endpoints: \(R_n = \sum_{i=1}^n f(x_i)\Delta x\) with \(x_i = a + i\Delta x\). Left endpoints use \(x_{i-1}\); midpoints use the middle of each strip. Exact area \(= \lim_{n\to\infty}R_n\). Distance travelled \(\approx\sum v(t_i)\Delta t\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Estimate the area under \(y = x^2\) from 0 to 2 with 4 right-endpoint rectangles.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5\)</span><span class="wn"></span></div><div class="wr"><span class="wl">heights</span><span class="we">=</span><span class="wv">\(\displaystyle f(0.5), f(1), f(1.5), f(2) = 0.25, 1, 2.25, 4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle R_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5(0.25 + 1 + 2.25 + 4)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3.75\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">True area \(\displaystyle \frac83 \approx 2.67\)</span><span class="wn">right ends overestimate an increasing curve</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3.75\)</span></p>
+<p class="q"><b>Q2. Do the same with 4 left-endpoint rectangles.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">heights</span><span class="we">=</span><span class="wv">\(\displaystyle f(0), f(0.5), f(1), f(1.5) = 0, 0.25, 1, 2.25\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle L_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5(3.5) = 1.75\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1.75\)</span></p>
+<p class="q"><b>Q3. A car's speed is recorded every 10 s: 0, 10, 16, 20 m/s (at \(t = 0, 10, 20, 30\)). Estimate the distance in the first 30 s using left endpoints.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">distance</span><span class="we">=</span><span class="wv">\(\displaystyle 10(0 + 10 + 16)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 260\) m</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> About 260 m</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Estimate the area under \(y = \frac1x\) from 1 to 3 with 4 midpoint rectangles.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5\), midpoints \(\displaystyle 1.25, 1.75, 2.25, 2.75\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.5\left(\frac{1}{1.25} + \frac{1}{1.75} + \frac1{2.25} + \frac1{2.75}\right)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.5(0.8 + 0.5714 + 0.4444 + 0.3636)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 1.0897\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">True value \(\displaystyle \ln3 \approx 1.0986\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 1.090\)</span></p>
+<p class="q"><b>Q5. Write \(R_n\) for \(f(x) = x\) on \([0, 1]\) and find the limit.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x_i = \frac in\), \(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac1n\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle R_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{i=1}^n\frac in\cdot\frac1n = \frac{1}{n^2}\cdot\frac{n(n+1)}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n + 1}{2n}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim R_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12\) (a triangle, as expected)</span></p>
+<p class="q"><b>Q6. Use the limit of \(R_n\) to find the area under \(y = x^2\) on \([0, 1]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle R_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum\frac{i^2}{n^2}\cdot\frac1n = \frac{1}{n^3}\cdot\frac{n(n+1)(2n+1)}{6}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(n+1)(2n+1)}{6n^2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{6} = \frac13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Use \(\sum i^3 = \left[\frac{n(n+1)}{2}\right]^2\) to find the area under \(y = x^3\) on \([0, 2]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \Delta x = \frac2n\), \(\displaystyle x_i\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2i}{n}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle R_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum\frac{8i^3}{n^3}\cdot\frac2n = \frac{16}{n^4}\cdot\frac{n^2(n+1)^2}{4}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4(n+1)^2}{n^2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\)</span></p>
+<p class="q"><b>Q8. Is \(L_n\) an over- or under-estimate for a decreasing function? Explain.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">For a decreasing \(\displaystyle f\), the left end of each strip is its highest point</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">So each left rectangle sticks above the curve: \(\displaystyle L_n\) overestimates</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Overestimate</span></p>
+<p><b>Try it yourself:</b> Estimate the area under \(y = 2x\) on \([0, 2]\) with 2 right rectangles. (Answer: \(1(2 + 4) = 6\); the exact area is 4)</p>
+<section class="quiz" id="quiz" data-slug="u5-1"><script type="application/json">[{"q": "R₂ for y = x on [0, 2]?", "s": ["Δx = 1, heights 1, 2"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "L₂ for y = x on [0, 2]?", "s": ["heights 0, 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "R₄ for y = x² on [0, 2]?", "s": ["0.5(0.25 + 1 + 2.25 + 4)"], "hl": false, "u": "", "t": "num", "a": 3.75}, {"q": "Exact area under y = x² on [0, 1] (as a fraction like 1/3)?", "s": ["limit of Rₙ"], "hl": false, "u": "", "t": "num", "a": 0.3333333333333333}, {"q": "Speeds 2, 4, 6 m/s at t = 0, 1, 2 (s). Left estimate of distance from t = 0 to 2?", "s": ["1 × (2 + 4)"], "hl": false, "u": "", "t": "num", "a": 6.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

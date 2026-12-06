@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.2 The Definite Integral: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="5.2 The Definite Integral worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>5.2 The Definite Integral: step-by-step questions</h1>
+<p>Chapter 5, Integrals. The definite integral \(\int_a^bf(x)\,dx\) is the limit of the rectangle sums. It is the area above the \(x\)-axis minus the area below it (the net area).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Area above counts as plus,<br>below the axis, a minus, no fuss.</p><p class="rx">net area</p></div><div class="rh"><p class="rl">Flip the limits, flip the sign;<br>same start and end, the answer&#x27;s zero, fine.</p><p class="rx">\(\int_b^a = -\int_a^b\), \(\int_a^a = 0\)</p></div></section>
+<p><b>Key idea:</b> \(\int_a^bf(x)\,dx = \lim_{n\to\infty}\sum f(x_i)\Delta x\). Properties: \(\int_a^b c\,dx = c(b - a)\); \(\int(f \pm g) = \int f \pm \int g\); \(\int_a^c = \int_a^b + \int_b^c\); \(\int_b^a = -\int_a^b\). If you can see a shape (triangle, rectangle, semicircle), use geometry.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\int_0^3 4\,dx\) using geometry.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\times3\)</span><span class="wn">rectangle</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(12\)</span></p>
+<p class="q"><b>Q2. Find \(\int_0^4 x\,dx\) using geometry.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\times4\times4\)</span><span class="wn">triangle</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\)</span></p>
+<p class="q"><b>Q3. Find \(\int_{-2}^2\sqrt{4 - x^2}\,dx\) using geometry.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle y = \sqrt{4 - x^2}\) is the top half of a circle of radius 2</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\pi(2)^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\pi\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(\int_{-1}^2 x\,dx\) (net area).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">below</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac12(1)(1) = -\frac12\)</span><span class="wn">from −1 to 0</span></div><div class="wr"><span class="wl">above</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(2)(2) = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2 - \frac12 = \frac32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac32\)</span></p>
+<p class="q"><b>Q5. If \(\int_0^5f = 7\) and \(\int_0^3f = 2\), find \(\int_3^5f\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \int_0^5\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^3 + \int_3^5\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \int_3^5f\)</span><span class="we">=</span><span class="wv">\(\displaystyle 7 - 2 = 5\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5\)</span></p>
+<p class="q"><b>Q6. If \(\int_1^4f = 6\) and \(\int_1^4g = -2\), find \(\int_1^4(3f - 2g)\,dx\) and \(\int_4^1f\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \int(3f - 2g)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3(6) - 2(-2) = 22\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \int_4^1f\)</span><span class="we">=</span><span class="wv">\(\displaystyle -6\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(22\) and \(-6\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find \(\int_0^3|x - 1|\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 0\le x\le1\): triangle</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(1)(1) = \frac12\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 1\le x\le3\): triangle</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(2)(2) = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">total</span><span class="we">=</span><span class="wv">\(\displaystyle \frac52\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac52\)</span></p>
+<p class="q"><b>Q8. Write \(\lim_{n\to\infty}\sum_{i=1}^n\left(\frac{i}{n}\right)^2\frac{1}{n}\) as an integral and evaluate.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x_i = \frac in\), \(\displaystyle \Delta x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac1n\), on \(\displaystyle [0,1]\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1x^2\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\int_0^1x^2dx = \frac13\)</span></p>
+<p><b>Try it yourself:</b> Find \(\int_0^6 (x/2)\,dx\) by geometry. (Answer: triangle with base 6, height 3: area 9)</p>
+<section class="quiz" id="quiz" data-slug="u5-2"><script type="application/json">[{"q": "∫₀⁵ 3 dx = ?", "s": ["rectangle 3 × 5"], "hl": false, "u": "", "t": "num", "a": 15.0}, {"q": "∫₀⁶ x dx = ?", "s": ["triangle ½ × 6 × 6"], "hl": false, "u": "", "t": "num", "a": 18.0}, {"q": "∫₂² f(x) dx = ?", "s": ["same limits"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "∫₀² f = 4, ∫₂⁵ f = 3. ∫₀⁵ f?", "s": ["add"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "∫₋₃³ x dx = ?", "s": ["odd function, areas cancel"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

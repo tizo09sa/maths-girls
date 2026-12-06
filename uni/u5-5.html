@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.5 The Substitution Rule: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="5.5 The Substitution Rule worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>5.5 The Substitution Rule: step-by-step questions</h1>
+<p>Chapter 5, Integrals. Substitution undoes the chain rule. When you see a function and (a multiple of) its derivative together, let \(u\) be the inside function and the integral simplifies.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Spot the inside, call it u,<br>its derivative&#x27;s there? Then du will do.</p><p class="rx">\(\int f(g(x))g'(x)dx = \int f(u)du\)</p></div><div class="rh"><p class="rl">Definite integral? Change the limits too,<br>then no need to switch back from u.</p><p class="rx">\(u(a)\) to \(u(b)\)</p></div></section>
+<p><b>Key idea:</b> Let \(u = g(x)\), \(du = g'(x)\,dx\). Rewrite everything in \(u\), integrate, then put \(x\) back. For definite integrals, change the limits to \(u = g(a)\) and \(u = g(b)\). Odd function on \([-a, a]\): integral 0; even: \(2\int_0^a\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int 2x(x^2 + 1)^5\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x^2 + 1\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int u^5\,du = \frac{u^6}{6} + C\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(x^2+1)^6}{6} + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{(x^2+1)^6}{6} + C\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int\cos(3x)\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = 3x\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\sin(3x) + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13\sin3x + C\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int\frac{2x}{x^2 + 4}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x^2 + 4\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \ln(x^2 + 4) + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln(x^2+4) + C\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int x^2\sqrt{x^3 + 1}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x^3 + 1\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2dx \Rightarrow x^2dx = \frac13du\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\int u^{1/2}du = \frac13\cdot\frac23u^{3/2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac29(x^3 + 1)^{3/2} + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac29(x^3+1)^{3/2} + C\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\int_0^2 xe^{x^2}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = x^2\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\,dx\); limits \(\displaystyle 0\to4\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\int_0^4e^u\,du\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(e^4 - 1) \approx 26.80\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12(e^4 - 1)\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int\tan x\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac{\sin x}{\cos x}dx\), \(\displaystyle u = \cos x\), \(\displaystyle du\) ~ \(\displaystyle -\sin x\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\int\frac{du}{u} = -\ln|u|\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\ln|\cos x| + C = \ln|\sec x| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ln|\sec x| + C\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int_1^e\frac{\ln x}{x}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u = \ln x\), \(\displaystyle du\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{dx}{x}\); limits \(\displaystyle 0\to1\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1u\,du = \frac12\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac12\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int_{-2}^2(x^6 + 1)\,dx\) and \(\int_{-1}^1\frac{\tan x}{1 + x^2 + x^4}\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">even:</span><span class="we">=</span><span class="wv">\(\displaystyle 2\int_0^2(x^6 + 1)dx = 2\left(\frac{128}{7} + 2\right) = \frac{284}{7}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Second integrand is odd</span><span class="wn">tan(−x) = −tan x, bottom even</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{284}7\) and \(0\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int (2x + 3)^4\,dx\). (Answer: \(\frac{(2x+3)^5}{10} + C\))</p>
+<section class="quiz" id="quiz" data-slug="u5-5"><script type="application/json">[{"q": "∫₀¹ 2x(x² + 1)³ dx = ?", "s": ["u = x² + 1 from 1 to 2: [u⁴/4] = 4 − 1/4"], "hl": false, "u": "", "t": "num", "a": 3.75}, {"q": "∫₀^(π/2) sin x cos x dx = ?", "s": ["u = sin x: ∫₀¹ u du"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "∫₀¹ 2x e^(x²) dx (3 decimals)?", "s": ["e − 1"], "hl": false, "u": "", "t": "num", "a": 1.7183}, {"q": "∫₁^e (ln x)/x dx = ?", "s": ["∫₀¹ u du"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "∫₋₁¹ x³ dx = ?", "s": ["odd function"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
