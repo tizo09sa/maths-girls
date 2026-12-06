@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.3 Polar Coordinates: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="9.3 Polar Coordinates worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>9.3 Polar Coordinates: step-by-step questions</h1>
+<p>Chapter 9, Parametric Equations and Polar Coordinates. A point can be given by its distance \(r\) from the origin and its angle \(\theta\) from the positive \(x\)-axis. Some curves (circles, roses, spirals) are far simpler in polar form.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">x is r cos, y is r sin,<br>that&#x27;s how the polar change begins.</p><p class="rx">\(x = r\cos\theta\), \(y = r\sin\theta\)</p></div><div class="rh"><p class="rl">r squared is x squared plus y squared,<br>and tan theta&#x27;s y over x, declared.</p><p class="rx">\(r^2 = x^2+y^2\), \(\tan\theta = \frac yx\)</p></div></section>
+<p><b>Key idea:</b> Polar to Cartesian: \(x = r\cos\theta\), \(y = r\sin\theta\). Cartesian to polar: \(r^2 = x^2 + y^2\), \(\tan\theta = \frac{y}{x}\) (check the quadrant). Slope of a polar curve: write \(x = r(\theta)\cos\theta\), \(y = r(\theta)\sin\theta\) and use \(\frac{dy}{dx} = \frac{dy/d\theta}{dx/d\theta}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Change \(\left(4, \frac{\pi}{3}\right)\) from polar to Cartesian.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\cos\frac\pi3 = 4\cdot\frac12\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\sin\frac\pi3 = 4\cdot\frac{\sqrt3}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\sqrt3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Point</span><span class="we">=</span><span class="wv">\(\displaystyle (2, 2\sqrt3)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((2, 2\sqrt3)\)</span></p>
+<p class="q"><b>Q2. Change \((-1, 1)\) from Cartesian to polar with \(r > 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{1+1} = \sqrt2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \tan\theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{-1} = -1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Point is in the 2nd quadrant, so \(\displaystyle \theta = \frac{3\pi}{4}\)</span><span class="wn">not −π/4!</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left(\sqrt2, \frac{3\pi}{4}\right)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(\sqrt2, \frac{3\pi}4\right)\)</span></p>
+<p class="q"><b>Q3. Write \(r = 5\) in Cartesian form.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 25\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 25\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Circle, centre \((0,0)\), radius 5</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Write \(r = 4\cos\theta\) in Cartesian form and describe it.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4r\cos\theta\)</span><span class="wn">multiply both sides by r</span></div><div class="wr"><span class="wl">\(\displaystyle x^2+y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x^2 - 4x + 4 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn">complete the square</span></div><div class="wr fin"><span class="wl">\(\displaystyle (x-2)^2 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Circle, centre \((2, 0)\), radius 2</span></p>
+<p class="q"><b>Q5. Write \(x^2 + y^2 = 6y\) in polar form.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6r\sin\theta\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6\sin\theta\)</span><span class="wn">divide by r</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(r = 6\sin\theta\)</span></p>
+<p class="q"><b>Q6. Write \(y = 2x\) in polar form.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r\sin\theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2r\cos\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \tan\theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle \tan^{-1}2\)</span><span class="wn">a line through the origin</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\theta = \tan^{-1}2\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the slope of the tangent to \(r = 1 + \sin\theta\) at \(\theta = \frac{\pi}{3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle (1+\sin\theta)\cos\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle (1+\sin\theta)\sin\theta = \sin\theta + \sin^2\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dy}{d\theta}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos\theta + 2\sin\theta\cos\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dx}{d\theta}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos^2\theta - \sin\theta - \sin^2\theta\)</span><span class="wn">product rule</span></div><div class="wr"><span class="wl">at \(\displaystyle \frac\pi3\): \(\displaystyle \frac{dy}{d\theta}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12 + 2\cdot\frac{\sqrt3}{2}\cdot\frac12 = \frac{1+\sqrt3}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">at \(\displaystyle \frac\pi3\): \(\displaystyle \frac{dx}{d\theta}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac14 - \frac{\sqrt3}{2} - \frac34 = -\frac{1+\sqrt3}{2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{dy}{dx}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-1\)</span></p>
+<p class="q"><b>Q8. Sketch \(r = \cos 2\theta\) by finding where \(r = 0\) and where \(|r|\) is largest.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos 2\theta = 0\)</span><span class="wn">petals start and end here</span></div><div class="wr"><span class="wl">\(\displaystyle \theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4, \frac{3\pi}4, \frac{5\pi}4, \frac{7\pi}4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |r| = 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle \theta = 0, \frac\pi2, \pi, \frac{3\pi}2\)</span><span class="wn">petal tips</span></div><div class="wr fin full"><span class="wf">A four-leaved rose, tips at distance 1 on the axes</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Four-leaved rose, petals along the axes, length 1</span></p>
+<p><b>Try it yourself:</b> Change \(\left(2, \frac{\pi}{2}\right)\) to Cartesian. (Answer: \(x = 2\cos\frac\pi2 = 0\), \(y = 2\sin\frac\pi2 = 2\), so \((0, 2)\))</p>
+<section class="quiz" id="quiz" data-slug="u9-3"><script type="application/json">[{"q": "Polar (6, π/3): find x.", "s": ["x = 6 cos(π/3) = 6 × 1/2"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Cartesian (3, 4): find r.", "s": ["r = √(9 + 16)"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "Polar (2, π): find x.", "s": ["x = 2 cos π = −2"], "hl": false, "u": "", "t": "num", "a": -2.0}, {"q": "r = 8 sin θ is a circle. What is its radius?", "s": ["r² = 8r sin θ", "x² + y² = 8y", "x² + (y − 4)² = 16"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "How many petals does r = cos 2θ have?", "s": ["2 × 2 = 4 for an even multiple"], "hl": false, "u": "", "t": "num", "a": 4.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
