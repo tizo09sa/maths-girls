@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.2 Limits and Continuity: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="11.2 Limits and Continuity worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>11.2 Limits and Continuity: step-by-step questions</h1>
+<p>Chapter 11, Partial Derivatives. In two variables, \((x,y)\) can approach a point from infinitely many directions. If two paths give different answers, the limit does not exist.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Two paths, two answers? Then it can&#x27;t be:<br>no limit there, as plain as can be.</p><p class="rx">along \(x=0\) get 0, along \(y=x\) get \(\frac12\)</p></div><div class="rh"><p class="rl">Polar&#x27;s a friend when circles are near:<br>r goes to nought and the limit is clear.</p><p class="rx">\(x = r\cos\theta\), \(y = r\sin\theta\)</p></div></section>
+<p><b>Key idea:</b> For polynomials and other continuous functions, just substitute. To show a limit does NOT exist, find two paths (like \(x = 0\), \(y = 0\), \(y = x\), \(y = x^2\)) giving different values. To show it DOES exist, use the Squeeze Theorem or polar coordinates, where \((x,y)\to(0,0)\) means \(r\to0\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\lim_{(x,y)\to(1,2)}(x^2y + 3xy^2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\cdot2 + 3\cdot1\cdot4\)</span><span class="wn">polynomial: substitute</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 14\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(14\)</span></p>
+<p class="q"><b>Q2. Find \(\lim_{(x,y)\to(0,0)}\dfrac{x^2 - y^2}{x^2 + y^2}\), if it exists.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Along \(\displaystyle y = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}{x^2} = 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">Along \(\displaystyle x = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-y^2}{y^2} = -1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Different values, so the limit does not exist</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Does not exist</span></p>
+<p class="q"><b>Q3. Find \(\lim_{(x,y)\to(0,0)}\dfrac{e^{x+y}}{1 + x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{e^0}{1+0}\)</span><span class="wn">continuous at (0, 0)</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(\lim_{(x,y)\to(0,0)}\dfrac{xy}{x^2+y^2}\), if it exists.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Along \(\displaystyle x = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">Along \(\displaystyle y = x\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2}{2x^2} = \frac12\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle 0 \ne \frac12\): does not exist</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Does not exist</span></p>
+<p class="q"><b>Q5. Find \(\lim_{(x,y)\to(0,0)}\dfrac{x^2+y^2}{\sqrt{x^2+y^2+1}-1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(x^2+y^2)(\sqrt{x^2+y^2+1}+1)}{x^2+y^2}\)</span><span class="wn">times by the conjugate</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{x^2+y^2+1}+1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt1 + 1 = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q6. Use polar coordinates to find \(\lim_{(x,y)\to(0,0)}\dfrac{x^3+y^3}{x^2+y^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{r^3(\cos^3\theta + \sin^3\theta)}{r^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle r(\cos^3\theta + \sin^3\theta)\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle |\cos^3\theta+\sin^3\theta| \le 2\) and \(\displaystyle r \to 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Show that \(\lim_{(x,y)\to(0,0)}\dfrac{xy^2}{x^2+y^4}\) does not exist.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Along \(\displaystyle y = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">Along \(\displaystyle y = x\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^3}{x^2 + x^4} = \frac{x}{1+x^2}\to0\)</span><span class="wn">still 0, keep going</span></div><div class="wr"><span class="wl">Along \(\displaystyle x = y^2\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{y^4}{y^4 + y^4} = \frac12\)</span><span class="wn">the clever path</span></div><div class="wr fin full"><span class="wf">\(\displaystyle 0 \ne \frac12\): does not exist</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Does not exist (path \(x = y^2\) gives \(\frac12\))</span></p>
+<p class="q"><b>Q8. Use the Squeeze Theorem to find \(\lim_{(x,y)\to(0,0)}\dfrac{3x^2y}{x^2+y^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{x^2}{x^2+y^2}\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">top is part of the bottom</span></div><div class="wr"><span class="wl">\(\displaystyle \left|\frac{3x^2y}{x^2+y^2}\right|\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle 3|y|\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle 3|y| \to 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">limit</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p><b>Try it yourself:</b> Find \(\lim_{(x,y)\to(2,3)}(xy - y)\). (Answer: \(6 - 3 = 3\))</p>
+<section class="quiz" id="quiz" data-slug="u11-2"><script type="application/json">[{"q": "Limit of x² + xy as (x, y) → (2, 3)?", "s": ["4 + 6"], "hl": false, "u": "", "t": "num", "a": 10.0}, {"q": "Limit of (x + y)/(x − y + 4) as (x, y) → (1, 1)?", "s": ["2/4"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Does the limit of xy/(x² + y²) at (0, 0) exist?", "s": ["paths y = 0 and y = x give 0 and 1/2"], "hl": false, "u": "", "t": "mc", "c": ["Yes", "No"], "a": 1}, {"q": "Limit of sin(x² + y²)/(x² + y²) at (0, 0)?", "s": ["let t = x² + y² → 0", "sin t / t → 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "In polar form, x²/√(x² + y²) = r cos² θ. Its limit as (x, y) → (0, 0)?", "s": ["r → 0 and |cos θ| ≤ 1"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

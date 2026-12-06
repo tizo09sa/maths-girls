@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.3 Partial Derivatives: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="11.3 Partial Derivatives worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>11.3 Partial Derivatives: step-by-step questions</h1>
+<p>Chapter 11, Partial Derivatives. A partial derivative measures how \(f\) changes when only one variable moves. Treat every other variable as a constant and differentiate as normal.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Partial with x? Then y stands still,<br>a constant number, sitting on the hill.</p><p class="rx">\(\frac{\partial}{\partial x}(x^2y^3) = 2xy^3\)</p></div><div class="rh"><p class="rl">Mixed partials, in either way,<br>come out the same, Clairaut would say.</p><p class="rx">\(f_{xy} = f_{yx}\)</p></div></section>
+<p><b>Key idea:</b> \(f_x = \frac{\partial f}{\partial x}\): hold \(y\) fixed. \(f_y\): hold \(x\) fixed. Second partials: \(f_{xx}, f_{yy}, f_{xy}, f_{yx}\). Clairaut's Theorem: for nice functions \(f_{xy} = f_{yx}\), a good check.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(f_x\) and \(f_y\) for \(f(x, y) = x^3 + x^2y^3 - 2y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 + 2xy^3\)</span><span class="wn">y is a constant</span></div><div class="wr fin"><span class="wl">\(\displaystyle f_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2y^2 - 4y\)</span><span class="wn">x is a constant</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f_x = 3x^2+2xy^3\), \(f_y = 3x^2y^2-4y\)</span></p>
+<p class="q"><b>Q2. Find \(f_x(2, 1)\) for \(f(x,y) = 4 - x^2 - 2y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f_x(2,1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-4\)</span></p>
+<p class="q"><b>Q3. Find \(\frac{\partial z}{\partial y}\) for \(z = e^{xy}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle \frac{\partial z}{\partial y}\)</span><span class="we">=</span><span class="wv">\(\displaystyle xe^{xy}\)</span><span class="wn">chain rule, x is a constant</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(xe^{xy}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(f_x\) and \(f_y\) for \(f(x,y) = \sin\left(\frac{x}{1+y}\right)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos\left(\frac{x}{1+y}\right)\cdot\frac{1}{1+y}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos\left(\frac{x}{1+y}\right)\cdot\frac{-x}{(1+y)^2}\)</span><span class="wn">x(1 + y)⁻¹ differentiated</span></div></div>
+<p><span class="ans"><b>Answer:</b> As shown</span></p>
+<p class="q"><b>Q5. Find all second partial derivatives of \(f(x,y) = x^3y^2 + 4xy\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x = 3x^2y^2 + 4y\), \(\displaystyle f_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x^3y + 4x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_{xx}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6xy^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_{yy}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_{xy}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x^2y + 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f_{yx}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x^2y + 4\)</span><span class="wn">same, as Clairaut says</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f_{xx}=6xy^2\), \(f_{yy}=2x^3\), \(f_{xy}=f_{yx}=6x^2y+4\)</span></p>
+<p class="q"><b>Q6. Find \(\frac{\partial z}{\partial x}\) if \(x^2 + y^2 + z^2 = 3xyz\) (implicitly).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2x + 2z\frac{\partial z}{\partial x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3yz + 3xy\frac{\partial z}{\partial x}\)</span><span class="wn">z depends on x</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{\partial z}{\partial x}(2z - 3xy)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3yz - 2x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{\partial z}{\partial x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3yz - 2x}{2z - 3xy}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{3yz-2x}{2z-3xy}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Show that \(u = e^{-t}\sin x\) satisfies the heat equation \(u_t = u_{xx}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle u_t\)</span><span class="we">=</span><span class="wv">\(\displaystyle -e^{-t}\sin x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle u_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^{-t}\cos x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle u_{xx}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -e^{-t}\sin x\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle u_t = u_{xx}\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Both equal \(-e^{-t}\sin x\)</span></p>
+<p class="q"><b>Q8. For \(f(x,y,z) = xy^2z^3\), find \(f_{xyz}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle y^2z^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_{xy}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2yz^3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f_{xyz}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6yz^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(6yz^2\)</span></p>
+<p><b>Try it yourself:</b> Find \(f_y\) for \(f(x,y) = x^2\ln y\). (Answer: \(\frac{x^2}{y}\))</p>
+<section class="quiz" id="quiz" data-slug="u11-3"><script type="application/json">[{"q": "f = x²y + y³. Find f_x at (2, 1).", "s": ["f_x = 2xy", "= 4"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "f = x²y + y³. Find f_y at (2, 1).", "s": ["f_y = x² + 3y²", "= 4 + 3"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "f = 5x³y². Find f_xx at (1, 1).", "s": ["f_x = 15x²y², f_xx = 30xy²"], "hl": false, "u": "", "t": "num", "a": 30.0}, {"q": "f = x³y⁴. Find f_xy at (1, 1).", "s": ["f_x = 3x²y⁴", "f_xy = 12x²y³"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "f = e^(2x + 3y). Find f_y at (0, 0).", "s": ["f_y = 3e^(2x + 3y)"], "hl": false, "u": "", "t": "num", "a": 3.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

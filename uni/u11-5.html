@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.5 The Chain Rule: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="11.5 The Chain Rule worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>11.5 The Chain Rule: step-by-step questions</h1>
+<p>Chapter 11, Partial Derivatives. When \(z = f(x,y)\) and \(x\) and \(y\) themselves depend on other variables, the chain rule adds up every path from \(z\) down to the variable you want.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Every road from top to the bottom,<br>multiply along, then add them, got &#x27;em.</p><p class="rx">\(\frac{dz}{dt} = \frac{\partial z}{\partial x}\frac{dx}{dt} + \frac{\partial z}{\partial y}\frac{dy}{dt}\)</p></div><div class="rh"><p class="rl">Implicit trick: F-x over F-y,<br>with a minus sign in front, don&#x27;t ask why.</p><p class="rx">\(\frac{dy}{dx} = -\frac{F_x}{F_y}\)</p></div></section>
+<p><b>Key idea:</b> If \(z = f(x,y)\), \(x = x(t)\), \(y = y(t)\): \(\frac{dz}{dt} = f_x\frac{dx}{dt} + f_y\frac{dy}{dt}\). If \(x = x(s,t)\), \(y = y(s,t)\): \(\frac{\partial z}{\partial s} = f_x\frac{\partial x}{\partial s} + f_y\frac{\partial y}{\partial s}\). Draw a tree diagram. Implicit: if \(F(x,y) = 0\) then \(\frac{dy}{dx} = -\frac{F_x}{F_y}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\frac{dz}{dt}\) for \(z = x^2y\), \(x = t^2\), \(y = 3t\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dz}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2xy\cdot2t + x^2\cdot3\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2(t^2)(3t)(2t) + (t^4)(3)\)</span><span class="wn">put x and y in terms of t</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 12t^4 + 3t^4 = 15t^4\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle z = 3t^5\), \(\displaystyle z' = 15t^4\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(15t^4\)</span></p>
+<p class="q"><b>Q2. Find \(\frac{dz}{dt}\) at \(t = 0\) for \(z = x^2 + y^2\), \(x = \cos t\), \(y = \sin t\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dz}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x(-\sin t) + 2y\cos t\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -2\cos t\sin t + 2\sin t\cos t = 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">at \(\displaystyle t = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Makes sense: \(\displaystyle z = 1\) always</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p class="q"><b>Q3. Use \(-\frac{F_x}{F_y}\) to find \(\frac{dy}{dx}\) for \(x^3 + y^3 = 6xy\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle F\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^3 + y^3 - 6xy\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle F_x = 3x^2 - 6y\), \(\displaystyle F_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3y^2 - 6x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{dy}{dx}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{3x^2 - 6y}{3y^2 - 6x} = \frac{2y - x^2}{y^2 - 2x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2y - x^2}{y^2 - 2x}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(\frac{\partial z}{\partial s}\) and \(\frac{\partial z}{\partial t}\) for \(z = e^x\sin y\), \(x = st^2\), \(y = s^2t\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{\partial z}{\partial s}\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x\sin y\cdot t^2 + e^x\cos y\cdot 2st\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle t^2e^{st^2}\sin(s^2t) + 2ste^{st^2}\cos(s^2t)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{\partial z}{\partial t}\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x\sin y\cdot2st + e^x\cos y\cdot s^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2ste^{st^2}\sin(s^2t) + s^2e^{st^2}\cos(s^2t)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> As shown</span></p>
+<p class="q"><b>Q5. Find \(\frac{dw}{dt}\) at \(t = 1\) for \(w = xy + yz\), \(x = t\), \(y = t^2\), \(z = t^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dw}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle y\cdot1 + (x + z)\cdot2t + y\cdot3t^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">at \(\displaystyle t=1\): \(\displaystyle x=y=z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 2\cdot2 + 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle w = t^3 + t^5\), \(\displaystyle w'(1) = 3 + 5 = 8\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\)</span></p>
+<p class="q"><b>Q6. Find \(\frac{\partial z}{\partial x}\) for \(x^2 + 2y^2 + 3z^2 = 1\) using \(-\frac{F_x}{F_z}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle F_x = 2x\), \(\displaystyle F_z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6z\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{\partial z}{\partial x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{2x}{6z} = -\frac{x}{3z}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{x}{3z}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. The radius of a cylinder grows at 0.2 cm/s and its height shrinks at 0.5 cm/s. How fast is the volume changing when \(r = 5\), \(h = 10\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi r^2h\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dV}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi rh\frac{dr}{dt} + \pi r^2\frac{dh}{dt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi(5)(10)(0.2) + \pi(25)(-0.5)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 20\pi - 12.5\pi = 7.5\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 23.6\) cm³/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Increasing at \(7.5\pi \approx 23.6\) cm³/s</span></p>
+<p class="q"><b>Q8. If \(z = f(x - y)\), show that \(\frac{\partial z}{\partial x} + \frac{\partial z}{\partial y} = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Let \(\displaystyle u\)</span><span class="we">=</span><span class="wv">\(\displaystyle x - y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{\partial z}{\partial x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle f'(u)\cdot1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{\partial z}{\partial y}\)</span><span class="we">=</span><span class="wv">\(\displaystyle f'(u)\cdot(-1)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">sum</span><span class="we">=</span><span class="wv">\(\displaystyle f'(u) - f'(u) = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown</span></p>
+<p><b>Try it yourself:</b> Find \(\frac{dz}{dt}\) for \(z = xy\), \(x = e^t\), \(y = e^{-t}\). (Answer: \(ye^t - xe^{-t} = 1 - 1 = 0\), since \(z = 1\))</p>
+<section class="quiz" id="quiz" data-slug="u11-5"><script type="application/json">[{"q": "z = x + y², x = 2t, y = t. Find dz/dt at t = 1.", "s": ["dz/dt = 1·2 + 2y·1", "at t = 1: 2 + 2"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "z = xy, x = t², y = t³. Find dz/dt at t = 1.", "s": ["z = t⁵", "dz/dt = 5t⁴"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "For x² + y² = 25, find dy/dx at (3, 4) using −F_x/F_y.", "s": ["−2x/2y = −3/4"], "hl": false, "u": "", "t": "num", "a": -0.75}, {"q": "V = πr²h, r = 1, h = 2, dr/dt = 1, dh/dt = 0. dV/dt = kπ. Find k.", "s": ["2πrh · 1 = 4π"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "w = x + y + z with x = y = z = t. Find dw/dt.", "s": ["1 + 1 + 1"], "hl": false, "u": "", "t": "num", "a": 3.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
