@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.2 Line Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.2 Line Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.2 Line Integrals: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. A line integral adds up a function along a curve. With a vector field it gives the work done moving along the curve. The recipe: parametrise the curve, then turn everything into \(t\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Parametrise the curve with t,<br>then everything&#x27;s in t, easy as can be.</p><p class="rx">\(x = x(t)\), \(y = y(t)\)</p></div><div class="rh"><p class="rl">Work is F dot dr along the way,<br>F of r(t) dot r-dash, hooray.</p><p class="rx">\(\int_C\mathbf F\cdot d\mathbf r = \int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\)</p></div></section>
+<p><b>Key idea:</b> Scalar: \(\int_C f\,ds = \int_a^b f(\mathbf r(t))\,|\mathbf r'(t)|\,dt\). Vector: \(\int_C\mathbf F\cdot d\mathbf r = \int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt\), also written \(\int_C P\,dx + Q\,dy\). Reversing direction changes the sign of the vector line integral.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\int_C 2x\,ds\) where \(C\) is the line segment from \((0,0)\) to \((3,4)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf r(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 3t, 4t\rangle\), \(\displaystyle 0\le t\le1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |\mathbf r'|\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1 2(3t)\cdot5\,dt = 30\cdot\frac12\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 15\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(15\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\int_C\mathbf F\cdot d\mathbf r\) for \(\mathbf F = \langle x, y\rangle\), \(C\): \(\mathbf r(t) = \langle t, t^2\rangle\), \(0\le t\le1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf F(\mathbf r(t))\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle t, t^2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf r'(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 1, 2t\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">dot</span><span class="we">=</span><span class="wv">\(\displaystyle t + 2t^3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1(t + 2t^3)\,dt = \frac12 + \frac12 = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\int_C y\,dx + x\,dy\) along \(x = t\), \(y = 2t\), \(0\le t\le1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle dx = dt\), \(\displaystyle dy\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1(2t\cdot1 + t\cdot2)\,dt = \int_0^14t\,dt\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\int_C(x^2 + y^2)\,ds\) around the circle \(x^2+y^2 = 4\) once.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2\cos t, 2\sin t\rangle\), \(\displaystyle |\mathbf r'| = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}4\cdot2\,dt\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 16\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(16\pi\)</span></p>
+<p class="q"><b>Q5. Find the work done by \(\mathbf F = \langle -y, x\rangle\) once anticlockwise around the unit circle.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle\cos t, \sin t\rangle\), \(\displaystyle \mathbf r' = \langle -\sin t, \cos t\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf F(\mathbf r)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -\sin t, \cos t\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">dot</span><span class="we">=</span><span class="wv">\(\displaystyle \sin^2t + \cos^2t = 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}1\,dt = 2\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\pi\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\int_C xy\,dx + (x - y)\,dy\), \(C\) from \((0,0)\) to \((2,0)\) then to \((3,2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle C_1\): \(\displaystyle y = 0\), \(\displaystyle dy\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\), so integral \(\displaystyle = 0\)</span><span class="wn">xy = 0 too</span></div><div class="wr"><span class="wl">\(\displaystyle C_2\): \(\displaystyle x = 2 + t\), \(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2t\), \(\displaystyle 0\le t\le1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle dx = dt\), \(\displaystyle dy\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \int_{C_2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\left[(2+t)(2t) + (2 - t)\cdot2\right]dt = \int_0^1(2t^2 + 2t + 4)\,dt\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac23 + 1 + 4 = \frac{17}{3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{17}{3}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int_C\mathbf F\cdot d\mathbf r\) for \(\mathbf F = \langle xy, yz, zx\rangle\) along \(\mathbf r(t) = \langle t, t^2, t^3\rangle\), \(0\le t\le1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf F(\mathbf r)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle t^3, t^5, t^4\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf r'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 1, 2t, 3t^2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">dot</span><span class="we">=</span><span class="wv">\(\displaystyle t^3 + 2t^6 + 3t^6 = t^3 + 5t^6\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac14 + \frac57 = \frac{27}{28}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{27}{28}\)</span></p>
+<p class="q"><b>Q8. A wire along the semicircle \(x^2 + y^2 = 1\), \(y \ge 0\) has density \(\rho = 2 - y\). Find its mass.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle\cos t, \sin t\rangle\), \(\displaystyle 0\le t\le\pi\), \(\displaystyle |\mathbf r'| = 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi(2 - \sin t)\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi - [-\cos t]_0^\pi = 2\pi - 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 4.28\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\pi - 2\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\int_C 1\,ds\) along \(\langle 3t, 4t\rangle\), \(0 \le t \le 2\). (Answer: the length, \(5 \times 2 = 10\))</p>
+<section class="quiz" id="quiz" data-slug="u13-2"><script type="application/json">[{"q": "∫_C ds along ⟨6t, 8t⟩, 0 ≤ t ≤ 1?", "s": ["|r′| = 10"], "hl": false, "u": "", "t": "num", "a": 10.0}, {"q": "F = ⟨1, 1⟩, C: ⟨t, t⟩ for 0 ≤ t ≤ 3. ∫ F·dr?", "s": ["F·r′ = 1 + 1 = 2", "× 3"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "Work by ⟨−y, x⟩ once around the unit circle is kπ. Find k.", "s": ["integrand is 1", "2π"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "∫_C x dx along x = t, 0 ≤ t ≤ 2?", "s": ["∫₀² t dt"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "Reversing the direction of C makes ∫ F·dr…", "s": ["sign flips"], "hl": false, "u": "", "t": "mc", "c": ["change sign", "stay the same", "double"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.8 Stokes&#x27; Theorem: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.8 Stokes&#x27; Theorem worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.8 Stokes&#x27; Theorem: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. Stokes' Theorem is Green's Theorem in 3D: the circulation of \(\mathbf F\) around the edge of a surface equals the flux of \(\operatorname{curl}\mathbf F\) through the surface.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Around the edge, F dot dr,<br>equals curl&#x27;s flux through the surface, so far.</p><p class="rx">\(\oint_C\mathbf F\cdot d\mathbf r = \iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S\)</p></div><div class="rh"><p class="rl">Thumb on the normal, curl your hand:<br>the fingers show which way the edge is planned.</p><p class="rx">right-hand rule for orientation</p></div></section>
+<p><b>Key idea:</b> \(\oint_C\mathbf F\cdot d\mathbf r = \iint_S(\nabla\times\mathbf F)\cdot d\mathbf S\), where \(C\) is the edge of \(S\) and the direction follows the right-hand rule. Any two surfaces with the same edge give the same answer, so pick the easiest one (often a flat disc).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use Stokes to find \(\oint_C\mathbf F\cdot d\mathbf r\) for \(\mathbf F = \langle -y, x, 0\rangle\), \(C\) the unit circle in the \(xy\)-plane (anticlockwise).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">curl</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 0, 2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">the unit disc, normal \(\displaystyle \mathbf k\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_S2\,dA = 2\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\pi\)</span></p>
+<p class="q"><b>Q2. If \(\operatorname{curl}\mathbf F = \mathbf 0\), what is \(\oint_C\mathbf F\cdot d\mathbf r\) for any closed \(C\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_S\mathbf 0\cdot d\mathbf S\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p class="q"><b>Q3. Find \(\oint_C\mathbf F\cdot d\mathbf r\) for \(\mathbf F = \langle 0, x, 0\rangle\) around the square \([0,2]\times[0,2]\) in the \(xy\)-plane (anticlockwise).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">curl</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 0, 1\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\times\text{area} = 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Use Stokes for \(\mathbf F = \langle -y^2, x, z^2\rangle\), \(C\) where the plane \(y + z = 2\) meets the cylinder \(x^2 + y^2 = 1\) (anticlockwise from above).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">curl</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 0, 1 + 2y\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\): \(\displaystyle z = 2 - y\), upward normal</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 1, 1\rangle\,dA\)</span><span class="wn">⟨−g_x, −g_y, 1⟩</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_D(1 + 2y)\,dA\) over the unit disc</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^1(1 + 2r\sin\theta)r\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi\)</span><span class="wn">the sin θ part gives 0</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\pi\)</span></p>
+<p class="q"><b>Q5. Use Stokes to find \(\iint_S\operatorname{curl}\mathbf F\cdot d\mathbf S\) where \(\mathbf F = \langle xz, yz, xy\rangle\) and \(S\) is the part of the sphere \(x^2+y^2+z^2 = 4\) inside \(x^2+y^2 = 1\), above the \(xy\)-plane.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">edge: \(\displaystyle x^2+y^2 = 1\), \(\displaystyle z\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf r(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle\cos t, \sin t, \sqrt3\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf F(\mathbf r)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle\sqrt3\cos t, \sqrt3\sin t, \cos t\sin t\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf r'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -\sin t, \cos t, 0\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">dot</span><span class="we">=</span><span class="wv">\(\displaystyle -\sqrt3\cos t\sin t + \sqrt3\sin t\cos t = 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p class="q"><b>Q6. Show that the circulation of \(\mathbf F = \langle yz, xz, xy\rangle\) around any closed curve is 0.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">curl</span><span class="we">=</span><span class="wv">\(\displaystyle \langle x - x, y - y, z - z\rangle = \mathbf 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">By Stokes, the circulation is 0</span><span class="wn">F = ∇(xyz)</span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\oint_C\mathbf F\cdot d\mathbf r\) for \(\mathbf F = \langle z^2, y^2, x\rangle\), \(C\) the triangle \((1,0,0)\to(0,1,0)\to(0,0,1)\to(1,0,0)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">curl</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0 - 0, 2z - 1, 0 - 0\rangle = \langle 0, 2z - 1, 0\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\): \(\displaystyle z = 1 - x - y\), normal</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 1, 1, 1\rangle\,dA\)</span><span class="wn">upward, matches the direction</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_D(2z - 1)\,dA = \iint_D(1 - 2x - 2y)\,dA\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^{1-x}(1 - 2x - 2y)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac16\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac16\)</span></p>
+<p class="q"><b>Q8. Why do the upper half sphere \(x^2+y^2+z^2 = 1\), \(z\ge0\) and the flat unit disc give the same \(\iint\operatorname{curl}\mathbf F\cdot d\mathbf S\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Both have the same edge: the unit circle in the \(\displaystyle xy\)-plane</span><span class="wn"></span></div><div class="wr full"><span class="wf">Stokes says each equals \(\displaystyle \oint_C\mathbf F\cdot d\mathbf r\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">So they're equal: use the disc, it's easier</span><span class="wn">surface independence</span></div></div>
+<p><span class="ans"><b>Answer:</b> Same edge curve, so same answer</span></p>
+<p><b>Try it yourself:</b> For \(\mathbf F = \langle -2y, 2x, 0\rangle\), find \(\oint\) around the unit circle. (Answer: curl \(= \langle0,0,4\rangle\), so \(4\pi\))</p>
+<section class="quiz" id="quiz" data-slug="u13-8"><script type="application/json">[{"q": "F = ⟨−y, x, 0⟩, circle of radius 2 in the xy-plane: circulation = kπ. Find k.", "s": ["curl k-part = 2", "× area 4π = 8π"], "hl": false, "u": "", "t": "num", "a": 8.0}, {"q": "If curl F = 0 everywhere, ∮ F·dr = ?", "s": ["Stokes gives 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "k-component of curl ⟨−3y, 3x, 0⟩?", "s": ["3 + 3"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "F = ⟨0, x, 0⟩ around the unit square (anticlockwise)?", "s": ["curl = ⟨0, 0, 1⟩ × area 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Stokes links a line integral to…", "s": ["flux of the curl"], "hl": false, "u": "", "t": "mc", "c": ["a volume integral", "a surface integral", "a single integral"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

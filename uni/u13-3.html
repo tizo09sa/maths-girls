@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.3 The Fundamental Theorem for Line Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.3 The Fundamental Theorem for Line Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.3 The Fundamental Theorem for Line Integrals: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. If \(\mathbf F\) is a gradient (conservative) field, the line integral only depends on the end points. Find the potential \(f\) and subtract, just like a normal definite integral.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Conservative field? Then the path doesn&#x27;t matter:<br>f at the end, take f at the start, no chatter.</p><p class="rx">\(\int_C\nabla f\cdot d\mathbf r = f(B) - f(A)\)</p></div><div class="rh"><p class="rl">P-y equals Q-x, test it first;<br>if they match, the potential can be rehearsed.</p><p class="rx">\(\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}\)</p></div></section>
+<p><b>Key idea:</b> If \(\mathbf F = \nabla f\) then \(\int_C\mathbf F\cdot d\mathbf r = f(\mathbf r(b)) - f(\mathbf r(a))\), and around any closed curve the answer is 0. Test in 2D (on a simply-connected region): \(\mathbf F = \langle P, Q\rangle\) is conservative if \(P_y = Q_x\). To find \(f\): integrate \(P\) with respect to \(x\), then fix the "constant" \(g(y)\) using \(Q\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Is \(\mathbf F = \langle 2xy, x^2\rangle\) conservative?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle Q_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Equal, so conservative</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes</span></p>
+<p class="q"><b>Q2. Is \(\mathbf F = \langle y, -x\rangle\) conservative?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle Q_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Not equal, so not conservative</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> No</span></p>
+<p class="q"><b>Q3. For \(\mathbf F = \nabla f\) with \(f = x^2y\), find \(\int_C\mathbf F\cdot d\mathbf r\) from \((0,0)\) to \((2,3)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle f(2,3) - f(0,0)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 12 - 0 = 12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(12\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find a potential for \(\mathbf F = \langle 3 + 2xy, x^2 - 3y^2\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int(3 + 2xy)\,dx = 3x + x^2y + g(y)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + g'(y) = x^2 - 3y^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle g'(y)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -3y^2 \Rightarrow g = -y^3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x + x^2y - y^3 + K\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f = 3x + x^2y - y^3\)</span></p>
+<p class="q"><b>Q5. Use that potential to find \(\int_C\mathbf F\cdot d\mathbf r\) along any path from \((0,0)\) to \((1, 2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(1,2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3 + 2 - 8 = -3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0,0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-3\)</span></p>
+<p class="q"><b>Q6. Find a potential for \(\mathbf F = \langle y^2, 2xy + e^{3z}, 3ye^{3z}\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle xy^2 + g(y,z)\)</span><span class="wn">integrate P in x</span></div><div class="wr"><span class="wl">\(\displaystyle f_y = 2xy + g_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2xy + e^{3z} \Rightarrow g = ye^{3z} + h(z)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f_z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3ye^{3z} + h'(z) = 3ye^{3z} \Rightarrow h = K\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle xy^2 + ye^{3z}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f = xy^2 + ye^{3z}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Evaluate \(\int_C 2xe^y\,dx + x^2e^y\,dy\) along any path from \((1, 0)\) to \((2, \ln3)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Check: \(\displaystyle P_y = 2xe^y\)</span><span class="we">=</span><span class="wv">\(\displaystyle Q_x = 2xe^y\) ✓</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2e^y\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle f(2,\ln3) - f(1,0) = 4\cdot3 - 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 11\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(11\)</span></p>
+<p class="q"><b>Q8. Show that \(\oint_C\mathbf F\cdot d\mathbf r = 0\) around any closed curve for \(\mathbf F = \langle\cos y, -x\sin y\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\sin y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle Q_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\sin y\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Equal everywhere, so \(\displaystyle \mathbf F = \nabla(x\cos y)\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Closed curve: start = end, so \(\displaystyle f(B) - f(A) = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown, it equals 0</span></p>
+<p><b>Try it yourself:</b> Find \(\int_C\nabla f\cdot d\mathbf r\) for \(f = xy\) from \((1,1)\) to \((3,4)\). (Answer: \(12 - 1 = 11\))</p>
+<section class="quiz" id="quiz" data-slug="u13-3"><script type="application/json">[{"q": "F = ∇(x² + y²). ∫ F·dr from (0, 0) to (3, 4)?", "s": ["f(3, 4) − f(0, 0) = 25"], "hl": false, "u": "", "t": "num", "a": 25.0}, {"q": "F = ∇(xyz). ∫ F·dr from (0, 0, 0) to (1, 2, 3)?", "s": ["6 − 0"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "Is ⟨y, x⟩ conservative?", "s": ["P_y = 1 = Q_x"], "hl": false, "u": "", "t": "mc", "c": ["Yes", "No"], "a": 0}, {"q": "∮ of a conservative F around a closed curve = ?", "s": ["start = end"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "F = ⟨2x, 3⟩ = ∇f. Find f(2, 1) − f(0, 0) with f = x² + 3y.", "s": ["4 + 3"], "hl": false, "u": "", "t": "num", "a": 7.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

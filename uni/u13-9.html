@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.9 The Divergence Theorem: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.9 The Divergence Theorem worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.9 The Divergence Theorem: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. The Divergence Theorem says the total flux out of a closed surface equals the integral of the divergence over the solid inside. It turns hard flux integrals into easy triple integrals.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Flux out of the box, every face,<br>equals divergence summed through the space.</p><p class="rx">\(\iint_S\mathbf F\cdot d\mathbf S = \iiint_E\operatorname{div}\mathbf F\,dV\)</p></div><div class="rh"><p class="rl">Closed surface, normal pointing out,<br>that&#x27;s when this theorem&#x27;s about.</p><p class="rx">outward orientation only</p></div></section>
+<p><b>Key idea:</b> For a closed surface \(S\) bounding solid \(E\), with outward normal: \(\iint_S\mathbf F\cdot d\mathbf S = \iiint_E\nabla\cdot\mathbf F\,dV\). If the surface isn't closed, add a lid, use the theorem, then subtract the lid's flux.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the outward flux of \(\mathbf F = \langle x, y, z\rangle\) through the unit sphere.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iiint_E3\,dV = 3\cdot\frac43\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\pi\)</span></p>
+<p class="q"><b>Q2. Find the outward flux of \(\mathbf F = \langle 2x, 0, 0\rangle\) through the cube \([0,1]^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\times1 = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q3. Find the outward flux of \(\mathbf F = \langle y, z, x\rangle\) through any closed surface.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 0 + 0 + 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">flux</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the outward flux of \(\mathbf F = \langle x^3, y^3, z^3\rangle\) through the sphere of radius 2.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 3(x^2 + y^2 + z^2) = 3\rho^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi\int_0^{2\pi}\int_0^23\rho^2\cdot\rho^2\sin\phi\,d\rho\,d\theta\,d\phi\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3\cdot\frac{32}{5}\cdot2\pi\cdot2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{384\pi}{5}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{384\pi}5\)</span></p>
+<p class="q"><b>Q5. Find the outward flux of \(\mathbf F = \langle xy, y^2 + e^{xz^2}, \sin(xy)\rangle\) through the box \([0,1]\times[0,2]\times[0,3]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">The surface integral would be awful</span><span class="wn">use the theorem</span></div><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle y + 2y + 0 = 3y\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^2\int_0^33y\,dz\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3\cdot3\cdot\frac{4}{2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 18\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(18\)</span></p>
+<p class="q"><b>Q6. Find the outward flux of \(\mathbf F = \langle x, y, z^2\rangle\) through the closed cylinder \(x^2 + y^2\le1\), \(0\le z\le2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 1 + 2z\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^1\int_0^2(2 + 2z)r\,dz\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^2(2 + 2z)\,dz = 8\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\cdot\frac12\cdot2\pi = 8\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\pi\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the flux of \(\mathbf F = \langle 0, 0, z\rangle\) up through the open paraboloid \(z = 4 - x^2 - y^2\), \(z\ge0\), by closing it with a lid.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">div</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">closed flux</span><span class="we">=</span><span class="wv">\(\displaystyle \iiint_E1\,dV = 8\pi\)</span><span class="wn">volume from 12.6</span></div><div class="wr"><span class="wl">bottom lid \(\displaystyle z = 0\), normal \(\displaystyle -\mathbf k\):</span><span class="we">=</span><span class="wv">\(\displaystyle \mathbf F\cdot(-\mathbf k) = -z = 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">paraboloid flux</span><span class="we">=</span><span class="wv">\(\displaystyle 8\pi - 0 = 8\pi\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Matches 13.7 Q6 ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\pi\)</span></p>
+<p class="q"><b>Q8. Show that the flux of \(\mathbf F = \frac{\langle x,y,z\rangle}{(x^2+y^2+z^2)^{3/2}}\) out of a sphere of radius \(a\) is \(4\pi\), whatever \(a\) is.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">div \(\displaystyle \mathbf F = 0\) except at the origin, so we can't use the theorem directly</span><span class="wn">F blows up at 0</span></div><div class="wr"><span class="wl">On the sphere, \(\displaystyle \mathbf F\cdot\mathbf n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\mathbf x}{a^3}\cdot\frac{\mathbf x}{a} = \frac{a^2}{a^4} = \frac{1}{a^2}\)</span><span class="wn">|x| = a, n = x/a</span></div><div class="wr"><span class="wl">flux</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{a^2}\cdot4\pi a^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\pi\), for every radius</span></p>
+<p><b>Try it yourself:</b> Find the outward flux of \(\langle 3x, 0, 0\rangle\) out of a ball of radius 1. (Answer: div \(= 3\), so \(3\cdot\frac43\pi = 4\pi\))</p>
+<section class="quiz" id="quiz" data-slug="u13-9"><script type="application/json">[{"q": "Flux of ⟨x, y, z⟩ out of the cube [0, 1]³?", "s": ["div = 3, volume 1"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Flux of ⟨x, 0, 0⟩ out of the cube [0, 2]³?", "s": ["div = 1, volume 8"], "hl": false, "u": "", "t": "num", "a": 8.0}, {"q": "Flux of ⟨y, z, x⟩ out of any closed surface?", "s": ["div = 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "div ⟨x², y², z²⟩ at (1, 1, 1)?", "s": ["2x + 2y + 2z = 6"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "The Divergence Theorem needs the surface to be…", "s": ["closed, with outward normal"], "hl": false, "u": "", "t": "mc", "c": ["open", "closed", "flat"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
