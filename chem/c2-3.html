@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.3 Formal Charges: step-by-step questions · Maths Girls Chemistry</title>
+<meta name="description" content="2.3 Formal Charges worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/mhchem.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+.mols{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 10px}
+figure.mol{margin:0;background:#fff;border:1px solid #e6e2ef;border-radius:12px;padding:6px 10px;text-align:center}
+figure.mol svg{width:260px;height:170px;display:block;max-width:100%}
+figure.mol figcaption{font-size:15px;color:#4a4560}
+.credit{font-size:14px;color:#6b6580;margin-top:26px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../chemistry.html">← Maths Girls, Chemistry</a><article><h1>2.3 Formal Charges: step-by-step questions</h1>
+<p>Some neutral molecules still have atoms that carry a charge on paper. Formal charge is the bookkeeping that tells you which atom "owns" more or fewer electrons than it should.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Valence minus half the bonds,<br>minus dots, that&#x27;s how it responds.</p><p class="rx">FC = V − B/2 − N</p></div><div class="rh"><p class="rl">N with four bonds is plus one to see,<br>O with one bond and three pairs, minus will be.</p><p class="rx">ammonium N⁺, alkoxide O⁻</p></div></section>
+<p><b>Key idea:</b> Formal charge \(= V - \frac{B}{2} - N\), where \(V\) = valence electrons of the free atom, \(B\) = bonding electrons around it (2 per bond), \(N\) = nonbonding electrons (lone pair dots). Quick table: C with 4 bonds 0; N with 4 bonds +1; N with 3 bonds 0; O with 3 bonds +1; O with 2 bonds 0; O with 1 bond −1. The formal charges in a structure add up to the overall charge.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the formal charge on N in the ammonium ion, \(\ce{NH4+}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5\)</span><span class="wn">nitrogen, group 15</span></div><div class="wr"><span class="wl">\(\displaystyle B\)</span><span class="we">=</span><span class="wv">\(\displaystyle 8\)</span><span class="wn">4 bonds × 2</span></div><div class="wr"><span class="wl">\(\displaystyle N\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">no lone pairs</span></div><div class="wr"><span class="wl">FC</span><span class="we">=</span><span class="wv">\(\displaystyle 5 - \frac{8}{2} - 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle +1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> +1</span></p>
+<p class="q"><b>Q2. Find the formal charge on O in the hydroxide ion, \(\ce{OH-}\) (O has 3 lone pairs).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">FC</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{2}{2} - 6\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> −1</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q3. Find the formal charges on N and O in nitromethane, \(\ce{CH3-N(=O)-O}\) (N has 4 bonds; double-bonded O has 2 lone pairs; single-bonded O has 3).</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="C[N+](=O)[O-]" role="img" aria-label="structure"></svg><figcaption>nitromethane</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">N</span><span class="we">=</span><span class="wv">\(\displaystyle 5 - \frac{8}{2} - 0 = +1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">O (double)</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{4}{2} - 4 = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">O (single)</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{2}{2} - 6 = -1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Total</span><span class="we">=</span><span class="wv">\(\displaystyle +1 + 0 - 1 = 0\)</span><span class="wn">neutral molecule ✓</span></div></div>
+<p><span class="ans"><b>Answer:</b> N +1, =O 0, –O −1</span></p>
+<p class="q"><b>Q4. Find the formal charge on S in dimethyl sulfoxide, written as \(\ce{(CH3)2S-O}\) with S having 3 bonds and 1 lone pair, and O having 3 lone pairs.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">S</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{6}{2} - 2 = +1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">O</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{2}{2} - 6 = -1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Total</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> S +1, O −1 (written this way; the molecule is neutral)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q5. Find the formal charge on C in the methyl cation \(\ce{CH3+}\) and the methyl anion \(\ce{CH3-}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ce{CH3+}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4 - \frac{6}{2} - 0 = +1\)</span><span class="wn">3 bonds, no lone pair</span></div><div class="wr"><span class="wl">\(\displaystyle \ce{CH3-}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4 - \frac{6}{2} - 2 = -1\)</span><span class="wn">3 bonds, 1 lone pair</span></div><div class="wr fin full"><span class="wf">Carbocation +1; carbanion −1</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{CH3+}\): +1; \(\ce{CH3-}\): −1</span></p>
+<p class="q"><b>Q6. Trimethylamine oxide is \(\ce{(CH3)3N-O}\) with N having 4 bonds and O having 3 lone pairs. Show that the molecule is neutral overall.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">N</span><span class="we">=</span><span class="wv">\(\displaystyle 5 - \frac{8}{2} - 0 = +1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">O</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - \frac{2}{2} - 6 = -1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Sum</span><span class="we">=</span><span class="wv">\(\displaystyle +1 - 1 = 0\)</span><span class="wn">neutral ✓</span></div></div>
+<p><span class="ans"><b>Answer:</b> N +1 and O −1 sum to zero</span></p>
+<p><b>Try it yourself:</b> Find the formal charge on O in the hydronium ion \(\ce{H3O+}\) (3 bonds, 1 lone pair). (Answer: +1)</p>
+<section class="quiz" id="quiz" data-slug="c2-3"><script type="application/json">[{"q": "Formal charge on N with 4 bonds and no lone pairs?", "s": ["5 − 4 − 0"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Formal charge on O with 1 bond and 3 lone pairs?", "s": ["6 − 1 − 6"], "hl": false, "u": "", "t": "num", "a": -1.0}, {"q": "Formal charge on C with 4 bonds?", "s": ["4 − 4 − 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "Formal charge on O in H₃O⁺?", "s": ["6 − 3 − 2"], "hl": false, "u": "", "t": "num", "a": 1.0}]</script></section>
+<p class="credit">Follows the section order of <i>Organic Chemistry</i> by John McMurry (10th edition, OpenStax, CC BY-NC-SA 4.0). Access the book for free at <a href="https://openstax.org/details/books/organic-chemistry">openstax.org</a>. The questions and worked answers here are our own.</p>
+</article></div>
+<script src="../vendor/smiles-drawer/smiles-drawer.min.js" defer></script>
+<script src="../chem.js" defer></script>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

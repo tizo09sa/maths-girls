@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.9 Predicting Acid–Base Reactions from pKa Values: step-by-step questions · Maths Girls Chemistry</title>
+<meta name="description" content="2.9 Predicting Acid–Base Reactions from pKa Values worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/mhchem.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+.mols{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 10px}
+figure.mol{margin:0;background:#fff;border:1px solid #e6e2ef;border-radius:12px;padding:6px 10px;text-align:center}
+figure.mol svg{width:260px;height:170px;display:block;max-width:100%}
+figure.mol figcaption{font-size:15px;color:#4a4560}
+.credit{font-size:14px;color:#6b6580;margin-top:26px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../chemistry.html">← Maths Girls, Chemistry</a><article><h1>2.9 Predicting Acid–Base Reactions from pKa Values: step-by-step questions</h1>
+<p>Put any acid and base together and the equilibrium always lies on the side of the weaker acid. Compare the two pKa values and you know which way the reaction goes.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">The proton goes where it&#x27;s held the tightest,<br>weaker acid wins, the product&#x27;s the rightest.</p><p class="rx">equilibrium favours the weaker acid</p></div><div class="rh"><p class="rl">An acid hands its H to the base<br>of any acid with a higher pKa place.</p><p class="rx">lower pKa acid reacts with conj. base of higher pKa acid</p></div></section>
+<p><b>Key idea:</b> In \(\ce{HA + B- <=> A- + HB}\), compare pKa(HA) with pKa(HB). The side with the higher pKa (weaker acid) is favoured. Shortcut: an acid will give its proton to the conjugate base of any acid with a higher pKa. Equilibrium constant \(K \approx 10^{\,\text{p}K_a(\text{HB}) - \text{p}K_a(\text{HA})}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Will acetic acid (pKa 4.76) react with hydroxide (water pKa 15.7)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Equation</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{CH3COOH + OH- <=> CH3COO- + H2O}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Left acid: acetic acid, 4.76; right acid: water, 15.7</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Water is the weaker acid, so the reaction goes to the right: yes</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes, it goes essentially to completion.</span></p>
+<p class="q"><b>Q2. Will water (pKa 15.7) protonate the acetate ion?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">That would make acetic acid (4.76) from water (15.7)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">No: it would form the stronger acid, so equilibrium lies to the left</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> No (barely at all)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q3. Can ethanol (pKa 16) be fully deprotonated by NaOH (water pKa 15.7)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Equation</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{CH3CH2OH + OH- <=> CH3CH2O- + H2O}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Ethanol 16 vs water 15.7: nearly equal</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">No: water is slightly the stronger acid, so the mixture stays mostly on the left</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> No, the pKa values are almost equal, so only partial reaction (slightly favouring the left).</span></p>
+<p class="q"><b>Q4. Find \(K\) for acetic acid + ammonia → acetate + ammonium (ammonium pKa 9.26).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle K\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10^{9.26 - 4.76}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 10^{4.5}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 3 \times 10^{4}\)</span><span class="wn">strongly to the right</span></div></div>
+<p><span class="ans"><b>Answer:</b> about \(3 \times 10^4\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q5. Will phenol (pKa 9.9) react with sodium bicarbonate, \(\ce{HCO3-}\) (carbonic acid pKa 6.4)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Equation</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{PhOH + HCO3- <=> PhO- + H2CO3}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Left acid phenol 9.9; right acid carbonic acid 6.4</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Carbonic acid is the stronger acid, so equilibrium lies left: no</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> No. (This is how phenols are told apart from carboxylic acids, which do react with bicarbonate.)</span></p>
+<p class="q"><b>Q6. Which bases can deprotonate acetylene (pKa 25): \(\ce{OH-}\) (water 15.7) or \(\ce{NH2-}\) (ammonia 36)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">OH⁻: would make water (15.7), a stronger acid than acetylene (25)</span><span class="wn">equilibrium left</span></div><div class="wr full"><span class="wf">NH₂⁻: would make ammonia (36), a weaker acid than acetylene (25)</span><span class="wn">equilibrium right</span></div><div class="wr fin full"><span class="wf">Only \(\displaystyle \ce{NH2-}\) works</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{NH2-}\) (amide ion)</span></p>
+<p><b>Try it yourself:</b> Will HCl (pKa −7) protonate water (\(\ce{H3O+}\) pKa −1.7)? (Answer: yes, completely)</p>
+<section class="quiz" id="quiz" data-slug="c2-9"><script type="application/json">[{"q": "Equilibrium favours the side with the...", "s": ["weaker acid"], "hl": false, "u": "", "t": "mc", "c": ["stronger acid", "weaker acid", "more molecules", "lower pKa"], "a": 1}, {"q": "log K for acetic acid (4.76) + NH₃ (NH₄⁺ 9.26)?", "s": ["9.26 − 4.76"], "hl": false, "u": "", "t": "num", "a": 4.5}, {"q": "Can OH⁻ fully deprotonate acetic acid?", "s": ["4.76 vs 15.7"], "hl": false, "u": "", "t": "mc", "c": ["yes", "no"], "a": 0}, {"q": "Can OH⁻ deprotonate acetylene (pKa 25)?", "s": ["water 15.7 is stronger acid"], "hl": false, "u": "", "t": "mc", "c": ["yes", "no"], "a": 1}]</script></section>
+<p class="credit">Follows the section order of <i>Organic Chemistry</i> by John McMurry (10th edition, OpenStax, CC BY-NC-SA 4.0). Access the book for free at <a href="https://openstax.org/details/books/organic-chemistry">openstax.org</a>. The questions and worked answers here are our own.</p>
+</article></div>
+<script src="../vendor/smiles-drawer/smiles-drawer.min.js" defer></script>
+<script src="../chem.js" defer></script>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
