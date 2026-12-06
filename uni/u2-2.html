@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.2 The Derivative as a Function: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.2 The Derivative as a Function worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.2 The Derivative as a Function: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. Find \(f'(x)\) for every \(x\) at once and you get a new function, the derivative. Its graph tells you where \(f\) goes up, down, or has a sharp corner.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">f-dash positive, f is climbing;<br>f-dash negative, f&#x27;s declining.</p><p class="rx">\(f' > 0\) increasing</p></div><div class="rh"><p class="rl">A corner, a cusp or a jump in the line:<br>no derivative there, don&#x27;t sign.</p><p class="rx">\(|x|\) at 0</p></div></section>
+<p><b>Key idea:</b> \(f'(x) = \lim_{h\to0}\frac{f(x+h) - f(x)}{h}\). Notation: \(f'(x) = \frac{dy}{dx} = \frac{d}{dx}f(x)\). If \(f\) is differentiable at \(a\), it is continuous at \(a\) (but not the other way round). Higher derivatives: \(f''\), \(f'''\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use the definition to find \(f'(x)\) for \(f(x) = x^2 - 3x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(x+h) - f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2xh + h^2 - 3h\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{f(x+h) - f(x)}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x + h - 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x - 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2x - 3\)</span></p>
+<p class="q"><b>Q2. Use the definition to find \(f'(x)\) for \(f(x) = 5x + 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{5(x+h) + 2 - 5x - 2}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{5h}{h}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5\) (a line has constant slope)</span></p>
+<p class="q"><b>Q3. Is \(f(x) = |x|\) differentiable at 0?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">right: \(\displaystyle \lim_{h\to0^+}\frac{|h|}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">left: \(\displaystyle \lim_{h\to0^-}\frac{|h|}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Not equal: not differentiable at 0</span><span class="wn">a sharp corner</span></div></div>
+<p><span class="ans"><b>Answer:</b> No</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Use the definition to find \(f'(x)\) for \(f(x) = x^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle (x+h)^3\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^3 + 3x^2h + 3xh^2 + h^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{f(x+h) - f(x)}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 + 3xh + h^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3x^2\)</span></p>
+<p class="q"><b>Q5. Use the definition to find \(f'(x)\) for \(f(x) = \sqrt{x + 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\sqrt{x+h+1} - \sqrt{x+1}}{h}\cdot\frac{\sqrt{x+h+1} + \sqrt{x+1}}{\sqrt{x+h+1} + \sqrt{x+1}}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{h}{h(\sqrt{x+h+1} + \sqrt{x+1})}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{2\sqrt{x+1}}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{1}{2\sqrt{x+1}}\), for \(x > -1\)</span></p>
+<p class="q"><b>Q6. Find \(f''(x)\) for \(f(x) = x^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f''(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x\)</span><span class="wn">derivative of 3x² from the definition gives 6x</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(6x\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A function has \(f'(x) < 0\) on \((-\infty, 1)\), \(f'(1) = 0\), \(f'(x) > 0\) on \((1, \infty)\). Describe \(f\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Decreasing to the left of 1</span><span class="wn"></span></div><div class="wr full"><span class="wf">Flat tangent at \(\displaystyle x = 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Increasing to the right: \(\displaystyle f\) has a low point (minimum) at \(\displaystyle x = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Minimum at \(x = 1\)</span></p>
+<p class="q"><b>Q8. Where is \(f(x) = x^{2/3}\) not differentiable, and why?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \lim_{h\to0}\frac{h^{2/3}}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1}{h^{1/3}}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">This goes to \(\displaystyle \pm\infty\): a vertical tangent, a cusp</span><span class="wn">sharp point</span></div><div class="wr fin full"><span class="wf">Not differentiable at \(\displaystyle x = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> At \(x = 0\) (a cusp)</span></p>
+<p><b>Try it yourself:</b> Find \(f'(x)\) for \(f(x) = 4x^2\) from the definition. (Answer: \(\frac{8xh + 4h^2}{h} \to 8x\))</p>
+<section class="quiz" id="quiz" data-slug="u2-2"><script type="application/json">[{"q": "f(x) = x² − 3x. f′(4)?", "s": ["f′ = 2x − 3"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "f(x) = 7x − 1. f′(x) = ?", "s": ["slope of the line"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "f(x) = x³. f′(2)?", "s": ["3x² = 12"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "f(x) = x³. f″(2)?", "s": ["6x = 12"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "f(x) = |x| at x = 0 is…", "s": ["corner"], "hl": false, "u": "", "t": "mc", "c": ["continuous but not differentiable", "differentiable", "not continuous"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

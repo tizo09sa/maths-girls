@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.3 Basic Differentiation Formulas: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.3 Basic Differentiation Formulas worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.3 Basic Differentiation Formulas: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. Instead of using the limit every time, learn the rules: constants, powers, sums, and the derivatives of sine and cosine.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Bring the power down, then drop it by one,<br>that&#x27;s the power rule, now it&#x27;s done.</p><p class="rx">\(\frac{d}{dx}x^n = nx^{n-1}\)</p></div><div class="rh"><p class="rl">Sine goes to cos, cos to minus sine,<br>remember the minus and you&#x27;ll be fine.</p><p class="rx">\((\sin x)' = \cos x\), \((\cos x)' = -\sin x\)</p></div></section>
+<p><b>Key idea:</b> \(\frac{d}{dx}(c) = 0\), \(\frac{d}{dx}x^n = nx^{n-1}\) (any real \(n\)), \((cf)' = cf'\), \((f \pm g)' = f' \pm g'\), \((\sin x)' = \cos x\), \((\cos x)' = -\sin x\). Rewrite roots and fractions as powers first: \(\sqrt x = x^{1/2}\), \(\frac1{x^2} = x^{-2}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Differentiate \(y = x^5 + 3x^2 - 7x + 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5x^4 + 6x - 7\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5x^4 + 6x - 7\)</span></p>
+<p class="q"><b>Q2. Differentiate \(y = \sqrt x + \dfrac{1}{x^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^{1/2} + x^{-2}\)</span><span class="wn">rewrite as powers</span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12x^{-1/2} - 2x^{-3}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{2\sqrt x} - \frac{2}{x^3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{1}{2\sqrt x} - \frac{2}{x^3}\)</span></p>
+<p class="q"><b>Q3. Differentiate \(y = 4\sin x - 2\cos x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\cos x + 2\sin x\)</span><span class="wn">−2 × (−sin x)</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\cos x + 2\sin x\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Differentiate \(y = \dfrac{x^2 + 4x + 3}{\sqrt x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^{3/2} + 4x^{1/2} + 3x^{-1/2}\)</span><span class="wn">split the fraction first</span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac32x^{1/2} + 2x^{-1/2} - \frac32x^{-3/2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac32\sqrt x + \frac{2}{\sqrt x} - \frac{3}{2x\sqrt x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac32\sqrt x + \frac2{\sqrt x} - \frac{3}{2x^{3/2}}\)</span></p>
+<p class="q"><b>Q5. Find the tangent line to \(y = x^3 - 2x\) at \(x = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y(2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 8 - 4 = 4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 - 2\), \(\displaystyle y'(2) = 10\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y - 4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10(x - 2)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10x - 16\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 10x - 16\)</span></p>
+<p class="q"><b>Q6. Find where \(y = x^3 - 3x^2 + 1\) has horizontal tangents.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 - 6x = 3x(x - 2)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y' = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x = 0, 2\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Points \(\displaystyle (0, 1)\) and \(\displaystyle (2, -3)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((0,1)\) and \((2,-3)\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A particle moves with \(s(t) = t^3 - 6t^2 + 9t\) (m, s). When is it at rest, and what is its acceleration then?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle v(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3t^2 - 12t + 9 = 3(t - 1)(t - 3)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">at rest</span><span class="we">=</span><span class="wv">\(\displaystyle t = 1, 3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle a(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6t - 12\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle a(1) = -6\), \(\displaystyle a(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6\) m/s²</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(t = 1\) (\(a = -6\)) and \(t = 3\) (\(a = 6\))</span></p>
+<p class="q"><b>Q8. Find the 99th derivative of \(\sin x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Pattern: \(\displaystyle \sin\to\cos\to-\sin\to-\cos\to\sin\)</span><span class="wn">repeats every 4</span></div><div class="wr"><span class="wl">\(\displaystyle 99\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\times24 + 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{d^{99}}{dx^{99}}\sin x\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\cos x\)</span><span class="wn">same as the 3rd derivative</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\cos x\)</span></p>
+<p><b>Try it yourself:</b> Differentiate \(y = 6x^{2/3}\). (Answer: \(4x^{-1/3}\))</p>
+<section class="quiz" id="quiz" data-slug="u2-3"><script type="application/json">[{"q": "y = x⁴. y′ at x = 2?", "s": ["4x³ = 32"], "hl": false, "u": "", "t": "num", "a": 32.0}, {"q": "y = 3x² + 5x. y′ at x = 1?", "s": ["6x + 5"], "hl": false, "u": "", "t": "num", "a": 11.0}, {"q": "y = √x. y′ at x = 9 (2 decimals)?", "s": ["1/(2√9) = 1/6"], "hl": false, "u": "", "t": "num", "a": 0.16666666666666666}, {"q": "y = sin x. y′ at x = 0?", "s": ["cos 0"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "y = 1/x. y′ at x = 1?", "s": ["−1/x²"], "hl": false, "u": "", "t": "num", "a": -1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

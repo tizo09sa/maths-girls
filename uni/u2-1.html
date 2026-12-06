@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.1 Derivatives and Rates of Change: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.1 Derivatives and Rates of Change worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.1 Derivatives and Rates of Change: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. The derivative \(f'(a)\) is the slope of the tangent line at \(x = a\), and also the instantaneous rate of change. It comes from a limit of slopes of secant lines.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Rise over run, but make the run tiny:<br>let h go to nought, and the tangent&#x27;s shiny.</p><p class="rx">\(f'(a) = \lim_{h\to0}\dfrac{f(a+h)-f(a)}{h}\)</p></div><div class="rh"><p class="rl">Slope of the tangent, rate of change too,<br>velocity&#x27;s the same thing, through and through.</p><p class="rx">\(v(a) = s'(a)\)</p></div></section>
+<p><b>Key idea:</b> \(f'(a) = \lim_{h\to0}\frac{f(a+h) - f(a)}{h}\). Tangent line at \(a\): \(y - f(a) = f'(a)(x - a)\). If \(s(t)\) is position, the velocity at time \(a\) is \(s'(a)\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use the definition to find \(f'(3)\) for \(f(x) = x^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{f(3+h) - f(3)}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{9 + 6h + h^2 - 9}{h}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 6 + h\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{h\to0}(6 + h) = 6\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(6\)</span></p>
+<p class="q"><b>Q2. Find the tangent line to \(y = x^2\) at \((3, 9)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">slope</span><span class="we">=</span><span class="wv">\(\displaystyle 6\)</span><span class="wn">from Q1</span></div><div class="wr"><span class="wl">\(\displaystyle y - 9\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6(x - 3)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x - 9\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 6x - 9\)</span></p>
+<p class="q"><b>Q3. A ball's height is \(s(t) = 20t - 5t^2\) m. Find the average velocity from \(t = 1\) to \(t = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle s(2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 40 - 20 = 20\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle s(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 20 - 5 = 15\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">average</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{20 - 15}{1} = 5\) m/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5\) m/s</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the velocity of that ball at \(t = 1\) using the definition.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{s(1+h) - s(1)}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{20(1+h) - 5(1+h)^2 - 15}{h}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{20 + 20h - 5 - 10h - 5h^2 - 15}{h} = \frac{10h - 5h^2}{h}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 10 - 5h\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle v(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10\) m/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(10\) m/s</span></p>
+<p class="q"><b>Q5. Use the definition to find \(f'(a)\) for \(f(x) = \frac1x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{f(a+h) - f(a)}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\frac{1}{a+h} - \frac1a}{h}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{a - (a+h)}{a(a+h)h} = \frac{-h}{a(a+h)h}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-1}{a(a+h)}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(a)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{1}{a^2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{1}{a^2}\)</span></p>
+<p class="q"><b>Q6. Use the definition to find \(f'(4)\) for \(f(x) = \sqrt x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{\sqrt{4+h} - 2}{h}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(4 + h) - 4}{h(\sqrt{4+h} + 2)}\)</span><span class="wn">conjugate</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{\sqrt{4+h} + 2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f'(4)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{4}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac14\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. The cost of making \(x\) kg of gold is \(C(x)\) euro. What does \(C'(50) = 36\) mean?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle C'(50)\) is the rate of change of cost at 50 kg</span><span class="wn">units: euro per kg</span></div><div class="wr fin full"><span class="wf">After 50 kg, making one more kg costs about €36</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> The next kg after 50 kg costs about €36</span></p>
+<p class="q"><b>Q8. Each limit is a derivative \(f'(a)\). Find \(f\) and \(a\): \(\lim_{h\to0}\dfrac{(1+h)^{10} - 1}{h}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">compare with</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{f(a+h) - f(a)}{h}\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle f(x) = x^{10}\), \(\displaystyle a = 1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">(So the limit is \(\displaystyle 10\cdot1^9 = 10\), once you have the power rule)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f(x) = x^{10}\), \(a = 1\)</span></p>
+<p><b>Try it yourself:</b> Find \(f'(2)\) for \(f(x) = 3x^2\) from the definition. (Answer: \(\frac{3(2+h)^2 - 12}{h} = 12 + 3h \to 12\))</p>
+<section class="quiz" id="quiz" data-slug="u2-1"><script type="application/json">[{"q": "f(x) = x². f′(5) from the definition?", "s": ["(10h + h²)/h = 10 + h → 10"], "hl": false, "u": "", "t": "num", "a": 10.0}, {"q": "f(x) = x² + x. f′(1)?", "s": ["(3h + h²)/h → 3"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Tangent to y = x² at (2, 4) is y = 4x + c. Find c.", "s": ["y − 4 = 4(x − 2)"], "hl": false, "u": "", "t": "num", "a": -4.0}, {"q": "s(t) = t². Average velocity from t = 1 to t = 3?", "s": ["(9 − 1)/2"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "f(x) = 1/x. f′(2)?", "s": ["−1/a² = −1/4"], "hl": false, "u": "", "t": "num", "a": -0.25}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

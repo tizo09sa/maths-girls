@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.5 The Chain Rule: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.5 The Chain Rule worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.5 The Chain Rule: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. The chain rule handles a function inside a function, like \((3x + 1)^5\) or \(\sin(x^2)\). Differentiate the outside, keep the inside the same, then multiply by the derivative of the inside.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Outside first, leave the inside alone,<br>then times the inside&#x27;s derivative, on its own.</p><p class="rx">\(\frac{d}{dx}f(g(x)) = f'(g(x))\,g'(x)\)</p></div><div class="rh"><p class="rl">Power of a bracket? Bring it down, drop one,<br>then times the bracket&#x27;s derivative, and you&#x27;re done.</p><p class="rx">\(\frac{d}{dx}(3x+1)^5 = 15(3x+1)^4\)</p></div></section>
+<p><b>Key idea:</b> \(\frac{d}{dx}f(g(x)) = f'(g(x))\cdot g'(x)\), or \(\frac{dy}{dx} = \frac{dy}{du}\cdot\frac{du}{dx}\). Power version: \(\frac{d}{dx}[g(x)]^n = n[g(x)]^{n-1}g'(x)\). For layers, keep multiplying: outside, then the next layer, then the next.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Differentiate \(y = (3x + 1)^5\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5(3x+1)^4\cdot3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 15(3x + 1)^4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(15(3x+1)^4\)</span></p>
+<p class="q"><b>Q2. Differentiate \(y = \sin(x^2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos(x^2)\cdot2x\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2x\cos(x^2)\)</span></p>
+<p class="q"><b>Q3. Differentiate \(y = \sqrt{x^2 + 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle (x^2 + 1)^{1/2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12(x^2+1)^{-1/2}\cdot2x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x}{\sqrt{x^2+1}}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{x}{\sqrt{x^2+1}}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Differentiate \(y = \cos^3x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle (\cos x)^3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\cos^2x\cdot(-\sin x) = -3\cos^2x\sin x\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-3\cos^2x\sin x\)</span></p>
+<p class="q"><b>Q5. Differentiate \(y = \dfrac{1}{(2x - 5)^4}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle (2x - 5)^{-4}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -4(2x - 5)^{-5}\cdot2 = -\frac{8}{(2x-5)^5}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{8}{(2x-5)^5}\)</span></p>
+<p class="q"><b>Q6. Differentiate \(y = x^2(1 - 3x)^4\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2\cdot4(1 - 3x)^3(-3) + (1 - 3x)^4\cdot2x\)</span><span class="wn">product + chain</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2x(1 - 3x)^3\left[-6x + (1 - 3x)\right]\)</span><span class="wn">take out common factors</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2x(1 - 3x)^3(1 - 9x)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2x(1-3x)^3(1-9x)\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Differentiate \(y = \sin(\cos(\tan x))\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos(\cos(\tan x))\cdot(-\sin(\tan x))\cdot\sec^2x\)</span><span class="wn">three layers</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\sec^2x\,\sin(\tan x)\cos(\cos(\tan x))\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> As shown</span></p>
+<p class="q"><b>Q8. A spherical balloon's radius is \(r(t)\) and \(V = \frac43\pi r^3\). If \(r = 5\) cm and \(\frac{dr}{dt} = 2\) cm/s, find \(\frac{dV}{dt}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dV}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi r^2\cdot\frac{dr}{dt}\)</span><span class="wn">chain rule through r</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi(25)(2)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 200\pi\) cm³/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(200\pi \approx 628\) cm³/s</span></p>
+<p><b>Try it yourself:</b> Differentiate \(y = (x^2 - 4)^3\). (Answer: \(6x(x^2-4)^2\))</p>
+<section class="quiz" id="quiz" data-slug="u2-5"><script type="application/json">[{"q": "y = (2x + 1)³. y′ at x = 0?", "s": ["3(2x + 1)²·2 = 6 at x = 0"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "y = sin(3x). y′ at x = 0?", "s": ["3cos(3x)"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "y = √(x² + 9). y′ at x = 4?", "s": ["x/√(x² + 9) = 4/5"], "hl": false, "u": "", "t": "num", "a": 0.8}, {"q": "y = (x² + 1)⁵. y′ at x = 1?", "s": ["5(2)⁴·2 = 160"], "hl": false, "u": "", "t": "num", "a": 160.0}, {"q": "y = cos²x. y′ at x = 0?", "s": ["−2cos x sin x = 0"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
