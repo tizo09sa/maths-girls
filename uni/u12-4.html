@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.4 Applications of Double Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="12.4 Applications of Double Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>12.4 Applications of Double Integrals: step-by-step questions</h1>
+<p>Chapter 12, Multiple Integrals. With a density \(\rho(x,y)\), a double integral gives mass; with an extra \(x\) or \(y\) it gives moments, and from those the centre of mass. The same idea gives probabilities with a joint density.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Mass is density over the lot,<br>moments put x or y in the pot.</p><p class="rx">\(m = \iint\rho\,dA\), \(M_y = \iint x\rho\,dA\)</p></div><div class="rh"><p class="rl">Moment over mass, that&#x27;s where it&#x27;ll balance,<br>x-bar and y-bar, no need for chance.</p><p class="rx">\(\bar x = \frac{M_y}{m}\), \(\bar y = \frac{M_x}{m}\)</p></div></section>
+<p><b>Key idea:</b> Mass \(m = \iint_D\rho\,dA\). Moments: \(M_x = \iint_D y\rho\,dA\), \(M_y = \iint_D x\rho\,dA\) (note the swap of letters). Centre of mass \((\bar x, \bar y) = \left(\frac{M_y}{m}, \frac{M_x}{m}\right)\). For a joint density, \(P = \iint f\,dA\) and \(\iint_{\mathbb R^2}f\,dA = 1\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the mass of the square \([0,1]\times[0,1]\) with density \(\rho = x + y\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^1(x+y)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\left(x + \frac12\right)dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p class="q"><b>Q2. Find \(M_y\) for the same lamina.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle M_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^1x(x+y)\,dy\,dx = \int_0^1\left(x^2 + \frac x2\right)dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13 + \frac14 = \frac{7}{12}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac7{12}\)</span></p>
+<p class="q"><b>Q3. Find \(\bar x\) for that lamina.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle \bar x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{M_y}{m} = \frac{7}{12}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">By symmetry \(\displaystyle \bar y = \frac7{12}\) too</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\bar x = \frac7{12}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the centre of mass of the triangle with vertices \((0,0)\), \((1,0)\), \((0,2)\) and density \(\rho = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \text{area} = 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle M_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^{2-2x}x\,dy\,dx = \int_0^1(2x - 2x^2)dx = \frac13\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle M_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^{2-2x}y\,dy\,dx = \int_0^1 2(1-x)^2dx = \frac23\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle (\bar x, \bar y)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left(\frac13, \frac23\right)\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: average of the vertices \(\displaystyle \left(\frac13, \frac23\right)\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(\frac13, \frac23\right)\)</span></p>
+<p class="q"><b>Q5. Find the mass of the half disc \(x^2+y^2\le1\), \(y\ge0\) with density \(\rho = y\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi\int_0^1r\sin\theta\cdot r\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi\sin\theta\,d\theta\cdot\frac13\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac23\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac23\)</span></p>
+<p class="q"><b>Q6. Find \(\bar y\) for a uniform half disc of radius \(a\) (\(y\ge0\)).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\pi a^2\)</span><span class="wn">ρ = 1</span></div><div class="wr"><span class="wl">\(\displaystyle M_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi\int_0^ar\sin\theta\,r\,dr\,d\theta = 2\cdot\frac{a^3}{3}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \bar y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2a^3/3}{\pi a^2/2} = \frac{4a}{3\pi}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{4a}{3\pi}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. The joint density is \(f(x,y) = 6e^{-2x-3y}\) for \(x, y \ge 0\). Find \(P(X \le 1, Y \le 1)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1 2e^{-2x}dx\cdot\int_0^1 3e^{-3y}dy\)</span><span class="wn">it splits</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle (1 - e^{-2})(1 - e^{-3})\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 0.8216\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((1-e^{-2})(1-e^{-3}) \approx 0.822\)</span></p>
+<p class="q"><b>Q8. Find \(k\) so that \(f(x,y) = kxy\) on \([0,1]\times[0,2]\) is a joint density.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \iint kxy\,dA\)</span><span class="we">=</span><span class="wv">\(\displaystyle k\cdot\frac12\cdot2 = k\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle k\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">total probability must be 1</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(k = 1\)</span></p>
+<p><b>Try it yourself:</b> Find the mass of \([0,2]\times[0,3]\) with constant density 4. (Answer: \(4\times6 = 24\))</p>
+<section class="quiz" id="quiz" data-slug="u12-4"><script type="application/json">[{"q": "Mass of [0, 1] × [0, 1] with ρ = 2?", "s": ["2 × area 1"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "Mass of [0, 2] × [0, 1] with ρ = x?", "s": ["∫₀² x dx × 1 = 2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "x̄ for [0, 2] × [0, 1] with ρ = x?", "s": ["M_y = ∫₀² x² dx = 8/3", "m = 2", "x̄ = 4/3"], "hl": false, "u": "", "t": "num", "a": 1.3333333333333333}, {"q": "Centre of mass x̄ of a uniform square [0, 4] × [0, 4]?", "s": ["by symmetry, the middle"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "For a joint density, the total integral must be…", "s": ["total probability"], "hl": false, "u": "", "t": "num", "a": 1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

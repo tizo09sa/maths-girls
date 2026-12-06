@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.6 Triple Integrals in Cylindrical Coordinates: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="12.6 Triple Integrals in Cylindrical Coordinates worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>12.6 Triple Integrals in Cylindrical Coordinates: step-by-step questions</h1>
+<p>Chapter 12, Multiple Integrals. Cylindrical coordinates are polar coordinates plus \(z\). They suit solids with circular symmetry around the \(z\)-axis: cylinders, cones, paraboloids.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Polar in the floor, z for the height,<br>r dz dr d-theta, and you&#x27;re right.</p><p class="rx">\(dV = r\,dz\,dr\,d\theta\)</p></div><div class="rh"><p class="rl">Round about the z-axis, smooth and neat?<br>Cylindrical coordinates can&#x27;t be beat.</p><p class="rx">\(x^2+y^2 = r^2\)</p></div></section>
+<p><b>Key idea:</b> \(x = r\cos\theta\), \(y = r\sin\theta\), \(z = z\), and \(dV = r\,dz\,dr\,d\theta\). Typical limits: \(z\) from a bottom surface to a top surface (in terms of \(r\)), \(r\) from 0 to the edge, \(\theta\) from 0 to \(2\pi\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the volume of a cylinder of radius 2 and height 5.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^2\int_0^5r\,dz\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\cdot2\cdot5\)</span><span class="wn">∫ r dr = 2</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 20\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(20\pi\)</span></p>
+<p class="q"><b>Q2. Convert \((2, \frac{\pi}{2}, 3)\) from cylindrical to Cartesian.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\cos\frac\pi2 = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\sin\frac\pi2 = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">point</span><span class="we">=</span><span class="wv">\(\displaystyle (0, 2, 3)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((0,2,3)\)</span></p>
+<p class="q"><b>Q3. Write \(z = x^2 + y^2\) in cylindrical coordinates.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle z\)</span><span class="we">=</span><span class="wv">\(\displaystyle r^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(z = r^2\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the volume inside the paraboloid \(z = 4 - r^2\) above \(z = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^2\int_0^{4-r^2}r\,dz\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\int_0^2(4r - r^3)\,dr = 2\pi(8 - 4)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\pi\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\iiint_E\sqrt{x^2+y^2}\,dV\), \(E\) the cylinder \(x^2+y^2\le1\), \(0\le z\le2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^1\int_0^2r\cdot r\,dz\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\cdot\frac13\cdot2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4\pi}{3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{4\pi}3\)</span></p>
+<p class="q"><b>Q6. Find the volume of the cone \(z = r\) cut off by \(z = 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^3\int_r^3r\,dz\,dr\,d\theta\)</span><span class="wn">z from the cone up to 3</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\int_0^3(3r - r^2)\,dr = 2\pi\left(\frac{27}{2} - 9\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 9\pi\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle \frac13\pi r^2h = \frac13\pi(9)(3) = 9\pi\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(9\pi\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the volume of the solid between \(z = r^2\) and \(z = 8 - r^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">meet</span><span class="we">=</span><span class="wv">\(\displaystyle r^2 = 8 - r^2 \Rightarrow r = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^2(8 - 2r^2)r\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\left[4r^2 - \frac{r^4}{2}\right]_0^2 = 2\pi(16 - 8)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 16\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(16\pi\)</span></p>
+<p class="q"><b>Q8. Evaluate \(\int_{-2}^2\int_{-\sqrt{4-x^2}}^{\sqrt{4-x^2}}\int_{\sqrt{x^2+y^2}}^{2}(x^2+y^2)\,dz\,dy\,dx\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Shadow is the disc \(\displaystyle r \le 2\); \(\displaystyle z\) from \(\displaystyle r\) to 2</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^2\int_r^2r^2\cdot r\,dz\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\int_0^2r^3(2 - r)\,dr\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\left[\frac{r^4}{2} - \frac{r^5}{5}\right]_0^2 = 2\pi\left(8 - \frac{32}{5}\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{16\pi}{5}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{16\pi}5\)</span></p>
+<p><b>Try it yourself:</b> Find the volume of the cylinder \(r \le 3\), \(0 \le z \le 2\). (Answer: \(\pi\cdot9\cdot2 = 18\pi\))</p>
+<section class="quiz" id="quiz" data-slug="u12-6"><script type="application/json">[{"q": "Cylindrical (4, 0, 7): x = ?", "s": ["x = 4 cos 0"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "Volume of r ≤ 1, 0 ≤ z ≤ 3 is kπ. Find k.", "s": ["π × 1 × 3"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "In cylindrical coordinates dV = ?", "s": ["polar plus dz"], "hl": false, "u": "", "t": "mc", "c": ["dz dr dθ", "r dz dr dθ", "r² dz dr dθ"], "a": 1}, {"q": "Volume inside z = 1 − r² above z = 0 is kπ. Find k.", "s": ["2π ∫₀¹ (r − r³) dr = 2π × ¼"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "x² + y² = 9 in cylindrical form is r = ?", "s": ["r² = 9"], "hl": false, "u": "", "t": "num", "a": 3.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
