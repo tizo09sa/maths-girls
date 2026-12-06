@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.3 The Integral and Comparison Tests: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="8.3 The Integral and Comparison Tests worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>8.3 The Integral and Comparison Tests: step-by-step questions</h1>
+<p>Chapter 8, Series. Most series can't be added up exactly, so we test whether they converge. This section gives three tests: the integral test, the p-series rule, and comparison.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">One over n to the p:<br>p more than one, converge it will be.</p><p class="rx">\(\sum \dfrac{1}{n^2}\) converges, \(\sum \dfrac{1}{n}\) diverges</p></div><div class="rh"><p class="rl">Smaller than something that settles down?<br>Then it settles too, without a frown.</p><p class="rx">\(\dfrac{1}{n^2+5} < \dfrac{1}{n^2}\), so it converges</p></div></section>
+<p><b>Key idea:</b> A p-series \(\sum \frac{1}{n^p}\) converges if \(p > 1\) and diverges if \(p \le 1\). Comparison: if \(0 \le a_n \le b_n\) and \(\sum b_n\) converges, so does \(\sum a_n\); if \(a_n \ge b_n \ge 0\) and \(\sum b_n\) diverges, so does \(\sum a_n\). Limit comparison: if \(\lim \frac{a_n}{b_n} = c > 0\) (a finite number), both series do the same thing.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Does \(\sum_{n=1}^{\infty}\dfrac{1}{n^3}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">p-series with \(\displaystyle p = 3\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle p = 3 > 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges (\(p = 3 > 1\))</span></p>
+<p class="q"><b>Q2. Does \(\sum_{n=1}^{\infty}\dfrac{1}{\sqrt{n}}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{\sqrt n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{n^{1/2}}\)</span><span class="wn">root = power ½</span></div><div class="wr full"><span class="wf">\(\displaystyle p = \frac12 \le 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Diverges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges (\(p = \frac12 \le 1\))</span></p>
+<p class="q"><b>Q3. Does \(\sum_{n=1}^{\infty}\dfrac{1}{n^2+4}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{n^2+4}\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle \frac{1}{n^2}\)</span><span class="wn">bigger bottom = smaller fraction</span></div><div class="wr full"><span class="wf">\(\displaystyle \sum \frac{1}{n^2}\) converges (\(\displaystyle p = 2 > 1\))</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges by comparison</span><span class="wn">smaller than a convergent series</span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Use the Integral Test on \(\sum_{n=1}^{\infty}\dfrac{1}{n^2+1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle f(x) = \frac{1}{x^2+1}\) is positive, continuous and decreasing for \(\displaystyle x \ge 1\)</span><span class="wn">check conditions</span></div><div class="wr"><span class="wl">\(\displaystyle \int_1^\infty \frac{1}{x^2+1}\,dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[\tan^{-1}x\right]_1^t\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left(\tan^{-1}t - \frac{\pi}{4}\right)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\pi}{2}-\frac{\pi}{4} = \frac{\pi}{4}\)</span><span class="wn">tan⁻¹ t → π/2</span></div><div class="wr fin full"><span class="wf">Integral is finite, so the series converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges (the integral equals \(\frac{\pi}{4}\))</span></p>
+<p class="q"><b>Q5. Use the Integral Test on \(\sum_{n=2}^{\infty}\dfrac{1}{n\ln n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \int_2^\infty\frac{1}{x\ln x}dx\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int \frac{1}{u}\,du\)</span><span class="wn">u = ln x, du = dx/x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left[\ln(\ln x)\right]_2^t\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{t\to\infty}\left(\ln(\ln t) - \ln(\ln 2)\right) = \infty\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Integral diverges, so the series diverges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges</span></p>
+<p class="q"><b>Q6. Use limit comparison on \(\sum_{n=1}^{\infty}\dfrac{2n+1}{n^3+n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">For big \(\displaystyle n\), \(\displaystyle \frac{2n+1}{n^3+n} \approx \frac{2n}{n^3} = \frac{2}{n^2}\), so compare with \(\displaystyle b_n = \frac{1}{n^2}\)</span><span class="wn">keep only the biggest powers</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{a_n}{b_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2n+1}{n^3+n}\cdot n^2 = \frac{2n^3+n^2}{n^3+n}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{n\to\infty}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{1} = 2 > 0\)</span><span class="wn">divide by n³</span></div><div class="wr full"><span class="wf">\(\displaystyle \sum \frac{1}{n^2}\) converges</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">So \(\displaystyle \sum a_n\) converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Does \(\sum_{n=1}^{\infty}\dfrac{\sin^2 n}{n^2}\) converge? Give a reason.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 0 \le \sin^2 n \le 1\)</span><span class="we"></span><span class="wv"></span><span class="wn">a square is never negative, and sin is at most 1</span></div><div class="wr"><span class="wl">\(\displaystyle 0 \le \frac{\sin^2 n}{n^2}\)</span><span class="we">\(\displaystyle \le\)</span><span class="wv">\(\displaystyle \frac{1}{n^2}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle \sum\frac{1}{n^2}\) converges (p = 2)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges by the Comparison Test</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<p class="q"><b>Q8. Does \(\sum_{n=1}^{\infty}\dfrac{1}{2n-1}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{2n-1}\)</span><span class="we">\(\displaystyle >\)</span><span class="wv">\(\displaystyle \frac{1}{2n}\)</span><span class="wn">smaller bottom = bigger fraction</span></div><div class="wr"><span class="wl">\(\displaystyle \sum\frac{1}{2n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\sum\frac1n\)</span><span class="wn">half the harmonic series</span></div><div class="wr full"><span class="wf">Harmonic series diverges, so \(\displaystyle \sum\frac{1}{2n}\) diverges</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Diverges by comparison</span><span class="wn">bigger than a divergent series</span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges</span></p>
+<p><b>Try it yourself:</b> Does \(\sum \frac{1}{n^{1.01}}\) converge? (Answer: yes, it is a p-series with \(p = 1.01 > 1\))</p>
+<section class="quiz" id="quiz" data-slug="u8-3"><script type="application/json">[{"q": "For which p does Σ 1/nᵖ converge?", "s": ["p-series rule", "converges if p > 1"], "hl": false, "u": "", "t": "mc", "c": ["p ≥ 1", "p > 1", "p < 1"], "a": 1}, {"q": "Does Σ 1/n⁴ converge?", "s": ["p = 4 > 1", "so it converges"], "hl": false, "u": "", "t": "mc", "c": ["Converges", "Diverges"], "a": 0}, {"q": "Does Σ 1/n^(2/3) converge?", "s": ["p = 2/3 ≤ 1", "so it diverges"], "hl": false, "u": "", "t": "mc", "c": ["Converges", "Diverges"], "a": 1}, {"q": "Find ∫₁^∞ 1/x² dx (used in the integral test for Σ 1/n²).", "s": ["= lim [−1/x] from 1 to t", "= 0 − (−1) = 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "In limit comparison of Σ (3n² + 1)/(n⁴ + 2) with Σ 1/n², what is lim aₙ/bₙ?", "s": ["aₙ/bₙ = (3n⁴ + n²)/(n⁴ + 2)", "divide by n⁴: → 3"], "hl": false, "u": "", "t": "num", "a": 3.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

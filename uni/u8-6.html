@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.6 Representing Functions as Power Series: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="8.6 Representing Functions as Power Series worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>8.6 Representing Functions as Power Series: step-by-step questions</h1>
+<p>Chapter 8, Series. Start from one series you know, \(\frac{1}{1-x} = 1 + x + x^2 + \dots\) for \(|x|<1\), and build new ones by substituting, multiplying, differentiating or integrating.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">One over one minus x, I know:<br>one plus x plus x squared, on they go.</p><p class="rx">\(\dfrac{1}{1-x} = \sum x^n\), \(|x|<1\)</p></div><div class="rh"><p class="rl">Swap the x for what you see,<br>then the radius changes too, you&#x27;ll agree.</p><p class="rx">\(\dfrac{1}{1+x^2}\): put \(-x^2\) in for \(x\)</p></div></section>
+<p><b>Key idea:</b> Match your function to \(\frac{1}{1-(\text{something})}\), then write \(\sum(\text{something})^n\). It works while \(|\text{something}| < 1\). You may differentiate or integrate a power series term by term, and the radius stays the same.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Write \(\dfrac{1}{1+x}\) as a power series and give its radius.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{1+x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{1-(-x)}\)</span><span class="wn">match the 1/(1 − x) shape</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=0}^{\infty}(-x)^n\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1 - x + x^2 - x^3 + \dots\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Needs \(\displaystyle |-x| < 1\), so \(\displaystyle R = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sum(-1)^n x^n\), \(R = 1\)</span></p>
+<p class="q"><b>Q2. Write \(\dfrac{1}{1-x^2}\) as a power series.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{1-x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=0}^\infty (x^2)^n\)</span><span class="wn">replace x with x²</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sum x^{2n} = 1 + x^2 + x^4 + \dots\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle |x^2| < 1\) means \(\displaystyle |x| < 1\), \(\displaystyle R = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sum x^{2n}\), \(R = 1\)</span></p>
+<p class="q"><b>Q3. Write \(\dfrac{x}{1-x}\) as a power series.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{x}{1-x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\sum x^n\)</span><span class="wn">multiply the known series by x</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=0}^\infty x^{n+1} = x + x^2 + x^3 + \dots\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sum x^{n+1}\), \(R = 1\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Write \(\dfrac{1}{2-x}\) as a power series and find its radius.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{2-x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{2\left(1-\frac{x}{2}\right)}\)</span><span class="wn">take 2 out to make a 1</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\sum\left(\frac{x}{2}\right)^n\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=0}^\infty\frac{x^n}{2^{n+1}}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Needs \(\displaystyle \left|\frac x2\right| < 1\), so \(\displaystyle R = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sum\frac{x^n}{2^{n+1}}\), \(R = 2\)</span></p>
+<p class="q"><b>Q5. Find a power series for \(\dfrac{1}{(1-x)^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{d}{dx}\frac{1}{1-x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{(1-x)^2}\)</span><span class="wn">differentiate the known one</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{d}{dx}(1 + x + x^2 + x^3 + \dots)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 2x + 3x^2 + \dots\)</span><span class="wn">term by term</span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{1}{(1-x)^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=1}^\infty n x^{n-1}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sum n x^{n-1}\), \(R = 1\)</span></p>
+<p class="q"><b>Q6. Find a power series for \(\ln(1+x)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln(1+x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac{1}{1+x}dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int(1 - x + x^2 - \dots)\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle C + x - \frac{x^2}{2} + \frac{x^3}{3} - \dots\)</span><span class="wn">integrate term by term</span></div><div class="wr full"><span class="wf">\(\displaystyle x = 0\): \(\displaystyle \ln 1 = 0\), so \(\displaystyle C = 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \ln(1+x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=1}^\infty\frac{(-1)^{n-1}x^n}{n}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x - \frac{x^2}{2} + \frac{x^3}{3} - \dots\), \(R = 1\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find a power series for \(\tan^{-1}x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{1+x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum(-x^2)^n = \sum(-1)^n x^{2n}\)</span><span class="wn">put −x² for x</span></div><div class="wr"><span class="wl">\(\displaystyle \tan^{-1}x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \int\frac{1}{1+x^2}dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle C + x - \frac{x^3}{3} + \frac{x^5}{5} - \dots\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle \tan^{-1}0 = 0\), so \(\displaystyle C = 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \tan^{-1}x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum_{n=0}^\infty\frac{(-1)^n x^{2n+1}}{2n+1}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x - \frac{x^3}{3} + \frac{x^5}{5} - \dots\), \(R = 1\)</span></p>
+<p class="q"><b>Q8. Use a power series to estimate \(\int_0^{0.2}\dfrac{1}{1+x^4}dx\) to 4 decimal places.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{1+x^4}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - x^4 + x^8 - \dots\)</span><span class="wn">put −x⁴ for x</span></div><div class="wr"><span class="wl">\(\displaystyle \int_0^{0.2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left[x - \frac{x^5}{5} + \frac{x^9}{9}\right]_0^{0.2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.2 - \frac{0.00032}{5} + \dots\)</span><span class="wn">0.2⁵ = 0.00032</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.2 - 0.000064\)</span><span class="wn">next term is tiny (0.000000057)</span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 0.1999\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 0.1999\) (more precisely 0.199936)</span></p>
+<p><b>Try it yourself:</b> Write \(\frac{1}{1-3x}\) as a power series. (Answer: \(\sum (3x)^n = \sum 3^n x^n\), \(R = \frac13\))</p>
+<section class="quiz" id="quiz" data-slug="u8-6"><script type="application/json">[{"q": "In the series for 1/(1 − x), what is the coefficient of x⁵?", "s": ["1/(1 − x) = 1 + x + x² + …", "every coefficient is 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "In the series for 1/(1 + x), what is the coefficient of x³?", "s": ["1 − x + x² − x³ + …", "coefficient is −1"], "hl": false, "u": "", "t": "num", "a": -1.0}, {"q": "Radius of convergence of the series for 1/(4 − x)?", "s": ["= (1/4)·1/(1 − x/4)", "needs |x/4| < 1", "R = 4"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "In the series for 1/(1 − x)², what is the coefficient of x³?", "s": ["Σ n xⁿ⁻¹: x³ comes from n = 4", "coefficient 4"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "In the series for ln(1 + x), what is the coefficient of x²?", "s": ["x − x²/2 + x³/3 − …"], "hl": false, "u": "", "t": "num", "a": -0.5}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
