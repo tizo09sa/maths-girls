@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.1 Vector Fields: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.1 Vector Fields worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.1 Vector Fields: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. A vector field attaches an arrow to every point, like wind velocity on a weather map. A gradient field comes from a potential function \(f\), with \(\mathbf F = \nabla f\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">An arrow at each point, that&#x27;s the field,<br>plug in the point and the vector&#x27;s revealed.</p><p class="rx">\(\mathbf F(1,2) = \langle -2, 1\rangle\) for \(\mathbf F = \langle -y, x\rangle\)</p></div><div class="rh"><p class="rl">If F is the gradient of f,<br>f&#x27;s the potential, and that&#x27;s what&#x27;s left.</p><p class="rx">\(\mathbf F = \nabla f\)</p></div></section>
+<p><b>Key idea:</b> \(\mathbf F(x,y) = P\mathbf i + Q\mathbf j\) (or with \(R\mathbf k\) in 3D). To sketch, work out the arrow at several points. A gradient field is \(\nabla f = \langle f_x, f_y, f_z\rangle\); its arrows are perpendicular to the level curves of \(f\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. For \(\mathbf F(x,y) = \langle -y, x\rangle\), find \(\mathbf F\) at \((1, 0)\), \((0, 1)\), \((-1, 0)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf F(1,0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 1\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf F(0,1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -1, 0\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf F(-1,0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, -1\rangle\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">The arrows go anticlockwise around the origin</span><span class="wn">a swirling field</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle0,1\rangle\), \(\langle-1,0\rangle\), \(\langle0,-1\rangle\)</span></p>
+<p class="q"><b>Q2. Find the gradient field of \(f(x,y) = x^2y - y^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle \nabla f\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2xy, x^2 - 3y^2\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 2xy, x^2-3y^2\rangle\)</span></p>
+<p class="q"><b>Q3. Find the gradient field of \(f(x,y,z) = xyz\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle \nabla f\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle yz, xz, xy\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle yz, xz, xy\rangle\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(|\mathbf F|\) for \(\mathbf F = \langle x, y\rangle\) and describe the field.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle |\mathbf F|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{x^2 + y^2}\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Arrows point straight out from the origin, getting longer further out</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sqrt{x^2+y^2}\); arrows point outward</span></p>
+<p class="q"><b>Q5. Find the gradient field of \(f(x,y) = \ln(x^2 + y^2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2x}{x^2+y^2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \nabla f\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left\langle\frac{2x}{x^2+y^2}, \frac{2y}{x^2+y^2}\right\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2}{x^2+y^2}\langle x, y\rangle\)</span></p>
+<p class="q"><b>Q6. Is \(\mathbf F = \langle 2x, 2y\rangle\) a gradient field? Find a potential.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Try \(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + y^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \nabla f\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2x, 2y\rangle\) ✓</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Yes, \(\displaystyle f = x^2 + y^2\) (plus any constant)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes, \(f = x^2+y^2 + C\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. The gravitational field is \(\mathbf F = -\frac{GMm}{|\mathbf x|^3}\mathbf x\). Show it is the gradient of \(f = \frac{GMm}{\sqrt{x^2+y^2+z^2}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f_x\)</span><span class="we">=</span><span class="wv">\(\displaystyle GMm\cdot\left(-\frac12\right)(x^2+y^2+z^2)^{-3/2}\cdot2x\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{GMm\,x}{(x^2+y^2+z^2)^{3/2}}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Same for \(\displaystyle y\) and \(\displaystyle z\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \nabla f\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{GMm}{|\mathbf x|^3}\langle x, y, z\rangle = \mathbf F\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown</span></p>
+<p class="q"><b>Q8. Show that \(\nabla f\) is perpendicular to the level curve of \(f(x,y) = x^2 + y^2\) through \((3,4)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \nabla f(3,4)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 6, 8\rangle\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Level curve: circle \(\displaystyle x^2 + y^2 = 25\), tangent at \(\displaystyle (3,4)\) is \(\displaystyle \perp\) to radius \(\displaystyle \langle 3, 4\rangle\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle \langle 6, 8\rangle = 2\langle 3, 4\rangle\) points along the radius, so it is perpendicular to the tangent</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown</span></p>
+<p><b>Try it yourself:</b> Find \(\mathbf F(2, 3)\) for \(\mathbf F = \langle xy, x - y\rangle\). (Answer: \(\langle 6, -1\rangle\))</p>
+<section class="quiz" id="quiz" data-slug="u13-1"><script type="application/json">[{"q": "F = ⟨y, x⟩. x-component of F(2, 5)?", "s": ["P = y = 5"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "F = ⟨x², xy⟩. y-component of F(2, 3)?", "s": ["Q = 2 × 3"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "∇(x² + 3y) has y-component…", "s": ["∂/∂y of 3y"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "|F| for F = ⟨3, 4⟩ everywhere?", "s": ["√(9 + 16)"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "Is ⟨2x, 2y⟩ = ∇(x² + y²)?", "s": ["yes"], "hl": false, "u": "", "t": "mc", "c": ["Yes", "No"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

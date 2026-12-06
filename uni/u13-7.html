@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.7 Surface Integrals: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.7 Surface Integrals worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.7 Surface Integrals: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. A surface integral adds a function over a surface. For a vector field, the surface integral is the flux: how much of the field flows through the surface.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Flux is F dotted with the normal&#x27;s way,<br>r-u cross r-v, and integrate away.</p><p class="rx">\(\iint_S\mathbf F\cdot d\mathbf S = \iint_D\mathbf F\cdot(\mathbf r_u\times\mathbf r_v)\,dA\)</p></div><div class="rh"><p class="rl">For z of x, y, an upward flux to see:<br>minus P g-x, minus Q g-y, plus R, you&#x27;ll agree.</p><p class="rx">\(\iint(-Pg_x - Qg_y + R)\,dA\)</p></div></section>
+<p><b>Key idea:</b> Scalar: \(\iint_S f\,dS = \iint_D f(\mathbf r(u,v))|\mathbf r_u\times\mathbf r_v|\,dA\). Flux: \(\iint_S\mathbf F\cdot d\mathbf S = \iint_D\mathbf F\cdot(\mathbf r_u\times\mathbf r_v)\,dA\) (check the normal points the right way). For \(z = g(x,y)\) with upward normal: \(\iint_D(-Pg_x - Qg_y + R)\,dA\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Evaluate \(\iint_S z\,dS\) where \(S\) is the square \(0\le x,y\le1\) in the plane \(z = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle dS\)</span><span class="we">=</span><span class="wv">\(\displaystyle dA\)</span><span class="wn">flat horizontal surface</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_D2\,dA\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q2. Find the flux of \(\mathbf F = \langle 0, 0, 3\rangle\) up through the unit square in the plane \(z = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">normal</span><span class="we">=</span><span class="wv">\(\displaystyle \mathbf k\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf F\cdot\mathbf k\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">flux</span><span class="we">=</span><span class="wv">\(\displaystyle 3\times1 = 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3\)</span></p>
+<p class="q"><b>Q3. Evaluate \(\iint_S 1\,dS\) over the sphere of radius 2.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \text{area} = 4\pi(2)^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 16\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(16\pi\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\iint_S y\,dS\) where \(S\) is \(z = x + y^2\), \(0\le x\le1\), \(0\le y\le2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle dS\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{1 + 1 + 4y^2}\,dA\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^2y\sqrt{2 + 4y^2}\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac{1}{12}(2+4y^2)^{3/2}\right]_0^2 = \frac{18^{3/2} - 2^{3/2}}{12}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{54\sqrt2 - 2\sqrt2}{12}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{13\sqrt2}{3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{13\sqrt2}{3}\)</span></p>
+<p class="q"><b>Q5. Find the flux of \(\mathbf F = \langle x, y, z\rangle\) outward through the sphere \(x^2+y^2+z^2 = 4\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">On the sphere, the outward unit normal is \(\displaystyle \frac{\langle x,y,z\rangle}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf F\cdot\mathbf n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^2+y^2+z^2}{2} = \frac42 = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\times\text{area} = 2\times16\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 32\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(32\pi\)</span></p>
+<p class="q"><b>Q6. Find the upward flux of \(\mathbf F = \langle 0, 0, z\rangle\) through \(z = 4 - x^2 - y^2\), \(z\ge0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle -Pg_x - Qg_y + R\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 - 0 + (4 - x^2 - y^2)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^2(4 - r^2)r\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\pi\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the upward flux of \(\mathbf F = \langle y, x, z\rangle\) through \(z = 1 - x^2 - y^2\), \(z \ge 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle g_x = -2x\), \(\displaystyle g_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2y\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle -Pg_x - Qg_y + R\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2xy + 2xy + 1 - x^2 - y^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}\int_0^1(4r^2\cos\theta\sin\theta + 1 - r^2)r\,dr\,d\theta\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">The \(\displaystyle \cos\theta\sin\theta\) part integrates to 0 over \(\displaystyle 0\) to \(\displaystyle 2\pi\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi\int_0^1(r - r^3)\,dr = 2\pi\cdot\frac14\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac\pi2\)</span></p>
+<p class="q"><b>Q8. A fluid has velocity \(\mathbf v = \langle 0, 0, 2\rangle\) m/s. Find the flow rate up through the disc \(x^2+y^2\le9\) in the plane \(z = 1\) and through the tilted plane \(z = x\) over the same disc.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">flat disc</span><span class="we">=</span><span class="wv">\(\displaystyle 2\times9\pi = 18\pi\)</span><span class="wn"></span></div><div class="wr"><span class="wl">tilted: \(\displaystyle -Pg_x - Qg_y + R\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 - 0 + 2 = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">tilted</span><span class="we">=</span><span class="wv">\(\displaystyle 2\times9\pi = 18\pi\)</span><span class="wn">same shadow, same flow</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(18\pi\) m³/s both times</span></p>
+<p><b>Try it yourself:</b> Find the flux of \(\langle 0,0,5\rangle\) up through the disc \(x^2+y^2\le1\), \(z = 0\). (Answer: \(5\pi\))</p>
+<section class="quiz" id="quiz" data-slug="u13-7"><script type="application/json">[{"q": "∬ 1 dS over a sphere of radius 3 is kπ. Find k.", "s": ["area 4π × 9"], "hl": false, "u": "", "t": "num", "a": 36.0}, {"q": "Flux of ⟨0, 0, 2⟩ up through [0, 3] × [0, 1] at z = 0?", "s": ["2 × area 3"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "Flux of ⟨x, y, z⟩ out of the unit sphere is kπ. Find k.", "s": ["F·n = 1 on the sphere", "× area 4π"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "For z = g(x, y) and F = ⟨0, 0, R⟩, the upward flux integrand is…", "s": ["−P g_x − Q g_y + R"], "hl": false, "u": "", "t": "mc", "c": ["R", "R g_x", "−R"], "a": 0}, {"q": "∬ z dS over [0, 1] × [0, 1] in the plane z = 4?", "s": ["4 × 1"], "hl": false, "u": "", "t": "num", "a": 4.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

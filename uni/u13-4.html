@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.4 Green&#x27;s Theorem: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="13.4 Green&#x27;s Theorem worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>13.4 Green&#x27;s Theorem: step-by-step questions</h1>
+<p>Chapter 13, Vector Calculus. Green's Theorem swaps a line integral around a closed curve for a double integral over the region inside. Whichever one is easier, use it.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Q-x take P-y, over the inside,<br>equals the loop going anticlockwise round the side.</p><p class="rx">\(\oint_C P\,dx + Q\,dy = \iint_D(Q_x - P_y)\,dA\)</p></div><div class="rh"><p class="rl">Area from a loop? Use x dy:<br>around the edge, give it a try.</p><p class="rx">\(A = \oint_C x\,dy\)</p></div></section>
+<p><b>Key idea:</b> For \(C\) a simple closed curve going anticlockwise around region \(D\): \(\oint_C P\,dx + Q\,dy = \iint_D\left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right)dA\). Clockwise flips the sign. Area: \(A = \oint_C x\,dy = -\oint_C y\,dx = \frac12\oint_C x\,dy - y\,dx\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use Green's Theorem for \(\oint_C x^2\,dy\) around the square \([0,1]\times[0,1]\) (anticlockwise).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P = 0\), \(\displaystyle Q\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^12x\,dx\,dy\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p class="q"><b>Q2. Evaluate \(\oint_C(-y\,dx + x\,dy)\) around the circle of radius 3.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - (-1) = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \iint_D2\,dA = 2\cdot9\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 18\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(18\pi\)</span></p>
+<p class="q"><b>Q3. Use \(A = \oint_C x\,dy\) to find the area inside \(x = 2\cos t\), \(y = 2\sin t\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{2\pi}2\cos t\cdot2\cos t\,dt = 4\int_0^{2\pi}\cos^2t\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi\) ✓</span><span class="wn">πr² with r = 2</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4\pi\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Evaluate \(\oint_C xy\,dx + x^2\,dy\) around the triangle \((0,0)\), \((1,0)\), \((1,1)\) anticlockwise.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x - x = x\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^xx\,dy\,dx = \int_0^1x^2\,dx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac13\)</span></p>
+<p class="q"><b>Q5. Evaluate \(\oint_C(3y - e^{\sin x})\,dx + (7x + \sqrt{y^4+1})\,dy\), \(C\) the circle \(x^2+y^2 = 9\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">The line integral would be horrible</span><span class="wn">use Green</span></div><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 7 - 3 = 4\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4\cdot\text{area} = 4\cdot9\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 36\pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(36\pi\)</span></p>
+<p class="q"><b>Q6. Evaluate \(\oint_C y^2\,dx + 3xy\,dy\), \(C\) the boundary of the upper half disc \(x^2 + y^2 \le 1\), \(y\ge0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3y - 2y = y\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^\pi\int_0^1r\sin\theta\cdot r\,dr\,d\theta\)</span><span class="wn">polar</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\cdot2 = \frac23\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac23\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the area enclosed by the ellipse \(x = a\cos t\), \(y = b\sin t\) using Green's Theorem.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\oint x\,dy - y\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\int_0^{2\pi}(ab\cos^2t + ab\sin^2t)\,dt\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\cdot ab\cdot2\pi\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \pi ab\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\pi ab\)</span></p>
+<p class="q"><b>Q8. Find the work done by \(\mathbf F = \langle x(x+y), xy^2\rangle\) moving once anticlockwise around the triangle \((0,0)\), \((1,0)\), \((0,1)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle Q_x - P_y\)</span><span class="we">=</span><span class="wv">\(\displaystyle y^2 - x\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^1\int_0^{1-x}(y^2 - x)\,dy\,dx\)</span><span class="wn"></span></div><div class="wr"><span class="wl">inside</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(1-x)^3}{3} - x(1 - x)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac1{12} - \frac16\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle W\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac1{12}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{1}{12}\)</span></p>
+<p><b>Try it yourself:</b> Evaluate \(\oint_C x\,dy\) around the unit square. (Answer: the area, 1)</p>
+<section class="quiz" id="quiz" data-slug="u13-4"><script type="application/json">[{"q": "∮ x dy around a circle of radius 1 (anticlockwise) is kπ. Find k.", "s": ["= area = π"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "∮ (−y dx + x dy) around the unit circle is kπ. Find k.", "s": ["2 × area = 2π"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "For ∮ 2y dx + 5x dy, what is Q_x − P_y?", "s": ["5 − 2"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "∮ 2y dx + 5x dy around the square [0, 2] × [0, 2]?", "s": ["3 × area 4"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "Going clockwise instead of anticlockwise…", "s": ["changes the sign"], "hl": false, "u": "", "t": "mc", "c": ["flips the sign", "doubles it", "no change"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
