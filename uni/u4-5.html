@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.5 Optimization Problems: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="4.5 Optimization Problems worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>4.5 Optimization Problems: step-by-step questions</h1>
+<p>Chapter 4, Applications of Differentiation. Optimization means finding the best: the biggest area, the least cost, the shortest time. Turn the story into one function of one variable, then find its max or min.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">One formula for what you want the best,<br>use the constraint to remove the rest.</p><p class="rx">reduce to one variable</p></div><div class="rh"><p class="rl">Differentiate, set it to nought,<br>then check it&#x27;s the max or min that you sought.</p><p class="rx">\(f'(x) = 0\), then test</p></div></section>
+<p><b>Key idea:</b> Steps: (1) read and draw; (2) name the quantity \(Q\) to optimise; (3) write \(Q\) using the other variables; (4) use the constraint to get \(Q\) in one variable; (5) find the domain; (6) set \(Q' = 0\) and check ends or use the first/second derivative test.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find two positive numbers with sum 20 and the largest product.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle P\)</span><span class="we">=</span><span class="wv">\(\displaystyle x(20 - x) = 20x - x^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle P' = 20 - 2x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 10\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">numbers</span><span class="we">=</span><span class="wv">\(\displaystyle 10\) and \(\displaystyle 10\), product 100</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(10\) and \(10\)</span></p>
+<p class="q"><b>Q2. A rectangle has perimeter 40 m. What dimensions give the largest area?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle x(20 - x)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A' = 20 - 2x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 10\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">dimensions</span><span class="we">=</span><span class="wv">\(\displaystyle 10\times10\) (a square), area 100 m²</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(10\times10\) m</span></p>
+<p class="q"><b>Q3. Find the point on \(y = x^2\) closest to \((0, 2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle D^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + (x^2 - 2)^2 = y + (y - 2)^2\)</span><span class="wn">use y = x²</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{d}{dy}\): \(\displaystyle 1 + 2(y - 2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow y = \frac32\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">points</span><span class="we">=</span><span class="wv">\(\displaystyle \left(\pm\sqrt{\frac32}, \frac32\right)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\left(\pm\sqrt{1.5}, 1.5\right)\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. A farmer has 2400 m of fence to enclose a rectangular field along a straight river (no fence on the river side). Find the largest area.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2x + y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2400\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle x(2400 - 2x)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A' = 2400 - 4x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 600\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 600\times1200 = 720000\) m²</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(720\,000\) m² (600 m by 1200 m)</span></p>
+<p class="q"><b>Q5. A box with a square base and open top must hold 32 000 cm³. Find the dimensions that use the least material.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2h\)</span><span class="we">=</span><span class="wv">\(\displaystyle 32000 \Rightarrow h = \frac{32000}{x^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + 4xh = x^2 + \frac{128000}{x}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S' = 2x - \frac{128000}{x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x^3 = 64000\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 40\), \(\displaystyle h = 20\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Base \(40\times40\) cm, height 20 cm</span></p>
+<p class="q"><b>Q6. A cylindrical can must hold 1 litre (1000 cm³). Find the radius that uses the least metal.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \pi r^2h\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1000 \Rightarrow h = \frac{1000}{\pi r^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi r^2 + 2\pi rh = 2\pi r^2 + \frac{2000}{r}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A' = 4\pi r - \frac{2000}{r^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow r^3 = \frac{500}{\pi}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle r\)</span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 5.42\) cm</span><span class="wn"></span></div><div class="wr full"><span class="wf">Then \(\displaystyle h = 2r\)</span><span class="wn">height equals the diameter</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(r \approx 5.42\) cm</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A man in a boat 2 km from the nearest point \(A\) on a straight shore wants to reach a point 6 km along the shore from \(A\). He rows at 3 km/h and runs at 6 km/h. Where should he land?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle T(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\sqrt{x^2 + 4}}{3} + \frac{6 - x}{6}\)</span><span class="wn">land x km from A</span></div><div class="wr"><span class="wl">\(\displaystyle T'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x}{3\sqrt{x^2+4}} - \frac16 = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 2x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{x^2 + 4} \Rightarrow 3x^2 = 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{\sqrt3} \approx 1.15\) km from \(\displaystyle A\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check ends: \(\displaystyle T(0) = \frac53\), \(\displaystyle T(6) \approx 2.11\), \(\displaystyle T(1.15) \approx 1.58\)</span><span class="wn">the smallest</span></div></div>
+<p><span class="ans"><b>Answer:</b> About 1.15 km from \(A\)</span></p>
+<p class="q"><b>Q8. Find the largest rectangle that fits under \(y = 12 - x^2\) above the \(x\)-axis (sides parallel to the axes).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x(12 - x^2) = 24x - 2x^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle A' = 24 - 6x^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\times8 = 32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(32\)</span></p>
+<p><b>Try it yourself:</b> Find the maximum of \(x(10 - x)\). (Answer: \(x = 5\), value 25)</p>
+<section class="quiz" id="quiz" data-slug="u4-5"><script type="application/json">[{"q": "Largest product of two numbers adding to 30?", "s": ["15 × 15"], "hl": false, "u": "", "t": "num", "a": 225.0}, {"q": "Rectangle with perimeter 24: largest area?", "s": ["6 × 6"], "hl": false, "u": "", "t": "num", "a": 36.0}, {"q": "Field along a river with 400 m of fence (3 sides): max area?", "s": ["x = 100, y = 200"], "hl": false, "u": "", "t": "num", "a": 20000.0}, {"q": "Square base, open box, volume 4000: x³ = 8000, so x = ?", "s": ["cube root"], "hl": false, "u": "", "t": "num", "a": 20.0}, {"q": "Minimise x + 16/x for x > 0: x = ?", "s": ["1 − 16/x² = 0"], "hl": false, "u": "", "t": "num", "a": 4.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
