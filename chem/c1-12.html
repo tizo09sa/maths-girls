@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.12 Drawing Chemical Structures: step-by-step questions · Maths Girls Chemistry</title>
+<meta name="description" content="1.12 Drawing Chemical Structures worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/mhchem.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+.mols{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 10px}
+figure.mol{margin:0;background:#fff;border:1px solid #e6e2ef;border-radius:12px;padding:6px 10px;text-align:center}
+figure.mol svg{width:260px;height:170px;display:block;max-width:100%}
+figure.mol figcaption{font-size:15px;color:#4a4560}
+.credit{font-size:14px;color:#6b6580;margin-top:26px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../chemistry.html">← Maths Girls, Chemistry</a><article><h1>1.12 Drawing Chemical Structures: step-by-step questions</h1>
+<p>Chemists don't draw every atom. Condensed structures squash the bonds away, and skeletal (line) structures go further: carbons are corners and line ends, and hydrogens on carbon are left out. You must be able to put the hidden H atoms back.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Corner or end, a carbon is there,<br>give it four bonds, fill H&#x27;s to spare.</p><p class="rx">skeletal structures</p></div><div class="rh"><p class="rl">Heteroatoms you always draw,<br>with H&#x27;s on O and N, that&#x27;s the law.</p><p class="rx">OH and NH shown</p></div></section>
+<p><b>Key idea:</b> Skeletal rules: (1) Carbon atoms are not written; each corner and line end is a C. (2) H on carbon is not shown; every C has enough H to make 4 bonds. (3) Atoms other than C and H are always shown, and H on them is written too (OH, NH₂). Number of H on a C = 4 − (bonds drawn to it).</p>
+<div class="mols"><figure class="mol"><svg data-smiles="CC(C)CC(=O)O" role="img" aria-label="structure"></svg><figcaption>3-methylbutanoic acid</figcaption></figure></div>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Give the molecular formula of the skeletal structure below (hexane).</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="CCCCCC" role="img" aria-label="structure"></svg><figcaption>hexane</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Count the corners and ends: 6 carbons</span><span class="wn"></span></div><div class="wr full"><span class="wf">End carbons: 1 bond drawn, so 3 H each</span><span class="wn">2 × 3 = 6</span></div><div class="wr full"><span class="wf">Middle carbons: 2 bonds drawn, so 2 H each</span><span class="wn">4 × 2 = 8</span></div><div class="wr fin"><span class="wl">Formula</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{C6H14}\)</span><span class="wn">6 + 8 = 14 H</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{C6H14}\)</span></p>
+<p class="q"><b>Q2. Write the condensed structure for propan-1-ol, drawn below.</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="CCCO" role="img" aria-label="structure"></svg><figcaption>propan-1-ol</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">3 carbons then an OH</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Condensed</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{CH3CH2CH2OH}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{CH3CH2CH2OH}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q3. Find the molecular formula of cyclohexene.</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="C1CC=CCC1" role="img" aria-label="structure"></svg><figcaption>cyclohexene</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">6 carbons in a ring</span><span class="wn"></span></div><div class="wr full"><span class="wf">2 carbons in the C=C: 3 bonds drawn, so 1 H each</span><span class="wn">2 H</span></div><div class="wr full"><span class="wf">4 other carbons: 2 bonds drawn, so 2 H each</span><span class="wn">8 H</span></div><div class="wr fin"><span class="wl">Formula</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{C6H10}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{C6H10}\)</span></p>
+<p class="q"><b>Q4. Find the molecular formula of 3-methylbutanoic acid (drawn in the key idea).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Carbons: 5</span><span class="wn">4 in the chain + 1 branch</span></div><div class="wr full"><span class="wf">CH₃ ×2 = 6 H, CH = 1 H, CH₂ = 2 H, COOH = 1 H</span><span class="wn">H on O is shown</span></div><div class="wr"><span class="wl">H total</span><span class="we">=</span><span class="wv">\(\displaystyle 6 + 1 + 2 + 1 = 10\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Formula</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{C5H10O2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{C5H10O2}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q5. Find the molecular formula of the drug-like molecule below (ibuprofen).</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="CC(C)CC1=CC=C(C=C1)C(C)C(=O)O" role="img" aria-label="structure"></svg><figcaption>ibuprofen</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Carbons: isobutyl 4 + ring 6 + CH(CH₃) 2 + COOH 1</span><span class="wn">= 13</span></div><div class="wr full"><span class="wf">H: isobutyl 9, ring 4, CH(CH₃) 4, COOH 1</span><span class="wn">isobutyl = (CH₃)₂CHCH₂</span></div><div class="wr"><span class="wl">H total</span><span class="we">=</span><span class="wv">\(\displaystyle 9 + 4 + 4 + 1 = 18\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Formula</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{C13H18O2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{C13H18O2}\)</span></p>
+<p class="q"><b>Q6. Turn the condensed structure \(\ce{(CH3)2CHCH2OH}\) into a skeletal structure and give the formula.</b></p>
+<div class="mols"><figure class="mol"><svg data-smiles="CC(C)CO" role="img" aria-label="structure"></svg><figcaption>2-methylpropan-1-ol</figcaption></figure></div>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle \ce{(CH3)2CH-}\): a carbon with two methyl branches</span><span class="wn"></span></div><div class="wr full"><span class="wf">Then \(\displaystyle \ce{CH2}\), then OH written in</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Formula</span><span class="we">=</span><span class="wv">\(\displaystyle \ce{C4H10O}\)</span><span class="wn">4 C, 9 + 1 H, 1 O</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\ce{C4H10O}\)</span></p>
+<p><b>Try it yourself:</b> What is the molecular formula of cyclopentane? (Answer: \(\ce{C5H10}\))</p>
+<section class="quiz" id="quiz" data-slug="c1-12"><script type="application/json">[{"q": "How many H atoms on a carbon with 2 bonds drawn in a skeletal structure?", "s": ["4 − 2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "How many carbons in hexane?", "s": ["hex = 6"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "How many H in cyclohexene, C₆H??", "s": ["2 ring CH + 4 CH₂"], "hl": false, "u": "", "t": "num", "a": 10.0}, {"q": "In a skeletal structure, H on oxygen is...", "s": ["heteroatoms and their H are drawn"], "hl": false, "u": "", "t": "mc", "c": ["left out", "always written", "only shown in rings", "drawn as a corner"], "a": 1}]</script></section>
+<p class="credit">Follows the section order of <i>Organic Chemistry</i> by John McMurry (10th edition, OpenStax, CC BY-NC-SA 4.0). Access the book for free at <a href="https://openstax.org/details/books/organic-chemistry">openstax.org</a>. The questions and worked answers here are our own.</p>
+</article></div>
+<script src="../vendor/smiles-drawer/smiles-drawer.min.js" defer></script>
+<script src="../chem.js" defer></script>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
