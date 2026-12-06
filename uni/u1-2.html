@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.2 A Catalog of Essential Functions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="1.2 A Catalog of Essential Functions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>1.2 A Catalog of Essential Functions: step-by-step questions</h1>
+<p>Chapter 1, Functions and Limits. The main families: linear, polynomials, power functions, rational, trig, exponential and log. Graphs can be shifted, stretched and reflected, and functions can be combined and composed.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Plus c outside, the graph goes up;<br>plus c inside, it shifts left, yup.</p><p class="rx">\(f(x) + c\) up, \(f(x + c)\) left</p></div><div class="rh"><p class="rl">f of g means g goes first,<br>then feed its answer into f, rehearsed.</p><p class="rx">\((f\circ g)(x) = f(g(x))\)</p></div></section>
+<p><b>Key idea:</b> Shifts: \(f(x) + c\) up, \(f(x) - c\) down, \(f(x - c)\) right, \(f(x + c)\) left. \(-f(x)\) reflects in the \(x\)-axis, \(f(-x)\) in the \(y\)-axis, \(cf(x)\) stretches vertically. Composition: \((f\circ g)(x) = f(g(x))\); do the inside function first.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the equation of the line through \((1, 3)\) and \((4, 9)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">slope</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{9-3}{4-1} = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y - 3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2(x - 1)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x + 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 2x + 1\)</span></p>
+<p class="q"><b>Q2. Describe how to get \(y = (x - 3)^2 + 1\) from \(y = x^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle (x - 3)\): shift right 3</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle +1\): shift up 1</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Vertex moves from \(\displaystyle (0,0)\) to \(\displaystyle (3,1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Right 3, up 1</span></p>
+<p class="q"><b>Q3. If \(f(x) = x^2\) and \(g(x) = x + 2\), find \((f\circ g)(x)\) and \((g\circ f)(x)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(g(x))\)</span><span class="we">=</span><span class="wv">\(\displaystyle (x + 2)^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle g(f(x))\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + 2\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Different, so order matters</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((x+2)^2\) and \(x^2+2\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(f\circ g\) and its domain for \(f(x) = \sqrt x\), \(g(x) = 2 - x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(g(x))\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{2 - x}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">domain</span><span class="we">=</span><span class="wv">\(\displaystyle 2 - x \ge 0 \Rightarrow x \le 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sqrt{2-x}\), \(x \le 2\)</span></p>
+<p class="q"><b>Q5. Write \(F(x) = \cos^2(x + 9)\) as a composition \(f\circ g\circ h\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle h(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x + 9\)</span><span class="wn">innermost first</span></div><div class="wr"><span class="wl">\(\displaystyle g(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f(x) = x^2\), \(g(x) = \cos x\), \(h(x) = x + 9\)</span></p>
+<p class="q"><b>Q6. Sketch \(y = 2 - \sqrt{x}\) from \(y = \sqrt x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle -\sqrt x\): reflect in the \(\displaystyle x\)-axis</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle +2\): shift up 2</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Starts at \(\displaystyle (0, 2)\) and goes down to the right</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Starts at \((0,2)\), decreasing</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A phone plan costs €15 a month plus €0.10 per minute over 100 minutes. Write the monthly cost \(C(m)\) for \(m\) minutes as a piecewise function.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle m \le 100\): \(\displaystyle C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 15\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle m > 100\): \(\displaystyle C\)</span><span class="we">=</span><span class="wv">\(\displaystyle 15 + 0.10(m - 100)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(C = 15\) for \(m \le 100\); \(15 + 0.1(m-100)\) for \(m > 100\)</span></p>
+<p class="q"><b>Q8. Find the period and amplitude of \(y = 3\sin(2x)\), and sketch one cycle.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">amplitude</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">period</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2\pi}{2} = \pi\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Starts at 0, max 3 at \(\displaystyle x = \frac\pi4\), back to 0 at \(\displaystyle \frac\pi2\), min \(\displaystyle -3\) at \(\displaystyle \frac{3\pi}{4}\), 0 at \(\displaystyle \pi\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Amplitude 3, period \(\pi\)</span></p>
+<p><b>Try it yourself:</b> If \(f(x) = 2x\) and \(g(x) = x^2 - 1\), find \(f(g(3))\). (Answer: \(g(3) = 8\), \(f(8) = 16\))</p>
+<section class="quiz" id="quiz" data-slug="u1-2"><script type="application/json">[{"q": "Slope of the line through (2, 1) and (5, 10)?", "s": ["(10 − 1)/(5 − 2)"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "f(x) = x + 1, g(x) = x². f(g(3)) = ?", "s": ["g(3) = 9, f(9) = 10"], "hl": false, "u": "", "t": "num", "a": 10.0}, {"q": "f(x) = x + 1, g(x) = x². g(f(3)) = ?", "s": ["f(3) = 4, g(4) = 16"], "hl": false, "u": "", "t": "num", "a": 16.0}, {"q": "Period of y = sin(4x) (2 decimals)?", "s": ["2π/4 = π/2 ≈ 1.571"], "hl": false, "u": "", "t": "num", "a": 1.5708}, {"q": "y = (x + 5)² is y = x² shifted…", "s": ["x + 5 inside means left 5"], "hl": false, "u": "", "t": "mc", "c": ["right 5", "left 5", "up 5"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

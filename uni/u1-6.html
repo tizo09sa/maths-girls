@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.6 Limits Involving Infinity: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="1.6 Limits Involving Infinity worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>1.6 Limits Involving Infinity: step-by-step questions</h1>
+<p>Chapter 1, Functions and Limits. Two kinds: limits that blow up to \(\pm\infty\) (vertical asymptotes), and limits as \(x\to\pm\infty\) (horizontal asymptotes, the long-run behaviour of a function).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Highest power wins as x runs far,<br>divide by it, and see where you are.</p><p class="rx">\(\dfrac{2x^2+1}{5x^2-3}\to\dfrac25\)</p></div><div class="rh"><p class="rl">Top power same as bottom? Lead coefficients ratio.<br>Bottom bigger? Zero&#x27;s how it&#x27;ll go.</p><p class="rx">\(\dfrac{3x}{x^2+1}\to0\)</p></div></section>
+<p><b>Key idea:</b> For \(x\to\pm\infty\) with a rational function, divide top and bottom by the highest power of \(x\) in the bottom. If \(\lim_{x\to\infty}f(x) = L\), then \(y = L\) is a horizontal asymptote. Useful: \(\frac{1}{x^n}\to0\), \(e^{-x}\to0\), \(\tan^{-1}x\to\frac\pi2\) as \(x\to\infty\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\lim_{x\to\infty}\dfrac{3x^2 - x + 2}{5x^2 + 4x + 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{3 - \frac1x + \frac{2}{x^2}}{5 + \frac4x + \frac{1}{x^2}}\)</span><span class="wn">divide by x²</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac35\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac35\)</span></p>
+<p class="q"><b>Q2. Find \(\lim_{x\to\infty}\dfrac{2x + 1}{x^2 + 3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{\frac2x + \frac{1}{x^2}}{1 + \frac{3}{x^2}}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{0}{1} = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<p class="q"><b>Q3. Find \(\lim_{x\to -\infty}e^x\) and \(\lim_{x\to\infty}e^{-x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \lim_{x\to-\infty}e^x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim_{x\to\infty}e^{-x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Both mean \(\displaystyle y = 0\) is a horizontal asymptote</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\) and \(0\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the horizontal and vertical asymptotes of \(f(x) = \dfrac{2x^2 + 1}{x^2 - 9}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\to\pm\infty\):</span><span class="we">=</span><span class="wv">\(\displaystyle \frac21 = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">bottom 0:</span><span class="we">=</span><span class="wv">\(\displaystyle x = \pm3\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Horizontal \(\displaystyle y = 2\); vertical \(\displaystyle x = 3\), \(\displaystyle x = -3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(y = 2\); \(x = \pm3\)</span></p>
+<p class="q"><b>Q5. Find \(\lim_{x\to\infty}\left(\sqrt{x^2 + 4x} - x\right)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(x^2 + 4x) - x^2}{\sqrt{x^2 + 4x} + x}\)</span><span class="wn">conjugate</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4x}{\sqrt{x^2+4x} + x} = \frac{4}{\sqrt{1 + \frac4x} + 1}\)</span><span class="wn">divide by x</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4}{2} = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q6. Find \(\lim_{x\to\infty}\dfrac{\sqrt{9x^2 + 1}}{2x - 5}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{\sqrt{9 + \frac{1}{x^2}}}{2 - \frac5x}\)</span><span class="wn">divide by x, which is √x² for x &gt; 0</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac32\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find \(\lim_{x\to-\infty}\dfrac{\sqrt{9x^2+1}}{2x - 5}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">For \(\displaystyle x < 0\): \(\displaystyle x = -\sqrt{x^2}\)</span><span class="wn">the sign trap</span></div><div class="wr"><span class="wl">\(\displaystyle \frac{\sqrt{9x^2+1}}{x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{\sqrt{9x^2+1}}{\sqrt{x^2}} = -\sqrt{9 + \frac{1}{x^2}}\)</span><span class="wn">divide top and bottom by x</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-\sqrt{9 + \frac1{x^2}}}{2 - \frac5x}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac32\)</span></p>
+<p class="q"><b>Q8. Find \(\lim_{x\to\infty}\tan^{-1}(x^2 - x^4)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 - x^4\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^4\left(\frac{1}{x^2} - 1\right)\to-\infty\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{t\to-\infty}\tan^{-1}t\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac\pi2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac\pi2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac\pi2\)</span></p>
+<p><b>Try it yourself:</b> Find \(\lim_{x\to\infty}\frac{7x^3 + 1}{2x^3 - x}\). (Answer: \(\frac72\))</p>
+<section class="quiz" id="quiz" data-slug="u1-6"><script type="application/json">[{"q": "lim (x → ∞) of (4x² + 1)/(2x² − 3)?", "s": ["lead coefficients 4/2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "lim (x → ∞) of (5x + 2)/(x² + 1)?", "s": ["bottom power bigger"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "Horizontal asymptote of (6x − 1)/(3x + 2) is y = ?", "s": ["6/3"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "lim (x → ∞) of (√(x² + 6x) − x)?", "s": ["conjugate: 6x/(√(x² + 6x) + x) → 6/2"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "lim (x → ∞) of tan⁻¹ x (3 decimals)?", "s": ["π/2 ≈ 1.571"], "hl": false, "u": "", "t": "num", "a": 1.5708}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

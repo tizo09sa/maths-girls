@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.3 The Limit of a Function: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="1.3 The Limit of a Function worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>1.3 The Limit of a Function: step-by-step questions</h1>
+<p>Chapter 1, Functions and Limits. \(\lim_{x\to a}f(x) = L\) means \(f(x)\) gets as close as we like to \(L\) when \(x\) is close enough to \(a\) (but not equal to it). What happens exactly at \(a\) doesn't matter.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Close to a, but never there,<br>the limit&#x27;s where f heads, so take care.</p><p class="rx">\(f(a)\) can differ from the limit</p></div><div class="rh"><p class="rl">Left and right must agree,<br>or no two-sided limit you&#x27;ll see.</p><p class="rx">\(\lim_{x\to a^-} = \lim_{x\to a^+}\)</p></div></section>
+<p><b>Key idea:</b> Estimate a limit with a table of values on both sides, or read it from a graph. The two-sided limit exists only when the left-hand limit and right-hand limit are equal. If \(f(x)\to\pm\infty\) as \(x\to a\), the line \(x = a\) is a vertical asymptote.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Use a table to guess \(\lim_{x\to1}\dfrac{x^2 - 1}{x - 1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = 0.9\):</span><span class="we">=</span><span class="wv">\(\displaystyle 1.9\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 0.99\):</span><span class="we">=</span><span class="wv">\(\displaystyle 1.99\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 1.01\):</span><span class="we">=</span><span class="wv">\(\displaystyle 2.01\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 1.1\):</span><span class="we">=</span><span class="wv">\(\displaystyle 2.1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">limit</span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn">both sides head to 2</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2\)</span></p>
+<p class="q"><b>Q2. For the step function \(f(x) = 0\) (\(x < 0\)), \(f(x) = 1\) (\(x \ge 0\)), find the one-sided limits at 0.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \lim_{x\to0^-}f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{x\to0^+}f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Different, so \(\displaystyle \lim_{x\to0}f(x)\) does not exist</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Left 0, right 1, no two-sided limit</span></p>
+<p class="q"><b>Q3. Find \(\lim_{x\to3^+}\dfrac{1}{x - 3}\) and \(\lim_{x\to3^-}\dfrac{1}{x - 3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Right of 3: bottom is tiny and positive</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{x\to3^+}\)</span><span class="we">=</span><span class="wv">\(\displaystyle +\infty\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim_{x\to3^-}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\infty\)</span><span class="wn">tiny and negative</span></div><div class="wr full"><span class="wf">Vertical asymptote \(\displaystyle x = 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(+\infty\) and \(-\infty\); asymptote \(x = 3\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Guess \(\lim_{x\to0}\dfrac{\sin x}{x}\) (\(x\) in radians) from a table.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = 0.1\):</span><span class="we">=</span><span class="wv">\(\displaystyle 0.99833\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 0.01\):</span><span class="we">=</span><span class="wv">\(\displaystyle 0.99998\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Same values for \(\displaystyle -0.1\), \(\displaystyle -0.01\)</span><span class="wn">even function</span></div><div class="wr fin"><span class="wl">limit</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<p class="q"><b>Q5. Let \(g(x) = x + 1\) for \(x \ne 2\) and \(g(2) = 7\). Find \(\lim_{x\to2}g(x)\) and \(g(2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \lim_{x\to2}g(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn">near 2, g = x + 1</span></div><div class="wr fin"><span class="wl">\(\displaystyle g(2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 7\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">The limit doesn't care about the value at 2</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Limit 3, \(g(2) = 7\)</span></p>
+<p class="q"><b>Q6. Find the vertical asymptotes of \(f(x) = \dfrac{x + 1}{x^2 - 4}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 - 4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = \pm2\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Top is not 0 at \(\displaystyle \pm2\)</span><span class="wn">so the function blows up</span></div><div class="wr fin full"><span class="wf">\(\displaystyle x = 2\) and \(\displaystyle x = -2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x = 2\), \(x = -2\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Show that \(\lim_{x\to0}\sin\left(\frac{\pi}{x}\right)\) does not exist.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = \frac1n\):</span><span class="we">=</span><span class="wv">\(\displaystyle \sin(n\pi) = 0\)</span><span class="wn">for whole numbers n</span></div><div class="wr"><span class="wl">\(\displaystyle x = \frac{2}{4n+1}\):</span><span class="we">=</span><span class="wv">\(\displaystyle \sin\left(\frac{(4n+1)\pi}{2}\right) = 1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Both sets of \(\displaystyle x\) go to 0, but the values are 0 and 1</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">It keeps swinging between \(\displaystyle -1\) and \(\displaystyle 1\): no limit</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Does not exist</span></p>
+<p class="q"><b>Q8. Find \(\lim_{x\to 2^-}\dfrac{|x - 2|}{x - 2}\) and \(\lim_{x\to2^+}\dfrac{|x-2|}{x-2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x < 2\): \(\displaystyle |x - 2|\)</span><span class="we">=</span><span class="wv">\(\displaystyle -(x - 2)\), ratio \(\displaystyle = -1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x > 2\): \(\displaystyle |x - 2|\)</span><span class="we">=</span><span class="wv">\(\displaystyle x - 2\), ratio \(\displaystyle = 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Left \(\displaystyle -1\), right \(\displaystyle 1\): no two-sided limit</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-1\) and \(1\)</span></p>
+<p><b>Try it yourself:</b> Guess \(\lim_{x\to0}\frac{e^x - 1}{x}\) from \(x = \pm0.001\). (Answer: about 1)</p>
+<section class="quiz" id="quiz" data-slug="u1-3"><script type="application/json">[{"q": "Limit of (x² − 4)/(x − 2) as x → 2 (from a table)?", "s": ["values near 3.99 and 4.01"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "Limit of sin x / x as x → 0?", "s": ["table gives 0.9998…"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "g(x) = 5 for x ≠ 1 and g(1) = 9. Limit as x → 1?", "s": ["near 1, g = 5"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "f(x) = 1/(x + 6) has a vertical asymptote at x = ?", "s": ["bottom zero"], "hl": false, "u": "", "t": "num", "a": -6.0}, {"q": "Left limit 2 and right limit 3 at x = a. The limit is…", "s": ["they differ"], "hl": false, "u": "", "t": "mc", "c": ["2.5", "3", "does not exist"], "a": 2}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
