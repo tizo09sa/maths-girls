@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.7 Related Rates: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.7 Related Rates worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.7 Related Rates: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. When two quantities are linked and both change in time, their rates are linked too. Write an equation connecting them, differentiate with respect to \(t\), then put the numbers in.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Draw it, name it, find the link,<br>differentiate in t, then numbers, don&#x27;t blink.</p><p class="rx">equation first, numbers last</p></div><div class="rh"><p class="rl">Don&#x27;t plug numbers in too soon,<br>or the changing parts will be lost by noon.</p><p class="rx">differentiate before substituting</p></div></section>
+<p><b>Key idea:</b> Steps: (1) draw a diagram and name the variables; (2) write what you know and what you want, as rates like \(\frac{dr}{dt}\); (3) write an equation linking the variables; (4) differentiate with respect to \(t\); (5) only then substitute the numbers.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. A circle's radius grows at 3 cm/s. How fast is the area growing when \(r = 10\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle A\)</span><span class="we">=</span><span class="wv">\(\displaystyle \pi r^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dA}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi r\frac{dr}{dt}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi(10)(3) = 60\pi\) cm²/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(60\pi\) cm²/s</span></p>
+<p class="q"><b>Q2. A cube's side grows at 2 cm/s. How fast is the volume growing when the side is 5 cm?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dV}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2\frac{dx}{dt}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3(25)(2) = 150\) cm³/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(150\) cm³/s</span></p>
+<p class="q"><b>Q3. \(y = x^2\) and \(\frac{dx}{dt} = 4\). Find \(\frac{dy}{dt}\) when \(x = 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dy}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\frac{dx}{dt}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2(3)(4) = 24\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(24\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. A 10 m ladder slides away from a wall at 1 m/s at the bottom. How fast is the top sliding down when the bottom is 6 m from the wall?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x^2 + y^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 100\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 2x\frac{dx}{dt} + 2y\frac{dy}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 6\): \(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 8\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dy}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{x}{y}\frac{dx}{dt} = -\frac68(1)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac34\) m/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Sliding down at \(\frac34\) m/s</span></p>
+<p class="q"><b>Q5. Air is pumped into a balloon at 100 cm³/s. How fast is the radius increasing when the diameter is 50 cm?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{dV}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi r^2\frac{dr}{dt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 100\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\pi(25)^2\frac{dr}{dt}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{dr}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{100}{2500\pi} = \frac{1}{25\pi}\) cm/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{1}{25\pi} \approx 0.0127\) cm/s</span></p>
+<p class="q"><b>Q6. Car A goes west at 50 km/h, car B goes north at 60 km/h, both towards a crossroads. How fast are they getting closer when A is 0.3 km and B is 0.4 km from it?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle z^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 + y^2\), \(\displaystyle z = 0.5\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 2z\frac{dz}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\frac{dx}{dt} + 2y\frac{dy}{dt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dz}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{0.3(-50) + 0.4(-60)}{0.5}\)</span><span class="wn">both distances shrink</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -78\) km/h</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Getting closer at 78 km/h</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Water pours into a cone (point down) of height 4 m and top radius 2 m at 2 m³/min. How fast is the water level rising when it is 3 m deep?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac rh\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac24 \Rightarrow r = \frac h2\)</span><span class="wn">similar triangles</span></div><div class="wr"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\pi r^2h = \frac{\pi}{12}h^3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{dV}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4h^2\frac{dh}{dt}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 2\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi4(9)\frac{dh}{dt}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \frac{dh}{dt}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{8}{9\pi} \approx 0.283\) m/min</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{8}{9\pi} \approx 0.28\) m/min</span></p>
+<p class="q"><b>Q8. A 1.8 m tall person walks at 1.5 m/s away from a 6 m lamp post. How fast is the tip of their shadow moving?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{6}{x + s}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1.8}{s}\)</span><span class="wn">similar triangles, x = person&#x27;s distance, s = shadow</span></div><div class="wr"><span class="wl">\(\displaystyle 6s\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1.8x + 1.8s \Rightarrow 4.2s = 1.8x \Rightarrow s = \frac37x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">tip</span><span class="we">=</span><span class="wv">\(\displaystyle x + s = \frac{10}{7}x\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">speed</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{10}{7}(1.5) \approx 2.14\) m/s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{15}{7} \approx 2.14\) m/s</span></p>
+<p><b>Try it yourself:</b> A square's side grows at 1 cm/s. How fast is the area growing when the side is 8 cm? (Answer: \(2(8)(1) = 16\) cm²/s)</p>
+<section class="quiz" id="quiz" data-slug="u2-7"><script type="application/json">[{"q": "Circle: r = 5, dr/dt = 2. dA/dt = kπ. Find k.", "s": ["2π(5)(2)"], "hl": false, "u": "", "t": "num", "a": 20.0}, {"q": "Cube: x = 2, dx/dt = 1. dV/dt?", "s": ["3(4)(1)"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "x² + y² = 25, x = 3, y = 4, dx/dt = 4. dy/dt?", "s": ["−(3/4)(4)"], "hl": false, "u": "", "t": "num", "a": -3.0}, {"q": "y = 3x², dx/dt = 2, x = 1. dy/dt?", "s": ["6x · 2"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "When should you substitute the numbers?", "s": ["after differentiating"], "hl": false, "u": "", "t": "mc", "c": ["before differentiating", "after differentiating"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

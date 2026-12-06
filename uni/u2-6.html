@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.6 Implicit Differentiation: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="2.6 Implicit Differentiation worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>2.6 Implicit Differentiation: step-by-step questions</h1>
+<p>Chapter 2, Derivatives. When \(x\) and \(y\) are tangled together (like \(x^2 + y^2 = 25\)), differentiate both sides with respect to \(x\), treating \(y\) as a function of \(x\). Every time you differentiate a \(y\), multiply by \(y'\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Differentiate y, then tag on y-dash,<br>chain rule&#x27;s at work, in a flash.</p><p class="rx">\(\frac{d}{dx}y^2 = 2y\,y'\)</p></div><div class="rh"><p class="rl">Gather the y-dash terms on one side,<br>factor it out, then divide.</p><p class="rx">\(y'(\dots) = \dots\)</p></div></section>
+<p><b>Key idea:</b> Differentiate both sides with respect to \(x\). \(\frac{d}{dx}(y^n) = ny^{n-1}y'\), and \(xy\) needs the product rule: \(\frac{d}{dx}(xy) = y + xy'\). Then collect the \(y'\) terms and solve for \(y'\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\frac{dy}{dx}\) for \(x^2 + y^2 = 25\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2x + 2y\,y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{x}{y}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac xy\)</span></p>
+<p class="q"><b>Q2. Find the tangent line to \(x^2 + y^2 = 25\) at \((3, 4)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">slope</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac34\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y - 4\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac34(x - 3)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac34x + \frac{25}{4}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3x + 4y = 25\)</span></p>
+<p class="q"><b>Q3. Find \(y'\) for \(y^3 + x = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 3y^2y' + 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{1}{3y^2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{1}{3y^2}\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(y'\) for \(x^3 + y^3 = 6xy\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 3x^2 + 3y^2y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6y + 6xy'\)</span><span class="wn">product rule on the right</span></div><div class="wr"><span class="wl">\(\displaystyle y'(3y^2 - 6x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6y - 3x^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2y - x^2}{y^2 - 2x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2y - x^2}{y^2 - 2x}\)</span></p>
+<p class="q"><b>Q5. Find \(y'\) for \(\sin(x + y) = y^2\cos x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \cos(x + y)(1 + y')\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2yy'\cos x - y^2\sin x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y'\left(\cos(x+y) - 2y\cos x\right)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -y^2\sin x - \cos(x+y)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{-y^2\sin x - \cos(x+y)}{\cos(x+y) - 2y\cos x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> As shown</span></p>
+<p class="q"><b>Q6. Find \(y''\) for \(x^4 + y^4 = 16\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{x^3}{y^3}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y''\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{y^3\cdot3x^2 - x^3\cdot3y^2y'}{y^6}\)</span><span class="wn">quotient rule</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{3x^2y^3 + 3x^6y^2/y^3}{y^6} = -\frac{3x^2(y^4 + x^4)}{y^7}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -\frac{48x^2}{y^7}\)</span><span class="wn">x⁴ + y⁴ = 16</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{48x^2}{y^7}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the points on \(x^2 - xy + y^2 = 3\) where the tangent is horizontal.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2x - y - xy' + 2yy'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2x - y}{x - 2y}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">horizontal: \(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x^2 - 2x^2 + 4x^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3 \Rightarrow x = \pm1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">points</span><span class="we">=</span><span class="wv">\(\displaystyle (1, 2)\) and \(\displaystyle (-1, -2)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((1,2)\) and \((-1,-2)\)</span></p>
+<p class="q"><b>Q8. Find the slope of the curve \(xy = 6\) at \((2, 3)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y + xy'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac yx\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">at \(\displaystyle (2,3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac32\)</span></p>
+<p><b>Try it yourself:</b> Find \(y'\) for \(x^2 + 3y^2 = 12\). (Answer: \(2x + 6yy' = 0\), so \(y' = -\frac{x}{3y}\))</p>
+<section class="quiz" id="quiz" data-slug="u2-6"><script type="application/json">[{"q": "x² + y² = 25. y′ at (3, 4)?", "s": ["−x/y"], "hl": false, "u": "", "t": "num", "a": -0.75}, {"q": "xy = 8. y′ at (2, 4)?", "s": ["−y/x"], "hl": false, "u": "", "t": "num", "a": -2.0}, {"q": "y² = x. y′ at (4, 2)?", "s": ["2y y′ = 1, y′ = 1/(2y)"], "hl": false, "u": "", "t": "num", "a": 0.25}, {"q": "x² + y² = 10. y′ at (1, 3) (3 decimals)?", "s": ["−1/3"], "hl": false, "u": "", "t": "num", "a": -0.3333333333333333}, {"q": "x³ + y³ = 2. y′ at (1, 1)?", "s": ["−x²/y²"], "hl": false, "u": "", "t": "num", "a": -1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
