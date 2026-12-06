@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.4 The Fundamental Theorem of Calculus: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="5.4 The Fundamental Theorem of Calculus worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>5.4 The Fundamental Theorem of Calculus: step-by-step questions</h1>
+<p>Chapter 5, Integrals. The Fundamental Theorem links derivatives and integrals: differentiating an integral with a variable top limit gives back the function. This is why evaluating integrals with antiderivatives works.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Differentiate the integral up to x,<br>you get f back, no complex checks.</p><p class="rx">\(\frac{d}{dx}\int_a^xf(t)\,dt = f(x)\)</p></div><div class="rh"><p class="rl">Top limit&#x27;s g of x? Put it in f,<br>then times g-dash, don&#x27;t leave it bereft.</p><p class="rx">\(\frac{d}{dx}\int_a^{g(x)}f(t)dt = f(g(x))g'(x)\)</p></div></section>
+<p><b>Key idea:</b> FTC Part 1: if \(g(x) = \int_a^xf(t)\,dt\) then \(g'(x) = f(x)\). With chain rule: \(\frac{d}{dx}\int_a^{u(x)}f(t)\,dt = f(u(x))u'(x)\). If both limits vary, split at a constant. FTC Part 2: \(\int_a^bf = F(b) - F(a)\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(g'(x)\) for \(g(x) = \int_0^x\sqrt{1 + t^2}\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle g'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{1 + x^2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sqrt{1+x^2}\)</span></p>
+<p class="q"><b>Q2. Find \(\frac{d}{dx}\int_1^x\cos(t^2)\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \cos(x^2)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\cos(x^2)\)</span></p>
+<p class="q"><b>Q3. Find \(\frac{d}{dx}\int_x^5t^3\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{d}{dx}\left(-\int_5^xt^3dt\right)\)</span><span class="wn">flip the limits</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle -x^3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-x^3\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find \(\frac{d}{dx}\int_1^{x^4}\sec t\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sec(x^4)\cdot4x^3\)</span><span class="wn">chain rule</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 4x^3\sec(x^4)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(4x^3\sec(x^4)\)</span></p>
+<p class="q"><b>Q5. Find \(g'(x)\) for \(g(x) = \int_{2x}^{3x}\frac{1}{1 + t^2}\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \int_0^{3x} - \int_0^{2x}\)</span><span class="wn">split at 0</span></div><div class="wr"><span class="wl">\(\displaystyle g'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{1 + 9x^2} - \frac{2}{1 + 4x^2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{1+9x^2} - \frac{2}{1+4x^2}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{3}{1+9x^2} - \frac{2}{1+4x^2}\)</span></p>
+<p class="q"><b>Q6. Find \(\lim_{x\to0}\dfrac{1}{x}\int_0^x e^{t^2}\,dt\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Form \(\displaystyle \frac00\): use l'Hospital with FTC</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{e^{x^2}}{1}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Where is \(g(x) = \int_0^x(t^2 - 4)\,dt\) increasing, and where is its local max?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle g'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2 - 4\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle g' > 0\) for \(\displaystyle |x| > 2\), \(\displaystyle < 0\) for \(\displaystyle |x| < 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">local max at</span><span class="we">=</span><span class="wv">\(\displaystyle x = -2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle g(-2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left[\frac{t^3}{3} - 4t\right]_0^{-2} = -\frac83 + 8 = \frac{16}{3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Increasing for \(|x| > 2\); local max \(\frac{16}3\) at \(x = -2\)</span></p>
+<p class="q"><b>Q8. Find \(f\) and \(a\) if \(6 + \int_a^x\frac{f(t)}{t^2}\,dt = 2\sqrt x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">differentiate: \(\displaystyle \frac{f(x)}{x^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{\sqrt x}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^{3/2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">put \(\displaystyle x = a\): \(\displaystyle 6\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\sqrt a\)</span><span class="wn">the integral is 0 when x = a</span></div><div class="wr fin"><span class="wl">\(\displaystyle a\)</span><span class="we">=</span><span class="wv">\(\displaystyle 9\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f(x) = x^{3/2}\), \(a = 9\)</span></p>
+<p><b>Try it yourself:</b> Find \(\frac{d}{dx}\int_0^x e^{-t^2}\,dt\). (Answer: \(e^{-x^2}\))</p>
+<section class="quiz" id="quiz" data-slug="u5-4"><script type="application/json">[{"q": "g(x) = ∫₀ˣ t² dt. g′(3)?", "s": ["g′ = x²"], "hl": false, "u": "", "t": "num", "a": 9.0}, {"q": "d/dx ∫₁^(x²) t dt at x = 1?", "s": ["x² · 2x = 2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "d/dx ∫ₓ⁵ t dt at x = 2?", "s": ["−x"], "hl": false, "u": "", "t": "num", "a": -2.0}, {"q": "g(x) = ∫₀ˣ cos t dt. g′(0)?", "s": ["cos 0"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "lim (x → 0) of (1/x) ∫₀ˣ cos t dt?", "s": ["l'Hospital: cos 0"], "hl": false, "u": "", "t": "num", "a": 1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
