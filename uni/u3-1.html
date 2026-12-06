@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1 Exponential Functions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="3.1 Exponential Functions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>3.1 Exponential Functions: step-by-step questions</h1>
+<p>Chapter 3, Inverse Functions. An exponential function has the variable in the power: \(f(x) = b^x\). The special base \(e \approx 2.71828\) is the one whose graph has slope exactly 1 where it crosses the \(y\)-axis.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Same base, multiply? Add the powers.<br>Divide? Subtract, it saves you hours.</p><p class="rx">\(b^xb^y = b^{x+y}\), \(\frac{b^x}{b^y} = b^{x-y}\)</p></div><div class="rh"><p class="rl">e to the x, its slope at zero is one,<br>that&#x27;s why it&#x27;s natural, second to none.</p><p class="rx">\(\frac{d}{dx}e^x = e^x\)</p></div></section>
+<p><b>Key idea:</b> Laws: \(b^{x+y} = b^xb^y\), \(b^{x-y} = \frac{b^x}{b^y}\), \((b^x)^y = b^{xy}\), \((ab)^x = a^xb^x\). For \(b > 1\): \(b^x\to\infty\) as \(x\to\infty\) and \(b^x\to0\) as \(x\to-\infty\). \(\frac{d}{dx}e^x = e^x\), and with the chain rule \(\frac{d}{dx}e^{g(x)} = g'(x)e^{g(x)}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Simplify \(\dfrac{2^{3x}\cdot2^{x}}{2^{2x}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2^{3x + x - 2x}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2^{2x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(2^{2x} = 4^x\)</span></p>
+<p class="q"><b>Q2. Differentiate \(y = e^{5x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 5e^{5x}\)</span><span class="wn">chain rule: times 5</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5e^{5x}\)</span></p>
+<p class="q"><b>Q3. Find \(\lim_{x\to\infty}e^{-2x}\) and \(\lim_{x\to-\infty}e^{-2x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\to\infty\):</span><span class="we">=</span><span class="wv">\(\displaystyle e^{-\infty}\to0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x\to-\infty\):</span><span class="we">=</span><span class="wv">\(\displaystyle \infty\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\) and \(\infty\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Differentiate \(y = x^2e^{-x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^2(-e^{-x}) + 2xe^{-x}\)</span><span class="wn">product rule</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle xe^{-x}(2 - x)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(xe^{-x}(2-x)\)</span></p>
+<p class="q"><b>Q5. Differentiate \(y = e^{\sin x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \cos x\,e^{\sin x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\cos x\,e^{\sin x}\)</span></p>
+<p class="q"><b>Q6. Find \(\lim_{x\to\infty}\dfrac{e^{2x} - 1}{e^{2x} + 3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1 - e^{-2x}}{1 + 3e^{-2x}}\)</span><span class="wn">divide by e^{2x}</span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1 - 0}{1 + 0} = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find where \(f(x) = xe^{x}\) has a horizontal tangent and whether it is a max or min.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x + xe^x = e^x(1 + x)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f' = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x = -1\)</span><span class="wn">eˣ is never 0</span></div><div class="wr full"><span class="wf">\(\displaystyle f' < 0\) for \(\displaystyle x < -1\), \(\displaystyle f' > 0\) for \(\displaystyle x > -1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">minimum</span><span class="we">=</span><span class="wv">\(\displaystyle f(-1) = -\frac1e\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Minimum \(-\frac1e\) at \(x = -1\)</span></p>
+<p class="q"><b>Q8. A bacteria culture starts with 500 cells and doubles every 3 hours. Write \(N(t)\) and find \(N(12)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle N(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 500\cdot2^{t/3}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle N(12)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 500\cdot2^4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8000\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(N = 500\cdot2^{t/3}\), \(N(12) = 8000\)</span></p>
+<p><b>Try it yourself:</b> Differentiate \(y = 3e^{x^2}\). (Answer: \(6xe^{x^2}\))</p>
+<section class="quiz" id="quiz" data-slug="u3-1"><script type="application/json">[{"q": "Simplify 2³ × 2⁴ = 2^k. Find k.", "s": ["add the powers"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "y = e^(3x). y′ at x = 0?", "s": ["3e⁰"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "y = x eˣ. y′ at x = 0?", "s": ["eˣ + x eˣ = 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "lim (x → ∞) of e^(−x)?", "s": ["→ 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "N = 100 × 2^(t/2). N(6)?", "s": ["100 × 2³"], "hl": false, "u": "", "t": "num", "a": 800.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

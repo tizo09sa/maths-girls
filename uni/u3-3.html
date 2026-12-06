@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.3 Derivatives of Logarithmic and Exponential Functions: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="3.3 Derivatives of Logarithmic and Exponential Functions worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>3.3 Derivatives of Logarithmic and Exponential Functions: step-by-step questions</h1>
+<p>Chapter 3, Inverse Functions. The derivative of \(\ln x\) is \(\frac1x\), and logarithmic differentiation (taking ln of both sides first) makes messy products, quotients and powers like \(x^x\) easy.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Log of a function? Its derivative on top,<br>the function below, and there you stop.</p><p class="rx">\(\frac{d}{dx}\ln g(x) = \frac{g'(x)}{g(x)}\)</p></div><div class="rh"><p class="rl">x to the x? Take logs, and then<br>differentiate both sides, and multiply again.</p><p class="rx">\(y = x^x \Rightarrow \ln y = x\ln x\)</p></div></section>
+<p><b>Key idea:</b> \(\frac{d}{dx}\ln x = \frac1x\), \(\frac{d}{dx}\ln|x| = \frac1x\), \(\frac{d}{dx}\ln g(x) = \frac{g'}{g}\), \(\frac{d}{dx}b^x = b^x\ln b\), \(\frac{d}{dx}\log_bx = \frac{1}{x\ln b}\). Logarithmic differentiation: take \(\ln\) of both sides, expand with log laws, differentiate implicitly, multiply by \(y\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Differentiate \(y = \ln(x^2 + 1)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2x}{x^2 + 1}\)</span><span class="wn">derivative of the inside, over the inside</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{2x}{x^2+1}\)</span></p>
+<p class="q"><b>Q2. Differentiate \(y = x\ln x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\cdot\frac1x + \ln x = 1 + \ln x\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1 + \ln x\)</span></p>
+<p class="q"><b>Q3. Differentiate \(y = 3^x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3^x\ln3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3^x\ln3\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Differentiate \(y = \ln\sqrt{\dfrac{x + 1}{x - 1}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\left[\ln(x+1) - \ln(x - 1)\right]\)</span><span class="wn">expand first, it&#x27;s easier</span></div><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\left[\frac{1}{x+1} - \frac{1}{x-1}\right]\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac12\cdot\frac{-2}{x^2 - 1} = -\frac{1}{x^2 - 1}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(-\frac{1}{x^2-1}\)</span></p>
+<p class="q"><b>Q5. Differentiate \(y = x^x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln y\)</span><span class="we">=</span><span class="wv">\(\displaystyle x\ln x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{y'}{y}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \ln x + 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^x(\ln x + 1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x^x(1 + \ln x)\)</span></p>
+<p class="q"><b>Q6. Differentiate \(y = \log_{10}(3x)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{3x\ln10}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{x\ln10}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{1}{x\ln10}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Use logarithmic differentiation on \(y = \dfrac{x^{3/4}\sqrt{x^2 + 1}}{(3x + 2)^5}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \ln y\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac34\ln x + \frac12\ln(x^2 + 1) - 5\ln(3x + 2)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{y'}{y}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{4x} + \frac{x}{x^2 + 1} - \frac{15}{3x + 2}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle y'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^{3/4}\sqrt{x^2+1}}{(3x+2)^5}\left(\frac{3}{4x} + \frac{x}{x^2+1} - \frac{15}{3x+2}\right)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> As shown</span></p>
+<p class="q"><b>Q8. Show that \(\lim_{x\to0}(1 + x)^{1/x} = e\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(x) = \ln x\), \(\displaystyle f'(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f'(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim_{x\to0}\frac{\ln(1 + x) - \ln1}{x} = \lim\ln(1 + x)^{1/x}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">so</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\ln(1 + x)^{1/x} = 1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim(1 + x)^{1/x}\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^1 = e\)</span><span class="wn">eˣ is continuous</span></div></div>
+<p><span class="ans"><b>Answer:</b> Shown</span></p>
+<p><b>Try it yourself:</b> Differentiate \(y = \ln(\sin x)\). (Answer: \(\frac{\cos x}{\sin x} = \cot x\))</p>
+<section class="quiz" id="quiz" data-slug="u3-3"><script type="application/json">[{"q": "y = ln(5x). y′ at x = 1?", "s": ["5/(5x) = 1/x"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "y = ln(x² + 3). y′ at x = 1?", "s": ["2x/(x² + 3) = 2/4"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "y = x ln x. y′ at x = 1?", "s": ["1 + ln 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "y = 2ˣ. y′ at x = 0 (3 decimals)?", "s": ["2⁰ ln 2 ≈ 0.693"], "hl": false, "u": "", "t": "num", "a": 0.6931}, {"q": "y = xˣ. y′ at x = 1?", "s": ["1¹(ln 1 + 1)"], "hl": false, "u": "", "t": "num", "a": 1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
