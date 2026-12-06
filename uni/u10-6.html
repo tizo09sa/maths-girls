@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.6 Cylinders and Quadric Surfaces: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.6 Cylinders and Quadric Surfaces worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.6 Cylinders and Quadric Surfaces: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. Quadric surfaces are the 3D cousins of conics: ellipsoids, paraboloids, cones and hyperboloids. The trick to naming one is to look at its traces, the slices you get by fixing \(x\), \(y\) or \(z\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Slice it flat and look at the shape,<br>circles or parabolas tell its drape.</p><p class="rx">set \(z = k\) and read the curve</p></div><div class="rh"><p class="rl">All squares plus? Ellipsoid, round.<br>One square minus? A hyperboloid found.</p><p class="rx">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1\)</p></div></section>
+<p><b>Key idea:</b> Count the squared variables and their signs. All positive \(=1\): ellipsoid. One variable not squared: paraboloid. Two plus and one minus \(=1\): hyperboloid of one sheet; \(=-1\) (or one plus, two minus \(=1\)): two sheets; \(=0\): cone. A missing variable means a cylinder.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Name the surface \(x^2 + y^2 + z^2/4 = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">All three squared, all positive, equals 1</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Ellipsoid</span><span class="wn">stretched to 2 along the z-axis</span></div></div>
+<p><span class="ans"><b>Answer:</b> Ellipsoid</span></p>
+<p class="q"><b>Q2. Name the surface \(z = x^2 + y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle z\) is not squared</span><span class="wn">so a paraboloid</span></div><div class="wr full"><span class="wf">Traces \(\displaystyle z = k\): circles \(\displaystyle x^2 + y^2 = k\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Circular paraboloid, opening up</span><span class="wn">a bowl</span></div></div>
+<p><span class="ans"><b>Answer:</b> Paraboloid (bowl opening upward)</span></p>
+<p class="q"><b>Q3. Name the surface \(y = x^2\) in 3D.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">No \(\displaystyle z\), so \(\displaystyle z\) is free</span><span class="wn">cylinder</span></div><div class="wr fin full"><span class="wf">Parabolic cylinder</span><span class="wn">the parabola slid along the z-axis</span></div></div>
+<p><span class="ans"><b>Answer:</b> Parabolic cylinder</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Name the surface \(x^2 + y^2 - z^2 = 1\) and describe its traces.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle z = k\):</span><span class="we">=</span><span class="wv">\(\displaystyle x^2+y^2 = 1+k^2\), circles</span><span class="wn">never empty</span></div><div class="wr"><span class="wl">\(\displaystyle x = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle y^2 - z^2 = 1\), a hyperbola</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Hyperboloid of one sheet</span><span class="wn">like a cooling tower</span></div></div>
+<p><span class="ans"><b>Answer:</b> Hyperboloid of one sheet</span></p>
+<p class="q"><b>Q5. Name the surface \(z^2 = x^2 + y^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle z = k\):</span><span class="we">=</span><span class="wv">\(\displaystyle x^2+y^2 = k^2\), circles of radius \(\displaystyle |k|\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle z = \pm y\), two lines</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Double cone</span><span class="wn">equation equals 0 form</span></div></div>
+<p><span class="ans"><b>Answer:</b> Cone</span></p>
+<p class="q"><b>Q6. Name the surface \(z = y^2 - x^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle z = y^2\), opens up</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y = 0\):</span><span class="we">=</span><span class="wv">\(\displaystyle z = -x^2\), opens down</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Hyperbolic paraboloid (saddle)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Hyperbolic paraboloid (saddle)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Name and describe \(4x^2 - y^2 + 2z^2 + 4 = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 4x^2 - y^2 + 2z^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle -4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle -x^2 + \frac{y^2}{4} - \frac{z^2}{2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">divide by −4</span></div><div class="wr full"><span class="wf">One plus, two minus, equals 1</span><span class="wn">y is the plus one</span></div><div class="wr fin full"><span class="wf">Hyperboloid of two sheets, along the \(\displaystyle y\)-axis</span><span class="wn"></span></div><div class="wr full"><span class="wf">Gap: needs \(\displaystyle \frac{y^2}{4} \ge 1\), so \(\displaystyle |y| \ge 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Hyperboloid of two sheets around the \(y\)-axis</span></p>
+<p class="q"><b>Q8. Complete the square to name \(x^2 + 2z^2 - 6x - y + 10 = 0\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle (x-3)^2 - 9 + 2z^2 - y + 10\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y - 1\)</span><span class="we">=</span><span class="wv">\(\displaystyle (x-3)^2 + 2z^2\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Elliptic paraboloid, vertex \(\displaystyle (3, 1, 0)\), opening along \(\displaystyle +y\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Elliptic paraboloid with vertex \((3,1,0)\)</span></p>
+<p><b>Try it yourself:</b> Name \(x^2 + y^2 = 9\) in 3D. (Answer: \(z\) is free, so a circular cylinder of radius 3 around the \(z\)-axis)</p>
+<section class="quiz" id="quiz" data-slug="u10-6"><script type="application/json">[{"q": "x² + y² + z² = 16 is a…", "s": ["all squares, all plus, equals a number"], "hl": false, "u": "", "t": "mc", "c": ["sphere (ellipsoid)", "cone", "paraboloid"], "a": 0}, {"q": "z = 4x² + y² is a…", "s": ["z not squared"], "hl": false, "u": "", "t": "mc", "c": ["ellipsoid", "elliptic paraboloid", "cylinder"], "a": 1}, {"q": "x² + z² = 1 in 3D is a…", "s": ["y is missing, so free"], "hl": false, "u": "", "t": "mc", "c": ["cylinder", "sphere", "cone"], "a": 0}, {"q": "For z = x² + y², the trace z = 9 is a circle of radius…", "s": ["x² + y² = 9"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "x² − y² − z² = 1 is a hyperboloid of how many sheets?", "s": ["one plus, two minus, = 1", "two sheets"], "hl": false, "u": "", "t": "num", "a": 2.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
