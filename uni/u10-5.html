@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.5 Equations of Lines and Planes: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.5 Equations of Lines and Planes worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.5 Equations of Lines and Planes: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. A line needs a point and a direction vector. A plane needs a point and a normal vector (one sticking straight out of it).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">A line is a point plus t times the way,<br>that&#x27;s how it heads off far away.</p><p class="rx">\(\mathbf r = \mathbf r_0 + t\mathbf v\)</p></div><div class="rh"><p class="rl">Normal dotted with the change,<br>gives the plane&#x27;s equation in range.</p><p class="rx">\(a(x-x_0)+b(y-y_0)+c(z-z_0)=0\)</p></div></section>
+<p><b>Key idea:</b> Line: \(x = x_0 + at\), \(y = y_0 + bt\), \(z = z_0 + ct\). Plane through \((x_0,y_0,z_0)\) with normal \(\langle a,b,c\rangle\): \(a(x-x_0)+b(y-y_0)+c(z-z_0)=0\). Normal to a plane through three points: cross two vectors in it. Distance from a point to \(ax+by+cz+d=0\) is \(\frac{|ax_1+by_1+cz_1+d|}{\sqrt{a^2+b^2+c^2}}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find parametric equations of the line through \((1, -2, 4)\) parallel to \(\langle 3, 1, -1\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 3t\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2 + t\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4 - t\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x=1+3t\), \(y=-2+t\), \(z=4-t\)</span></p>
+<p class="q"><b>Q2. Find the plane through \((2, 1, 0)\) with normal \(\langle 1, -3, 2\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 1(x-2) - 3(y-1) + 2(z-0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x - 2 - 3y + 3 + 2z\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x - 3y + 2z\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x - 3y + 2z = -1\)</span></p>
+<p class="q"><b>Q3. Find the line through \(A(1, 0, 2)\) and \(B(3, 4, 1)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf v\)</span><span class="we">=</span><span class="wv">\(\displaystyle \overrightarrow{AB} = \langle 2, 4, -1\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">line</span><span class="we">=</span><span class="wv">\(\displaystyle x = 1+2t,\; y = 4t,\; z = 2 - t\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x=1+2t\), \(y=4t\), \(z=2-t\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the plane through \(P(1,1,0)\), \(Q(2,0,1)\), \(R(0,2,3)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{PQ}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 1, -1, 1\rangle\), \(\displaystyle \overrightarrow{PR} = \langle -1, 1, 3\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \overrightarrow{PQ}\times\overrightarrow{PR} = \langle -4, -4, 0\rangle\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Use \(\displaystyle \langle 1, 1, 0\rangle\) (divide by \(\displaystyle -4\))</span><span class="wn">any multiple works</span></div><div class="wr"><span class="wl">\(\displaystyle 1(x-1) + 1(y-1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x + y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check \(\displaystyle R\): \(\displaystyle 0 + 2 = 2\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x + y = 2\)</span></p>
+<p class="q"><b>Q5. Where does the line \(x = 1 + t\), \(y = 2t\), \(z = 3 - t\) meet the plane \(x + y + z = 10\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle (1+t) + 2t + (3-t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 4 + 2t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">point</span><span class="we">=</span><span class="wv">\(\displaystyle (4, 6, 0)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((4, 6, 0)\)</span></p>
+<p class="q"><b>Q6. Find the angle between the planes \(x + y + z = 1\) and \(x - 2y + 3z = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf n_1\cdot\mathbf n_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - 2 + 3 = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |\mathbf n_1||\mathbf n_2|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt3\sqrt{14} = \sqrt{42}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \cos\theta\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{\sqrt{42}}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \theta\)</span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 72.0^\circ\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 72^\circ\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the distance from \((1, -2, 4)\) to the plane \(3x + 2y + 6z = 5\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 3x+2y+6z-5\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3 - 4 + 24 - 5 = 18\)</span><span class="wn">put the point in</span></div><div class="wr"><span class="wl">\(\displaystyle \sqrt{a^2+b^2+c^2}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{9+4+36} = 7\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle D\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{18}{7}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{18}7\)</span></p>
+<p class="q"><b>Q8. Find the line where the planes \(x + y + z = 1\) and \(x - y + 2z = 3\) meet.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">direction</span><span class="we">=</span><span class="wv">\(\displaystyle \langle1,1,1\rangle\times\langle1,-1,2\rangle = \langle 3, -1, -2\rangle\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">A point: set \(\displaystyle z = 0\): \(\displaystyle x + y = 1\), \(\displaystyle x - y = 3\)</span><span class="wn">solve together</span></div><div class="wr"><span class="wl">\(\displaystyle x = 2\), \(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">line</span><span class="we">=</span><span class="wv">\(\displaystyle x = 2 + 3t,\; y = -1 - t,\; z = -2t\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check \(\displaystyle t=1\): \(\displaystyle (5,-2,-2)\): \(\displaystyle 5-2-2=1\) ✓, \(\displaystyle 5+2-4=3\) ✓</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x=2+3t\), \(y=-1-t\), \(z=-2t\)</span></p>
+<p><b>Try it yourself:</b> Find the plane through \((0,0,0)\) with normal \(\langle 2, -1, 5\rangle\). (Answer: \(2x - y + 5z = 0\))</p>
+<section class="quiz" id="quiz" data-slug="u10-5"><script type="application/json">[{"q": "Plane through (1, 2, 3) with normal ⟨1, 1, 1⟩ is x + y + z = d. Find d.", "s": ["d = 1 + 2 + 3"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "Line x = 2 + t, y = 3t, z = 1 − t meets the plane z = 0 at x = ?", "s": ["z = 0 when t = 1", "x = 3"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Distance from (0, 0, 0) to 2x + y + 2z = 9?", "s": ["|−9|/√(4 + 1 + 4) = 9/3"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Planes 2x + 4y − 6z = 1 and x + 2y − 3z = 5 are…", "s": ["normals ⟨2, 4, −6⟩ = 2⟨1, 2, −3⟩"], "hl": false, "u": "", "t": "mc", "c": ["parallel", "perpendicular", "the same plane"], "a": 0}, {"q": "Angle (degrees) between planes x = 0 and y = 0?", "s": ["normals i and j, dot 0"], "hl": false, "u": "", "t": "num", "a": 90.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

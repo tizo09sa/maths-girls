@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.2 Vectors: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.2 Vectors worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.2 Vectors: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. A vector has a size (magnitude) and a direction. We write it with components, like \(\langle 3, 4 \rangle\) or \(3\mathbf i + 4\mathbf j\), and add, scale and measure it component by component.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">End minus start gives the vector you need,<br>tip take tail, and you&#x27;re up to speed.</p><p class="rx">\(\overrightarrow{AB} = B - A\)</p></div><div class="rh"><p class="rl">To make it length one, here&#x27;s the trick:<br>divide by its size, and that&#x27;s it, quick.</p><p class="rx">\(\mathbf u = \dfrac{\mathbf a}{|\mathbf a|}\)</p></div></section>
+<p><b>Key idea:</b> \(\overrightarrow{AB} = \langle x_2-x_1, y_2-y_1, z_2-z_1\rangle\). Magnitude \(|\langle a_1,a_2,a_3\rangle| = \sqrt{a_1^2+a_2^2+a_3^2}\). Add and scale component by component. The unit vector in the direction of \(\mathbf a\) is \(\frac{\mathbf a}{|\mathbf a|}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\overrightarrow{AB}\) for \(A(1, 3, -2)\) and \(B(4, 1, 5)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle \overrightarrow{AB}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 4-1, 1-3, 5+2\rangle = \langle 3, -2, 7\rangle\)</span><span class="wn">end minus start</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 3, -2, 7\rangle\)</span></p>
+<p class="q"><b>Q2. Find \(|\mathbf a|\) for \(\mathbf a = \langle 2, -1, 2\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle |\mathbf a|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{4 + 1 + 4}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3\)</span></p>
+<p class="q"><b>Q3. If \(\mathbf a = \langle 1, 2, 0\rangle\), \(\mathbf b = \langle 3, -1, 4\rangle\), find \(2\mathbf a - \mathbf b\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 2\mathbf a\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2, 4, 0\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle 2\mathbf a - \mathbf b\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -1, 5, -4\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle -1, 5, -4\rangle\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the unit vector in the direction of \(\mathbf a = 3\mathbf i - 4\mathbf k\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle |\mathbf a|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{9 + 0 + 16} = 5\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf u\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac15\langle 3, 0, -4\rangle = \left\langle\frac35, 0, -\frac45\right\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac35\mathbf i - \frac45\mathbf k\)</span></p>
+<p class="q"><b>Q5. Find the vector of length 6 in the direction of \(\langle 2, 1, -2\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle |\langle 2,1,-2\rangle|\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">unit vector</span><span class="we">=</span><span class="wv">\(\displaystyle \frac13\langle 2, 1, -2\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 6\cdot\frac13\langle2,1,-2\rangle = \langle 4, 2, -4\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 4, 2, -4\rangle\)</span></p>
+<p class="q"><b>Q6. A vector in the \(xy\)-plane has length 10 and makes an angle of \(30^\circ\) with the positive \(x\)-axis. Find its components.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10\cos30^\circ = 5\sqrt3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10\sin30^\circ = 5\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf v\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 5\sqrt3, 5\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 5\sqrt3, 5\rangle\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A plane flies at 300 km/h heading due north. A wind blows from the west at 40 km/h. Find the plane's actual speed.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Plane</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 300\rangle\)</span><span class="wn">north = up</span></div><div class="wr"><span class="wl">Wind</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 40, 0\rangle\)</span><span class="wn">from the west means blowing east</span></div><div class="wr"><span class="wl">Total</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 40, 300\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">Speed</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{40^2 + 300^2} = \sqrt{91600}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 302.7\) km/h</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 302.7\) km/h</span></p>
+<p class="q"><b>Q8. Show that \(A(1,2,3)\), \(B(3,6,7)\) and \(C(4,8,9)\) lie on one line.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{AB}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2, 4, 4\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{AC}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 3, 6, 6\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{AC}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac32\overrightarrow{AB}\)</span><span class="wn">same direction</span></div><div class="wr fin full"><span class="wf">Parallel and sharing point A, so collinear</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Collinear (\(\overrightarrow{AC} = \frac32\overrightarrow{AB}\))</span></p>
+<p><b>Try it yourself:</b> Find \(|\langle 6, 2, -3\rangle|\). (Answer: \(\sqrt{36+4+9} = 7\))</p>
+<section class="quiz" id="quiz" data-slug="u10-2"><script type="application/json">[{"q": "|⟨3, 4, 0⟩| = ?", "s": ["√(9 + 16)"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "|⟨1, 4, 8⟩| = ?", "s": ["√(1 + 16 + 64) = √81"], "hl": false, "u": "", "t": "num", "a": 9.0}, {"q": "For A(2, 5, 1), B(6, 2, 1): what is the x-component of AB?", "s": ["6 − 2"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "a = ⟨1, 2, 3⟩, b = ⟨4, 0, −1⟩. Find the z-component of a + 2b.", "s": ["3 + 2(−1)"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Unit vector of ⟨0, 0, −5⟩ has z-component…", "s": ["⟨0, 0, −5⟩/5"], "hl": false, "u": "", "t": "num", "a": -1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

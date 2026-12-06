@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.1 Three-Dimensional Coordinate Systems: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.1 Three-Dimensional Coordinate Systems worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.1 Three-Dimensional Coordinate Systems: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. Points in space have three coordinates \((x, y, z)\). Distance and spheres work just like 2D, with one extra term.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Distance in space, just add one more:<br>the z&#x27;s difference squared, as before.</p><p class="rx">\(\sqrt{(\Delta x)^2+(\Delta y)^2+(\Delta z)^2}\)</p></div><div class="rh"><p class="rl">Complete the square for x, y and z,<br>the centre and radius you&#x27;ll then see.</p><p class="rx">\((x-h)^2+(y-k)^2+(z-l)^2 = r^2\)</p></div></section>
+<p><b>Key idea:</b> Distance: \(|P_1P_2| = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\). Sphere with centre \((h,k,l)\), radius \(r\): \((x-h)^2+(y-k)^2+(z-l)^2 = r^2\). Midpoint: average each coordinate. An equation like \(z = 3\) is a plane, not a line.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the distance between \((1, 2, 3)\) and \((4, 6, 15)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle d\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{3^2 + 4^2 + 12^2}\)</span><span class="wn">differences 3, 4, 12</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{9 + 16 + 144} = \sqrt{169}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(13\)</span></p>
+<p class="q"><b>Q2. Write the equation of the sphere with centre \((2, -1, 0)\) and radius 5.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle (x-2)^2 + (y+1)^2 + z^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 25\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((x-2)^2+(y+1)^2+z^2 = 25\)</span></p>
+<p class="q"><b>Q3. Find the midpoint of \((2, -4, 6)\) and \((8, 0, -2)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Midpoint</span><span class="we">=</span><span class="wv">\(\displaystyle \left(\frac{2+8}{2}, \frac{-4+0}{2}, \frac{6-2}{2}\right)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle (5, -2, 2)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((5, -2, 2)\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the centre and radius of \(x^2 + y^2 + z^2 - 4x + 6y - 2z = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle (x^2-4x+4) + (y^2+6y+9) + (z^2-2z+1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2 + 4 + 9 + 1\)</span><span class="wn">complete each square</span></div><div class="wr fin"><span class="wl">\(\displaystyle (x-2)^2 + (y+3)^2 + (z-1)^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 16\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Centre \(\displaystyle (2, -3, 1)\), radius 4</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Centre \((2,-3,1)\), radius 4</span></p>
+<p class="q"><b>Q5. Describe the set of points with \(x^2 + z^2 = 9\) in 3D.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">No \(\displaystyle y\) in the equation, so \(\displaystyle y\) can be anything</span><span class="wn">key idea</span></div><div class="wr full"><span class="wf">In each plane \(\displaystyle y = c\) it's a circle of radius 3</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">A circular cylinder of radius 3 around the \(\displaystyle y\)-axis</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> A cylinder of radius 3 along the \(y\)-axis</span></p>
+<p class="q"><b>Q6. Is the triangle with vertices \(A(1,0,0)\), \(B(0,1,0)\), \(C(0,0,1)\) equilateral?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle |AB|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{1+1+0} = \sqrt2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |BC|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{0+1+1} = \sqrt2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |AC|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{1+0+1} = \sqrt2\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Yes, all sides are \(\displaystyle \sqrt2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the equation of the sphere that has \(P(1, 2, -1)\) and \(Q(5, -2, 3)\) as the ends of a diameter.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Centre</span><span class="we">=</span><span class="wv">\(\displaystyle \left(3, 0, 1\right)\)</span><span class="wn">midpoint of PQ</span></div><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{(3-1)^2 + (0-2)^2 + (1+1)^2} = \sqrt{12}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle (x-3)^2 + y^2 + (z-1)^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 12\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((x-3)^2 + y^2 + (z-1)^2 = 12\)</span></p>
+<p class="q"><b>Q8. Where does the sphere \((x-1)^2 + (y+2)^2 + (z-3)^2 = 25\) cut the \(xy\)-plane?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle xy\)-plane</span><span class="we">=</span><span class="wv">\(\displaystyle z = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle (x-1)^2 + (y+2)^2 + 9\)</span><span class="we">=</span><span class="wv">\(\displaystyle 25\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle (x-1)^2 + (y+2)^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 16\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">A circle in the \(\displaystyle xy\)-plane, centre \(\displaystyle (1, -2, 0)\), radius 4</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Circle, centre \((1,-2,0)\), radius 4</span></p>
+<p><b>Try it yourself:</b> Find the distance from \((0,0,0)\) to \((2, 3, 6)\). (Answer: \(\sqrt{4+9+36} = 7\))</p>
+<section class="quiz" id="quiz" data-slug="u10-1"><script type="application/json">[{"q": "Distance from (0, 0, 0) to (1, 2, 2)?", "s": ["√(1 + 4 + 4) = √9"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "Distance between (1, 1, 1) and (3, 4, 7)?", "s": ["√(4 + 9 + 36) = √49"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "Radius of x² + y² + z² = 49?", "s": ["r² = 49"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "Radius of x² + y² + z² − 2x = 8?", "s": ["(x − 1)² + y² + z² = 9"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "In 3D, the equation y = 4 is a…", "s": ["All points with y = 4, any x and z"], "hl": false, "u": "", "t": "mc", "c": ["line", "plane", "point"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

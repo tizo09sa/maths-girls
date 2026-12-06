@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.4 The Cross Product: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.4 The Cross Product worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.4 The Cross Product: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. The cross product of two vectors in 3D gives a new vector perpendicular to both. Its length is the area of the parallelogram they make.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Cover a column, cross-multiply,<br>middle one negative, don&#x27;t ask why.</p><p class="rx">\(\mathbf i(a_2b_3-a_3b_2) - \mathbf j(a_1b_3-a_3b_1) + \mathbf k(a_1b_2-a_2b_1)\)</p></div><div class="rh"><p class="rl">Length of the cross is the parallelogram&#x27;s size;<br>take half for a triangle, that&#x27;s wise.</p><p class="rx">area \(= \frac12|\mathbf a\times\mathbf b|\)</p></div></section>
+<p><b>Key idea:</b> \(\mathbf a\times\mathbf b = \begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\a_1&a_2&a_3\\b_1&b_2&b_3\end{vmatrix}\). It is perpendicular to both, \(|\mathbf a\times\mathbf b| = |\mathbf a||\mathbf b|\sin\theta\), and \(\mathbf b\times\mathbf a = -\mathbf a\times\mathbf b\). Volume of the box (parallelepiped) \(= |\mathbf a\cdot(\mathbf b\times\mathbf c)|\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find \(\langle 1, 2, 3\rangle\times\langle 4, 5, 6\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf i\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\cdot6 - 3\cdot5 = -3\)</span><span class="wn">cover the i column</span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf j\)</span><span class="we">=</span><span class="wv">\(\displaystyle -(1\cdot6 - 3\cdot4) = 6\)</span><span class="wn">minus sign in the middle</span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf k\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\cdot5 - 2\cdot4 = -3\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf a\times\mathbf b\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -3, 6, -3\rangle\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Check: \(\displaystyle \langle-3,6,-3\rangle\cdot\langle1,2,3\rangle = -3+12-9 = 0\)</span><span class="wn">perpendicular, good</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle -3, 6, -3\rangle\)</span></p>
+<p class="q"><b>Q2. Find \(\mathbf i\times\mathbf j\) and \(\mathbf j\times\mathbf i\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf i\times\mathbf j\)</span><span class="we">=</span><span class="wv">\(\displaystyle \mathbf k\)</span><span class="wn">i, j, k in order is positive</span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf j\times\mathbf i\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\mathbf k\)</span><span class="wn">swap the order, change the sign</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\mathbf k\) and \(-\mathbf k\)</span></p>
+<p class="q"><b>Q3. Find \(\langle 2, 0, 0\rangle\times\langle 0, 3, 0\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf i\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 - 0 = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf j\)</span><span class="we">=</span><span class="wv">\(\displaystyle -(0 - 0) = 0\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf k\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6 - 0 = 6\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 0, 6\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 0,0,6\rangle\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the area of the parallelogram with sides \(\mathbf a = \langle 1, 1, 0\rangle\) and \(\mathbf b = \langle 0, 2, 3\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf a\times\mathbf b\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 3 - 0, -(3 - 0), 2 - 0\rangle = \langle 3, -3, 2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">area</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{9 + 9 + 4}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{22}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sqrt{22}\)</span></p>
+<p class="q"><b>Q5. Find the area of the triangle \(P(1,0,0)\), \(Q(0,2,0)\), \(R(0,0,3)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{PQ}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -1, 2, 0\rangle\), \(\displaystyle \overrightarrow{PR} = \langle -1, 0, 3\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \overrightarrow{PQ}\times\overrightarrow{PR}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 6, 3, 2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">length</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{36 + 9 + 4} = 7\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">area</span><span class="we">=</span><span class="wv">\(\displaystyle \frac72\)</span><span class="wn">half the parallelogram</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac72\)</span></p>
+<p class="q"><b>Q6. Find a unit vector perpendicular to both \(\langle 1, -1, 1\rangle\) and \(\langle 0, 4, 4\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">cross</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -4-4, -(4-0), 4-0\rangle = \langle -8, -4, 4\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">length</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{64+16+16} = \sqrt{96} = 4\sqrt6\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">unit</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{\sqrt6}\langle -2, -1, 1\rangle\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\pm\frac1{\sqrt6}\langle-2,-1,1\rangle\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the volume of the box with edges \(\mathbf a = \langle 1, 0, 2\rangle\), \(\mathbf b = \langle 0, 3, 1\rangle\), \(\mathbf c = \langle 2, 1, 0\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf b\times\mathbf c\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0 - 1, -(0 - 2), 0 - 6\rangle = \langle -1, 2, -6\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf a\cdot(\mathbf b\times\mathbf c)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -1 + 0 - 12 = -13\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle V\)</span><span class="we">=</span><span class="wv">\(\displaystyle |-13| = 13\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(13\)</span></p>
+<p class="q"><b>Q8. Are \(\langle 1, 2, 3\rangle\), \(\langle 2, 1, 0\rangle\) and \(\langle 3, 3, 3\rangle\) in the same plane?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \langle2,1,0\rangle\times\langle3,3,3\rangle\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 3, -6, 3\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \langle1,2,3\rangle\cdot\langle3,-6,3\rangle\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3 - 12 + 9 = 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Volume 0, so yes, coplanar</span><span class="wn">also note: 3rd = 1st + 2nd</span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes, coplanar</span></p>
+<p><b>Try it yourself:</b> Find \(\langle 1, 0, 0\rangle\times\langle 0, 0, 1\rangle\). (Answer: \(\langle 0, -1, 0\rangle = -\mathbf j\))</p>
+<section class="quiz" id="quiz" data-slug="u10-4"><script type="application/json">[{"q": "⟨1, 2, 3⟩ × ⟨4, 5, 6⟩: what is the j-component?", "s": ["−(1·6 − 3·4) = −(−6)"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "⟨2, 0, 0⟩ × ⟨0, 0, 5⟩: what is the j-component?", "s": ["−(2·5 − 0·0)"], "hl": false, "u": "", "t": "num", "a": -10.0}, {"q": "Area of the parallelogram with sides ⟨3, 0, 0⟩ and ⟨0, 4, 0⟩?", "s": ["cross = ⟨0, 0, 12⟩", "length 12"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "Area of the triangle with sides ⟨2, 0, 0⟩ and ⟨0, 2, 0⟩ from one corner?", "s": ["cross = ⟨0, 0, 4⟩", "half of 4"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "k × i = ?", "s": ["cyclic order i → j → k → i", "k × i = j"], "hl": false, "u": "", "t": "mc", "c": ["j", "−j", "i"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

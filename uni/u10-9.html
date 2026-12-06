@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.9 Motion in Space: Velocity and Acceleration: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="10.9 Motion in Space: Velocity and Acceleration worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>10.9 Motion in Space: Velocity and Acceleration: step-by-step questions</h1>
+<p>Chapter 10, Vectors and the Geometry of Space. If \(\mathbf r(t)\) is position, then its derivative is velocity and the next derivative is acceleration. Integrate the other way to get from acceleration back to position.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Position, velocity, acceleration in a row:<br>differentiate to go down, integrate to go back, you know.</p><p class="rx">\(\mathbf r \to \mathbf v \to \mathbf a\)</p></div><div class="rh"><p class="rl">Speed is the size of v, not v itself:<br>take its length, put that on the shelf.</p><p class="rx">speed \(= |\mathbf v(t)|\)</p></div></section>
+<p><b>Key idea:</b> \(\mathbf v(t) = \mathbf r'(t)\), \(\mathbf a(t) = \mathbf r''(t)\), speed \(= |\mathbf v(t)|\). Newton: \(\mathbf F = m\mathbf a\). A projectile with speed \(v_0\) at angle \(\alpha\): \(x = (v_0\cos\alpha)t\), \(y = (v_0\sin\alpha)t - \frac12gt^2\). Tangential acceleration \(a_T = \frac{\mathbf r'\cdot\mathbf r''}{|\mathbf r'|}\).</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. For \(\mathbf r(t) = \langle t^2, t^3, 2t\rangle\), find velocity, acceleration and speed at \(t = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf v(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2t, 3t^2, 2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf v(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2, 3, 2\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf a(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2, 6t, 0\rangle\), \(\displaystyle \mathbf a(1) = \langle 2, 6, 0\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">speed</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{4+9+4} = \sqrt{17}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\mathbf v = \langle2,3,2\rangle\), \(\mathbf a = \langle2,6,0\rangle\), speed \(\sqrt{17}\)</span></p>
+<p class="q"><b>Q2. Find the speed of \(\mathbf r(t) = \langle 3\cos t, 3\sin t, 4t\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf v\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle -3\sin t, 3\cos t, 4\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">speed</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{9 + 16} = 5\)</span><span class="wn">constant</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(5\)</span></p>
+<p class="q"><b>Q3. Find \(\mathbf v(t)\) if \(\mathbf a(t) = \langle 0, 0, -10\rangle\) and \(\mathbf v(0) = \langle 2, 3, 20\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf v(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 0, 0, -10t\rangle + \mathbf C\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \langle 2, 3, 20 - 10t\rangle\)</span><span class="wn">C = v(0)</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 2, 3, 20-10t\rangle\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. A particle has \(\mathbf a(t) = \langle 6t, 2, 0\rangle\), \(\mathbf v(0) = \langle 1, 0, 1\rangle\), \(\mathbf r(0) = \langle 0, 0, 0\rangle\). Find \(\mathbf r(t)\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf v(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 3t^2 + 1, 2t, 1\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf r(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle t^3 + t, t^2, t\rangle\)</span><span class="wn">r(0) = 0 so no extra</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle t^3+t, t^2, t\rangle\)</span></p>
+<p class="q"><b>Q5. What force is needed for a 2 kg object to move along \(\mathbf r(t) = \langle t^3, 4t, t^2\rangle\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf a(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 6t, 0, 2\rangle\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle \mathbf F\)</span><span class="we">=</span><span class="wv">\(\displaystyle m\mathbf a = \langle 12t, 0, 4\rangle\) N</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\langle 12t, 0, 4\rangle\) N</span></p>
+<p class="q"><b>Q6. Find the tangential acceleration \(a_T\) of \(\mathbf r(t) = \langle t, t^2, 0\rangle\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \mathbf r'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \langle 1, 2t, 0\rangle\), \(\displaystyle \mathbf r'' = \langle 0, 2, 0\rangle\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \mathbf r'\cdot\mathbf r''\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4t\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle a_T\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4t}{\sqrt{1+4t^2}}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{4t}{\sqrt{1+4t^2}}\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A ball is kicked at 20 m/s at \(30^\circ\) above the ground. Using \(g = 9.8\), find its time of flight and how far it lands.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle v_0\cos\alpha\)</span><span class="we">=</span><span class="wv">\(\displaystyle 20\cdot\frac{\sqrt3}{2} = 10\sqrt3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle v_0\sin\alpha\)</span><span class="we">=</span><span class="wv">\(\displaystyle 20\cdot\frac12 = 10\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y = 0\): \(\displaystyle 10t - 4.9t^2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow t = \frac{10}{4.9}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle t\)</span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 2.04\) s</span><span class="wn"></span></div><div class="wr fin"><span class="wl">range</span><span class="we">=</span><span class="wv">\(\displaystyle 10\sqrt3\times2.04 \approx 35.3\) m</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 2.04\) s, \(\approx 35.3\) m</span></p>
+<p class="q"><b>Q8. For the ball above, find the greatest height.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Top when the vertical velocity is 0</span><span class="wn">key idea</span></div><div class="wr"><span class="wl">\(\displaystyle 10 - 9.8t\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow t = \frac{10}{9.8} \approx 1.02\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle y\)</span><span class="we">=</span><span class="wv">\(\displaystyle 10(1.02) - 4.9(1.02)^2\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 5.10\) m</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 5.1\) m</span></p>
+<p><b>Try it yourself:</b> Find the speed of \(\mathbf r(t) = \langle 6t, 8t, 0\rangle\). (Answer: \(|\langle6,8,0\rangle| = 10\))</p>
+<section class="quiz" id="quiz" data-slug="u10-9"><script type="application/json">[{"q": "r(t) = ⟨t², 3t, 1⟩. Speed at t = 2?", "s": ["v = ⟨2t, 3, 0⟩ = ⟨4, 3, 0⟩"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "r(t) = ⟨t³, 0, 0⟩. Acceleration (x-component) at t = 1?", "s": ["a = ⟨6t, 0, 0⟩"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "Force on a 3 kg object with a = ⟨0, 0, −10⟩: z-component?", "s": ["F = ma = 3 × −10"], "hl": false, "u": "", "t": "num", "a": -30.0}, {"q": "Ball at 10 m/s straight up, g = 10: time to the top (s)?", "s": ["10 − 10t = 0"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Speed of ⟨5 cos t, 5 sin t, 0⟩?", "s": ["√(25 sin² t + 25 cos² t)"], "hl": false, "u": "", "t": "num", "a": 5.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
