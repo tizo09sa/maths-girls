@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.1 Maximum and Minimum Values: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="4.1 Maximum and Minimum Values worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>4.1 Maximum and Minimum Values: step-by-step questions</h1>
+<p>Chapter 4, Applications of Differentiation. The highest and lowest values of a function happen at critical numbers (where \(f' = 0\) or doesn't exist) or at the ends of the interval.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Closed interval? Check every end,<br>and each critical point, my friend.</p><p class="rx">Closed Interval Method</p></div><div class="rh"><p class="rl">Biggest value wins the crown,<br>smallest one&#x27;s the minimum, down.</p><p class="rx">compare all the values</p></div></section>
+<p><b>Key idea:</b> A critical number \(c\) has \(f'(c) = 0\) or \(f'(c)\) undefined. Closed Interval Method for \([a,b]\): (1) find \(f\) at critical numbers inside; (2) find \(f(a)\) and \(f(b)\); (3) the largest is the absolute max, the smallest is the absolute min.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the critical numbers of \(f(x) = x^3 - 3x^2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 - 6x = 3x(x - 2)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">critical numbers</span><span class="we">=</span><span class="wv">\(\displaystyle x = 0, 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\) and \(2\)</span></p>
+<p class="q"><b>Q2. Find the absolute max and min of \(f(x) = x^2 - 4x + 1\) on \([0, 3]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = 2x - 4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0) = 1\), \(\displaystyle f(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Max 1 at \(\displaystyle x = 0\), min \(\displaystyle -3\) at \(\displaystyle x = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Max 1, min \(-3\)</span></p>
+<p class="q"><b>Q3. Find the critical numbers of \(f(x) = x^{2/3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{3x^{1/3}}\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Never 0, undefined at \(\displaystyle x = 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Critical number \(\displaystyle x = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(0\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the absolute max and min of \(f(x) = x^3 - 3x^2 + 1\) on \(\left[-\frac12, 4\right]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">critical</span><span class="we">=</span><span class="wv">\(\displaystyle x = 0, 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0) = 1\), \(\displaystyle f(2)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\left(-\frac12\right)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\frac18 - \frac34 + 1 = \frac18\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(4)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 64 - 48 + 1 = 17\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Max 17 at \(\displaystyle x = 4\), min \(\displaystyle -3\) at \(\displaystyle x = 2\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Max 17, min \(-3\)</span></p>
+<p class="q"><b>Q5. Find the absolute max and min of \(f(x) = x - 2\sin x\) on \([0, 2\pi]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = 1 - 2\cos x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow \cos x = \frac12\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi3, \frac{5\pi}{3}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\left(\frac\pi3\right)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac\pi3 - \sqrt3 \approx -0.684\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\left(\frac{5\pi}3\right)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{5\pi}3 + \sqrt3 \approx 6.968\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0) = 0\), \(\displaystyle f(2\pi)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2\pi \approx 6.283\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Max \(\displaystyle \frac{5\pi}3 + \sqrt3\), min \(\displaystyle \frac\pi3 - \sqrt3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Max \(\approx 6.97\), min \(\approx -0.68\)</span></p>
+<p class="q"><b>Q6. Find the absolute max of \(f(x) = xe^{-x}\) on \([0, 3]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = e^{-x}(1 - x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac1e \approx 0.368\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0) = 0\), \(\displaystyle f(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3e^{-3} \approx 0.149\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Max \(\displaystyle \frac1e\) at \(\displaystyle x = 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac1e\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the absolute max and min of \(f(x) = \dfrac{x}{x^2 + 4}\) on \([0, 3]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(x^2 + 4) - 2x^2}{(x^2+4)^2} = \frac{4 - x^2}{(x^2+4)^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f' = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x = 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(2) = \frac14\), \(\displaystyle f(0) = 0\), \(\displaystyle f(3)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{13}\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Max \(\displaystyle \frac14\) at \(\displaystyle x = 2\), min 0 at \(\displaystyle x = 0\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Max \(\frac14\), min 0</span></p>
+<p class="q"><b>Q8. Find the critical numbers of \(g(x) = |2x - 3|\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">\(\displaystyle g'\) doesn't exist at the corner \(\displaystyle x = \frac32\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Elsewhere \(\displaystyle g' = \pm2 \ne 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Only \(\displaystyle x = \frac32\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac32\)</span></p>
+<p><b>Try it yourself:</b> Find the critical numbers of \(x^2 - 6x\). (Answer: \(2x - 6 = 0\), \(x = 3\))</p>
+<section class="quiz" id="quiz" data-slug="u4-1"><script type="application/json">[{"q": "Critical number of x² − 10x?", "s": ["2x − 10 = 0"], "hl": false, "u": "", "t": "num", "a": 5.0}, {"q": "Max of 4 − x² on [−1, 2]?", "s": ["x = 0 gives 4"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "Min of 4 − x² on [−1, 2]?", "s": ["ends: f(−1) = 3, f(2) = 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "Max value of f(x) = x e^(−x) on [0, 3] (3 decimals)?", "s": ["at x = 1: 1/e"], "hl": false, "u": "", "t": "num", "a": 0.3679}, {"q": "f(x) = x³ has a critical number at x = 0. Is it a max or min?", "s": ["f′ ≥ 0 both sides"], "hl": false, "u": "", "t": "mc", "c": ["max", "min", "neither"], "a": 2}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

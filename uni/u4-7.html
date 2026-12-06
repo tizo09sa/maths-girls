@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.7 Antiderivatives: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="4.7 Antiderivatives worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>4.7 Antiderivatives: step-by-step questions</h1>
+<p>Chapter 4, Applications of Differentiation. An antiderivative goes backwards: \(F\) with \(F' = f\). Every antiderivative differs by a constant, so we add \(+C\). Given a starting value, you can find \(C\).</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Add one to the power, divide by the new;<br>don&#x27;t forget plus C, it belongs there too.</p><p class="rx">\(\int x^n dx = \frac{x^{n+1}}{n+1} + C\)</p></div><div class="rh"><p class="rl">Start value given? Put it in,<br>solve for C, and the answer will win.</p><p class="rx">\(F(0) = 3 \Rightarrow C\)</p></div></section>
+<p><b>Key idea:</b> Antiderivatives: \(x^n \to \frac{x^{n+1}}{n+1}\) (\(n \ne -1\)), \(\frac1x\to\ln|x|\), \(e^x\to e^x\), \(\cos x\to\sin x\), \(\sin x\to-\cos x\), \(\sec^2x\to\tan x\), \(\frac{1}{1+x^2}\to\tan^{-1}x\). Always add \(+C\), then use given values to find it. Motion: \(a\to v\to s\) by antidifferentiating.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the general antiderivative of \(f(x) = 3x^2 + 4x - 5\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle F(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^3 + 2x^2 - 5x + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x^3 + 2x^2 - 5x + C\)</span></p>
+<p class="q"><b>Q2. Find the general antiderivative of \(f(x) = \cos x + \dfrac{1}{x}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr fin"><span class="wl">\(\displaystyle F(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sin x + \ln|x| + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\sin x + \ln|x| + C\)</span></p>
+<p class="q"><b>Q3. Find \(f\) if \(f'(x) = 6x\) and \(f(0) = 4\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle C = 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 3x^2 + 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(3x^2 + 4\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the antiderivative of \(f(x) = \sqrt x + \dfrac{2}{x^3}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^{1/2} + 2x^{-3}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle F\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac23x^{3/2} - x^{-2} + C = \frac23x^{3/2} - \frac{1}{x^2} + C\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac23x^{3/2} - \frac1{x^2} + C\)</span></p>
+<p class="q"><b>Q5. Find \(f\) if \(f''(x) = 12x^2 + 6x\), \(f(0) = 4\), \(f(1) = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4x^3 + 3x^2 + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^4 + x^3 + Cx + D\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle D = 4\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 + 1 + C + 4 = 1 \Rightarrow C = -5\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle x^4 + x^3 - 5x + 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x^4 + x^3 - 5x + 4\)</span></p>
+<p class="q"><b>Q6. Find \(f\) if \(f'(x) = e^x + 2\sin x\) and \(f(0) = 3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x - 2\cos x + C\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f(0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - 2 + C = 3 \Rightarrow C = 4\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle f(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle e^x - 2\cos x + 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(e^x - 2\cos x + 4\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. A ball is thrown up at 15 m/s from 40 m high. With \(a = -9.8\) m/s², find its height \(s(t)\) and when it hits the ground.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle v(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -9.8t + 15\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle s(t)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -4.9t^2 + 15t + 40\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle s = 0\): \(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{15 + \sqrt{225 + 784}}{9.8}\)</span><span class="wn">quadratic formula, positive root</span></div><div class="wr fin"><span class="wl"></span><span class="we">\(\displaystyle \approx\)</span><span class="wv">\(\displaystyle 4.77\) s</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(s = -4.9t^2 + 15t + 40\); lands at \(t \approx 4.77\) s</span></p>
+<p class="q"><b>Q8. A car braking at a constant rate stops from 30 m/s in 50 m. What is the deceleration?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle v\)</span><span class="we">=</span><span class="wv">\(\displaystyle 30 - kt\), \(\displaystyle s = 30t - \frac{k}{2}t^2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">stops: \(\displaystyle t\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{30}{k}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle s\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{900}{k} - \frac{450}{k} = \frac{450}{k} = 50\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle k\)</span><span class="we">=</span><span class="wv">\(\displaystyle 9\) m/s²</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(9\) m/s²</span></p>
+<p><b>Try it yourself:</b> Find \(f\) if \(f'(x) = 2x + 1\) and \(f(1) = 5\). (Answer: \(f = x^2 + x + C\), \(2 + C = 5\), so \(f = x^2 + x + 3\))</p>
+<section class="quiz" id="quiz" data-slug="u4-7"><script type="application/json">[{"q": "f′ = 4x³, f(0) = 2. f(1)?", "s": ["f = x⁴ + 2"], "hl": false, "u": "", "t": "num", "a": 3.0}, {"q": "f′ = 2x, f(2) = 10. f(0)?", "s": ["f = x² + C, 4 + C = 10"], "hl": false, "u": "", "t": "num", "a": 6.0}, {"q": "f′ = cos x, f(0) = 1. f(π/2)?", "s": ["f = sin x + 1"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "v = 10 − 2t, s(0) = 0. s(5)?", "s": ["s = 10t − t²"], "hl": false, "u": "", "t": "num", "a": 25.0}, {"q": "Antiderivative of eˣ at x = 0 with C = 0?", "s": ["e⁰"], "hl": false, "u": "", "t": "num", "a": 1.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

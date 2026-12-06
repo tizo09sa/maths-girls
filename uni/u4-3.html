@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.3 Derivatives and the Shapes of Graphs: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="4.3 Derivatives and the Shapes of Graphs worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>4.3 Derivatives and the Shapes of Graphs: step-by-step questions</h1>
+<p>Chapter 4, Applications of Differentiation. The first derivative tells you where a graph rises and falls; the second derivative tells you which way it bends (concavity). Together they locate maxes, mins and inflection points.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">f-dash goes plus to minus? A peak you&#x27;ll find;<br>minus to plus, a valley, by design.</p><p class="rx">First Derivative Test</p></div><div class="rh"><p class="rl">f-double-dash positive, it holds water like a cup;<br>negative, it spills, concave down, not up.</p><p class="rx">\(f'' > 0\) concave up</p></div></section>
+<p><b>Key idea:</b> \(f' > 0\): increasing; \(f' < 0\): decreasing. First Derivative Test: \(f'\) changes \(+\) to \(-\) at a local max, \(-\) to \(+\) at a local min. \(f'' > 0\): concave up; \(f'' < 0\): concave down. Inflection point: where concavity changes. Second Derivative Test: \(f'(c) = 0\) and \(f''(c) > 0\) means local min; \(f''(c) < 0\) means local max.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Where is \(f(x) = x^2 - 6x\) increasing and decreasing?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2x - 6\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f' > 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x > 3\)</span><span class="wn">increasing</span></div><div class="wr fin"><span class="wl">\(\displaystyle f' < 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x < 3\)</span><span class="wn">decreasing</span></div></div>
+<p><span class="ans"><b>Answer:</b> Decreasing on \((-\infty, 3)\), increasing on \((3, \infty)\)</span></p>
+<p class="q"><b>Q2. Use the Second Derivative Test on \(f(x) = x^3 - 3x\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = 3x^2 - 3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = \pm1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f''(x)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f''(1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6 > 0\)</span><span class="wn">local min, f = −2</span></div><div class="wr fin"><span class="wl">\(\displaystyle f''(-1)\)</span><span class="we">=</span><span class="wv">\(\displaystyle -6 < 0\)</span><span class="wn">local max, f = 2</span></div></div>
+<p><span class="ans"><b>Answer:</b> Local max 2 at \(x = -1\); local min \(-2\) at \(x = 1\)</span></p>
+<p class="q"><b>Q3. Find the inflection point of \(f(x) = x^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f''\)</span><span class="we">=</span><span class="wv">\(\displaystyle 6x\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Changes sign at \(\displaystyle x = 0\): inflection at \(\displaystyle (0, 0)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((0, 0)\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the intervals of increase and decrease and the local extremes of \(f(x) = 3x^4 - 4x^3 - 12x^2 + 5\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle 12x^3 - 12x^2 - 24x = 12x(x - 2)(x + 1)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">critical</span><span class="we">=</span><span class="wv">\(\displaystyle x = -1, 0, 2\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Signs: \(\displaystyle -\) on \(\displaystyle (-\infty,-1)\), \(\displaystyle +\) on \(\displaystyle (-1,0)\), \(\displaystyle -\) on \(\displaystyle (0,2)\), \(\displaystyle +\) on \(\displaystyle (2,\infty)\)</span><span class="wn"></span></div><div class="wr"><span class="wl">local min</span><span class="we">=</span><span class="wv">\(\displaystyle f(-1) = 0\), \(\displaystyle f(2) = -27\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">local max</span><span class="we">=</span><span class="wv">\(\displaystyle f(0) = 5\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Min 0 at \(-1\), max 5 at 0, min \(-27\) at 2</span></p>
+<p class="q"><b>Q5. Find the concavity and inflection points of \(f(x) = x^4 - 4x^3\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f''\)</span><span class="we">=</span><span class="wv">\(\displaystyle 12x^2 - 24x = 12x(x - 2)\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle f'' > 0\) on \(\displaystyle (-\infty,0)\) and \(\displaystyle (2,\infty)\); \(\displaystyle < 0\) on \(\displaystyle (0,2)\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">inflection points</span><span class="we">=</span><span class="wv">\(\displaystyle (0, 0)\) and \(\displaystyle (2, -16)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Inflections at \((0,0)\) and \((2,-16)\)</span></p>
+<p class="q"><b>Q6. Find the local max and min of \(f(x) = x + 2\sin x\) on \([0, 2\pi]\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = 1 + 2\cos x\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 \Rightarrow x = \frac{2\pi}3, \frac{4\pi}3\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f'' = -2\sin x\): at \(\displaystyle \frac{2\pi}3\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">max</span></div><div class="wr fin"><span class="wl">at \(\displaystyle \frac{4\pi}{3}\)</span><span class="we">\(\displaystyle >\)</span><span class="wv">\(\displaystyle 0\)</span><span class="wn">min</span></div><div class="wr full"><span class="wf">Max \(\displaystyle \frac{2\pi}3 + \sqrt3\), min \(\displaystyle \frac{4\pi}3 - \sqrt3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Max \(\approx 3.83\), min \(\approx 2.46\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find where \(f(x) = e^{-x^2}\) is concave up and concave down.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -2xe^{-x^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f''\)</span><span class="we">=</span><span class="wv">\(\displaystyle (-2 + 4x^2)e^{-x^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle f'' = 0\)</span><span class="we">=</span><span class="wv">\(\displaystyle x = \pm\frac{1}{\sqrt2}\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Concave down on \(\displaystyle \left(-\frac1{\sqrt2}, \frac1{\sqrt2}\right)\), up outside</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Inflections at \(x = \pm\frac{1}{\sqrt2}\)</span></p>
+<p class="q"><b>Q8. Sketch a graph with \(f'(x) > 0\) for \(|x| < 2\), \(f'(x) < 0\) for \(|x| > 2\), \(f''(x) < 0\) for \(x > 0\), and \(f(0) = 0\), \(f\) odd.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Rising between \(\displaystyle -2\) and \(\displaystyle 2\), falling outside</span><span class="wn"></span></div><div class="wr full"><span class="wf">Local min at \(\displaystyle x = -2\), local max at \(\displaystyle x = 2\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Concave down for \(\displaystyle x > 0\), concave up for \(\displaystyle x < 0\) (odd), inflection at the origin</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> An S-shape between \(-2\) and \(2\)</span></p>
+<p><b>Try it yourself:</b> Find the local max and min of \(x^3 - 12x\). (Answer: \(f' = 3x^2 - 12 = 0\), \(x = \pm2\); max 16 at \(-2\), min \(-16\) at \(2\))</p>
+<section class="quiz" id="quiz" data-slug="u4-3"><script type="application/json">[{"q": "f = x² − 8x. Local min at x = ?", "s": ["2x − 8 = 0"], "hl": false, "u": "", "t": "num", "a": 4.0}, {"q": "f = x³ − 12x. Local max value?", "s": ["at x = −2: −8 + 24"], "hl": false, "u": "", "t": "num", "a": 16.0}, {"q": "f = x³ − 6x². Inflection at x = ?", "s": ["f″ = 6x − 12"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "f″(c) < 0 and f′(c) = 0 means…", "s": ["concave down"], "hl": false, "u": "", "t": "mc", "c": ["local max", "local min", "inflection"], "a": 0}, {"q": "f = x⁴. f″(0) = ?", "s": ["12x² at 0"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

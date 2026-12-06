@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.6 Newton&#x27;s Method: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="4.6 Newton&#x27;s Method worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>4.6 Newton&#x27;s Method: step-by-step questions</h1>
+<p>Chapter 4, Applications of Differentiation. Newton's Method finds roots of equations you can't solve exactly. Start with a guess, slide down the tangent line to the \(x\)-axis, and repeat. It usually homes in very fast.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">x new is x old less f over f-dash,<br>repeat, and the root comes in a flash.</p><p class="rx">\(x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}\)</p></div><div class="rh"><p class="rl">Stop when two steps agree,<br>to the decimals you need, you see.</p><p class="rx">stop when the digits settle</p></div></section>
+<p><b>Key idea:</b> \(x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}\). Choose \(x_1\) near the root (use a graph or sign change). Stop when successive values agree to the accuracy you need. It can fail if \(f'(x_n) = 0\) or the first guess is far off.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Write the Newton formula for \(f(x) = x^2 - 2\) and do one step from \(x_1 = 1\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x_{n+1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle x_n - \frac{x_n^2 - 2}{2x_n}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">\(\displaystyle x_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - \frac{-1}{2} = 1.5\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x_2 = 1.5\)</span></p>
+<p class="q"><b>Q2. Do the next step for \(\sqrt2\) from \(x_2 = 1.5\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle x_3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1.5 - \frac{2.25 - 2}{3}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1.5 - 0.0833 = 1.41667\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">True \(\displaystyle \sqrt2 = 1.41421\)</span><span class="wn">already close</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1.41667\)</span></p>
+<p class="q"><b>Q3. Why does Newton's Method fail for \(f(x) = x^2 - 1\) with \(x_1 = 0\)?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f'(0)\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Can't divide by 0: the tangent is horizontal and never hits the axis</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(f'(0) = 0\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Use Newton's Method to find \(\sqrt[3]{10}\) to 4 decimal places, starting at \(x_1 = 2\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f = x^3 - 10\), \(\displaystyle x_{n+1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle x_n - \frac{x_n^3 - 10}{3x_n^2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2 - \frac{-2}{12} = 2.16667\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2.16667 - \frac{0.17130}{14.0833} = 2.15450\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2.15443\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2.1544\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 2.1544\)</span></p>
+<p class="q"><b>Q5. Find the root of \(x^3 - 2x - 5 = 0\) near \(x = 2\) to 4 decimal places.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f' = 3x^2 - 2\)</span><span class="we"></span><span class="wv"></span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2 - \frac{-1}{10} = 2.1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2.1 - \frac{0.061}{11.23} = 2.09457\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 2.09455\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 2.0946\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 2.0946\)</span></p>
+<p class="q"><b>Q6. Solve \(\cos x = x\) to 4 decimal places.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f = \cos x - x\), \(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -\sin x - 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_1 = 1\): \(\displaystyle x_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1 - \frac{\cos1 - 1}{-\sin1 - 1} = 0.75036\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.73911\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_4\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.73909\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.7391\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 0.7391\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the positive root of \(e^{-x} = x\) to 4 decimal places.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle f = e^{-x} - x\), \(\displaystyle f'\)</span><span class="we">=</span><span class="wv">\(\displaystyle -e^{-x} - 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_1 = 0.5\): \(\displaystyle x_2\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.5 - \frac{0.10653}{-1.60653} = 0.56631\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_3\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0.56714\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 0.5671\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\approx 0.5671\)</span></p>
+<p class="q"><b>Q8. Show that Newton's Method for \(f(x) = x^{1/3}\) never converges (unless \(x_1 = 0\)).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{f}{f'}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{x^{1/3}}{\frac13x^{-2/3}} = 3x\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle x_{n+1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle x_n - 3x_n = -2x_n\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Each step doubles the size and flips the sign: it runs away</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(x_{n+1} = -2x_n\), so it diverges</span></p>
+<p><b>Try it yourself:</b> One Newton step for \(x^2 - 5\) from \(x_1 = 2\). (Answer: \(2 - \frac{-1}{4} = 2.25\))</p>
+<section class="quiz" id="quiz" data-slug="u4-6"><script type="application/json">[{"q": "Newton step for x² − 3 from x₁ = 2?", "s": ["2 − 1/4"], "hl": false, "u": "", "t": "num", "a": 1.75}, {"q": "Newton step for x² − 2 from x₁ = 1.5 (4 decimals)?", "s": ["1.5 − 0.25/3"], "hl": false, "u": "", "t": "num", "a": 1.4167}, {"q": "Root of cos x = x (3 decimals)?", "s": ["≈ 0.739"], "hl": false, "u": "", "t": "num", "a": 0.739}, {"q": "Cube root of 10 (3 decimals)?", "s": ["≈ 2.154"], "hl": false, "u": "", "t": "num", "a": 2.154}, {"q": "Newton fails when f′(xₙ) = ?", "s": ["dividing by zero"], "hl": false, "u": "", "t": "num", "a": 0.0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
