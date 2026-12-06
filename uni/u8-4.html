@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.4 Other Convergence Tests: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="8.4 Other Convergence Tests worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>8.4 Other Convergence Tests: step-by-step questions</h1>
+<p>Chapter 8, Series. Three more tests: the Alternating Series Test (signs take turns), absolute convergence, and the Ratio Test, which is the workhorse for factorials and powers.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Signs that swap and terms that shrink to nought:<br>the alternating series converges, as it ought.</p><p class="rx">\(\sum \dfrac{(-1)^{n-1}}{n}\) converges</p></div><div class="rh"><p class="rl">Ratio less than one, it&#x27;s done;<br>more than one, the series has run;<br>equal to one? The test is none.</p><p class="rx">\(L<1\) converges, \(L>1\) diverges, \(L=1\) no answer</p></div></section>
+<p><b>Key idea:</b> Alternating Series Test: if \(b_n\) decreases and \(b_n \to 0\), then \(\sum(-1)^{n-1}b_n\) converges. If \(\sum|a_n|\) converges, then \(\sum a_n\) converges absolutely. Ratio Test: find \(L = \lim\left|\frac{a_{n+1}}{a_n}\right|\). If \(L<1\) it converges absolutely, if \(L>1\) it diverges, and if \(L=1\) you need another test.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Does \(\sum_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle b_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{n}\)</span><span class="wn">the part without the sign</span></div><div class="wr full"><span class="wf">\(\displaystyle \frac{1}{n+1} < \frac{1}{n}\), so \(\displaystyle b_n\) decreases</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim b_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges by the Alternating Series Test</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<p class="q"><b>Q2. Use the Ratio Test on \(\sum_{n=1}^{\infty}\dfrac{n}{3^n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{a_{n+1}}{a_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n+1}{3^{n+1}}\cdot\frac{3^n}{n}\)</span><span class="wn">flip and multiply</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n+1}{3n}\)</span><span class="wn">3ⁿ/3ⁿ⁺¹ = 1/3</span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{n+1}{3n} = \frac13\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle L = \frac13 < 1\), so it converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges (\(L = \frac13\))</span></p>
+<p class="q"><b>Q3. Use the Ratio Test on \(\sum_{n=1}^{\infty}\dfrac{2^n}{n!}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{a_{n+1}}{a_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2^{n+1}}{(n+1)!}\cdot\frac{n!}{2^n}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{n+1}\)</span><span class="wn">(n+1)! = (n+1)·n!</span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{2}{n+1} = 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle L = 0 < 1\), so it converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Does \(\sum_{n=1}^{\infty}\dfrac{(-1)^n}{n^2}\) converge absolutely?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \sum\left|\frac{(-1)^n}{n^2}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sum\frac{1}{n^2}\)</span><span class="wn">drop the signs</span></div><div class="wr full"><span class="wf">p-series with \(\displaystyle p = 2 > 1\): converges</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges absolutely</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Yes, it converges absolutely</span></p>
+<p class="q"><b>Q5. Use the Ratio Test on \(\sum_{n=1}^{\infty}\dfrac{n!}{5^n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{a_{n+1}}{a_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{(n+1)!}{5^{n+1}}\cdot\frac{5^n}{n!}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n+1}{5}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{n+1}{5} = \infty\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle L > 1\), so it diverges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges</span></p>
+<p class="q"><b>Q6. Use the Root Test on \(\sum_{n=1}^{\infty}\left(\dfrac{2n+3}{3n+2}\right)^n\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \sqrt[n]{|a_n|}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2n+3}{3n+2}\)</span><span class="wn">nth root undoes the power n</span></div><div class="wr"><span class="wl">\(\displaystyle L\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{2n+3}{3n+2} = \frac{2}{3}\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle L = \frac23 < 1\), so it converges</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Show that \(\sum_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{\sqrt n}\) converges conditionally.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr full"><span class="wf">Absolute: \(\displaystyle \sum\frac{1}{\sqrt n}\) is a p-series with \(\displaystyle p = \frac12\): diverges</span><span class="wn">so not absolutely</span></div><div class="wr full"><span class="wf">Alternating: \(\displaystyle b_n = \frac{1}{\sqrt n}\) decreases and \(\displaystyle \to 0\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">so the series itself converges (AST)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Converges, but not absolutely: conditionally convergent</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Conditionally convergent</span></p>
+<p class="q"><b>Q8. Show that the Ratio Test gives no answer for \(\sum\frac{1}{n}\) or \(\sum\frac{1}{n^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \sum\frac1n\): \(\displaystyle \frac{a_{n+1}}{a_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n}{n+1}\to 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \sum\frac{1}{n^2}\): \(\displaystyle \frac{a_{n+1}}{a_n}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n^2}{(n+1)^2}\to 1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">Both give \(\displaystyle L = 1\), yet one diverges and one converges</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle L = 1\) tells you nothing: use p-series instead</span><span class="wn">common exam trap</span></div></div>
+<p><span class="ans"><b>Answer:</b> Both give \(L=1\); the test is inconclusive</span></p>
+<p><b>Try it yourself:</b> Use the Ratio Test on \(\sum \frac{n^2}{2^n}\). (Answer: \(\frac{(n+1)^2}{2n^2} \to \frac12 < 1\), converges)</p>
+<section class="quiz" id="quiz" data-slug="u8-4"><script type="application/json">[{"q": "Ratio Test on Σ 3ⁿ/n!: find L.", "s": ["aₙ₊₁/aₙ = 3/(n + 1)", "→ 0"], "hl": false, "u": "", "t": "num", "a": 0.0}, {"q": "Ratio Test on Σ n/4ⁿ: find L.", "s": ["aₙ₊₁/aₙ = (n + 1)/(4n)", "→ 1/4"], "hl": false, "u": "", "t": "num", "a": 0.25}, {"q": "Root Test on Σ (n/(2n + 1))ⁿ: find L.", "s": ["nth root: n/(2n + 1)", "→ 1/2"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Σ (−1)ⁿ/n is…", "s": ["Σ 1/n diverges, so not absolutely", "but alternating with 1/n → 0 decreasing, so it converges"], "hl": false, "u": "", "t": "mc", "c": ["absolutely convergent", "conditionally convergent", "divergent"], "a": 1}, {"q": "If the Ratio Test gives L = 1, the series…", "s": ["L = 1 is inconclusive", "use another test"], "hl": false, "u": "", "t": "mc", "c": ["converges", "diverges", "could do either"], "a": 2}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

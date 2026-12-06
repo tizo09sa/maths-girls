@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.2 Series: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="8.2 Series worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>8.2 Series: step-by-step questions</h1>
+<p>Chapter 8, Series. A series adds up all the terms of a sequence: \(\sum_{n=1}^{\infty} a_n = a_1 + a_2 + a_3 + \dots\) It converges if the running totals (partial sums \(s_n\)) settle on a number.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Geometric series, ratio r:<br>if it&#x27;s less than one in size, you&#x27;ll go far.</p><p class="rx">\(\sum ar^{n-1} = \dfrac{a}{1-r}\) when \(|r|<1\)</p></div><div class="rh"><p class="rl">If the terms don&#x27;t shrink to nought,<br>the series diverges, case is caught.</p><p class="rx">\(\sum \dfrac{n}{n+1}\) diverges, since terms → 1</p></div></section>
+<p><b>Key idea:</b> Two tools come first. A geometric series \(a + ar + ar^2 + \dots\) converges to \(\frac{a}{1-r}\) when \(|r| < 1\), and diverges when \(|r| \ge 1\). The Test for Divergence: if \(\lim a_n \ne 0\), the series diverges. (If \(\lim a_n = 0\), this test tells you nothing.)</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the sum of \(4 + 2 + 1 + \tfrac12 + \dots\)</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle a\)</span><span class="we">=</span><span class="wv">\(\displaystyle 4\)</span><span class="wn">first term</span></div><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{4} = \frac{1}{2}\)</span><span class="wn">divide a term by the one before</span></div><div class="wr full"><span class="wf">\(\displaystyle |r| = \frac12 < 1\), so it converges</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{a}{1-r} = \frac{4}{1-\frac12}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 8\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(8\)</span></p>
+<p class="q"><b>Q2. Does \(\sum_{n=1}^{\infty} 5\left(\tfrac{3}{2}\right)^{n-1}\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{2}\)</span><span class="wn">geometric with a = 5</span></div><div class="wr full"><span class="wf">\(\displaystyle |r| = 1.5 \ge 1\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Diverges</span><span class="wn">terms keep growing</span></div></div>
+<p><span class="ans"><b>Answer:</b> No, it diverges because \(|r| \ge 1\)</span></p>
+<p class="q"><b>Q3. Use the Test for Divergence on \(\sum_{n=1}^{\infty}\dfrac{n^2}{3n^2+1}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \lim_{n\to\infty}\frac{n^2}{3n^2+1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \lim\frac{1}{3+\frac{1}{n^2}}\)</span><span class="wn">divide by n²</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{3} \ne 0\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">The series diverges</span><span class="wn">terms don&#x27;t go to 0</span></div></div>
+<p><span class="ans"><b>Answer:</b> Diverges (terms tend to \(\frac13\), not 0)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the sum of \(\sum_{n=1}^{\infty} \dfrac{2^{n+1}}{5^{n}}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">First term (\(\displaystyle n=1\))</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2^2}{5} = \frac{4}{5}\)</span><span class="wn">put n = 1</span></div><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{2}{5}\)</span><span class="wn">each term is 2/5 of the last</span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4/5}{1-2/5}\)</span><span class="wn">|r| &lt; 1</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4/5}{3/5}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{4}{3}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac43\)</span></p>
+<p class="q"><b>Q5. Write \(0.\overline{27} = 0.272727\dots\) as a fraction.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle 0.\overline{27}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{27}{100}+\frac{27}{100^2}+\frac{27}{100^3}+\dots\)</span><span class="wn">split into pieces</span></div><div class="wr"><span class="wl">\(\displaystyle a\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{27}{100}\), \(\displaystyle r = \frac{1}{100}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{27/100}{1-1/100} = \frac{27/100}{99/100}\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{27}{99}\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{3}{11}\)</span><span class="wn">divide top and bottom by 9</span></div></div>
+<p><span class="ans"><b>Answer:</b> \(\frac{3}{11}\)</span></p>
+<p class="q"><b>Q6. Find the sum of the telescoping series \(\sum_{n=1}^{\infty}\dfrac{1}{n(n+1)}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \frac{1}{n(n+1)}\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{n}-\frac{1}{n+1}\)</span><span class="wn">partial fractions</span></div><div class="wr"><span class="wl">\(\displaystyle s_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left(1-\frac12\right)+\left(\frac12-\frac13\right)+\dots+\left(\frac1n-\frac{1}{n+1}\right)\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle 1-\frac{1}{n+1}\)</span><span class="wn">middle terms cancel</span></div><div class="wr fin"><span class="wl">\(\displaystyle \lim_{n\to\infty}s_n\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(1\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. For which \(x\) does \(\sum_{n=0}^{\infty} (x-2)^n\) converge, and what is its sum?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle r\)</span><span class="we">=</span><span class="wv">\(\displaystyle x-2\)</span><span class="wn">geometric, first term 1</span></div><div class="wr"><span class="wl">\(\displaystyle |x-2|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">condition to converge</span></div><div class="wr"><span class="wl">\(\displaystyle -1 < x-2\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 1 < x\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 3\)</span><span class="wn">add 2</span></div><div class="wr fin"><span class="wl">\(\displaystyle S\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{1}{1-(x-2)} = \frac{1}{3-x}\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Converges for \(1 < x < 3\), sum \(\frac{1}{3-x}\)</span></p>
+<p class="q"><b>Q8. A ball is dropped from 10 m. Each bounce reaches \(\frac{3}{4}\) of the height before. Find the total distance it travels.</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">Down</span><span class="we">=</span><span class="wv">\(\displaystyle 10 + 7.5 + 5.625 + \dots\)</span><span class="wn">first fall, then each fall after a bounce</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{10}{1-\frac34} = 40\)</span><span class="wn"></span></div><div class="wr"><span class="wl">Up</span><span class="we">=</span><span class="wv">\(\displaystyle 7.5 + 5.625 + \dots\)</span><span class="wn">same as down, minus the first drop</span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{7.5}{1-\frac34} = 30\)</span><span class="wn"></span></div><div class="wr fin"><span class="wl">Total</span><span class="we">=</span><span class="wv">\(\displaystyle 40 + 30 = 70\) m</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(70\) m</span></p>
+<p><b>Try it yourself:</b> Find the sum of \(1 - \frac13 + \frac19 - \frac{1}{27} + \dots\) (Answer: \(a = 1\), \(r = -\frac13\), sum \(= \frac{1}{1+1/3} = \frac34\))</p>
+<section class="quiz" id="quiz" data-slug="u8-2"><script type="application/json">[{"q": "Find the sum of 6 + 3 + 1.5 + 0.75 + …", "s": ["a = 6, r = 1/2", "S = 6/(1 − 1/2) = 12"], "hl": false, "u": "", "t": "num", "a": 12.0}, {"q": "Find the sum of Σ (n = 1 to ∞) of (1/3)ⁿ.", "s": ["First term 1/3, r = 1/3", "S = (1/3)/(2/3) = 1/2"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Write 0.444… as a fraction (type it like 4/9).", "s": ["4/10 + 4/100 + …", "a = 0.4, r = 0.1", "S = 0.4/0.9 = 4/9"], "hl": false, "u": "", "t": "num", "a": 0.4444444444444444}, {"q": "Find the sum of Σ (n = 1 to ∞) of 1/((n + 1)(n + 2)).", "s": ["Split: 1/(n + 1) − 1/(n + 2)", "Telescopes: 1/2 − 1/3 + 1/3 − …", "Sum = 1/2"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Which series diverges by the Test for Divergence?", "s": ["Check the limit of each term", "n/(2n + 1) → 1/2, not 0"], "hl": false, "u": "", "t": "mc", "c": ["Σ 1/n²", "Σ n/(2n + 1)", "Σ (1/2)ⁿ"], "a": 1}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>

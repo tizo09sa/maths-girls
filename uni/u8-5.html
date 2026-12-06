@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.5 Power Series: step-by-step questions · Maths Girls University</title>
+<meta name="description" content="8.5 Power Series worked step by step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<script defer src="../vendor/katex/katex.min.js"></script>
+<script defer src="../vendor/katex/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}]})"></script>
+<style>
+article .copybook.uni{grid-auto-rows:minmax(40px,auto)}
+article .copybook.uni .katex{font-size:0.92em}
+article .copybook.uni .fin .wv,article .copybook.uni .fin .wf{line-height:normal;padding:4px 8px}
+article .copybook.uni .wl,article .copybook.uni .wv,article .copybook.uni .wf{padding:4px 0}
+@media (max-width:640px){article .copybook.uni{grid-template-columns:max-content 1.2em max-content;font-size:19px}article .copybook.uni .wn{grid-column:1 / -1;white-space:normal;padding:0 0 4px 8px;font-size:15px}article .copybook.uni .wn:empty{display:none}}
+.unibar{background:#eef4ff;border:2px solid #9db7ea;border-radius:14px;padding:6px 16px;margin:14px 0}
+.chap{margin:22px 0 6px}.chap h2{margin-bottom:4px}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e6e2ef}
+.sec .soon{color:#8a8398;font-size:14px}
+</style>
+</head><body>
+
+<div class="wrap"><a class="back" href="../university.html">← Maths Girls, University calculus</a><article><h1>8.5 Power Series: step-by-step questions</h1>
+<p>Chapter 8, Series. A power series is like an endless polynomial: \(\sum c_n(x-a)^n\). For some \(x\) it converges and for others it doesn't. Your job is to find the radius \(R\) and the interval of convergence.</p>
+<section class="rhymes"><h3>Remember it! 🎵</h3><div class="rh"><p class="rl">Ratio Test with x inside,<br>less than one, and the radius is spied.</p><p class="rx">\(|x-a| < R\)</p></div><div class="rh"><p class="rl">The ends of the interval, don&#x27;t let them be:<br>test each one separately.</p><p class="rx">put \(x = a \pm R\) back into the series</p></div></section>
+<p><b>Key idea:</b> Use the Ratio Test with \(x\) kept in. You get something like \(|x-a|\cdot L\); set it \(< 1\) to get \(|x-a| < R\). The series converges inside, diverges outside, and the two endpoints must be checked one at a time with the earlier tests.</p>
+<h2>Easy</h2>
+<p class="q"><b>Q1. Find the radius of convergence of \(\sum_{n=0}^{\infty}\dfrac{x^n}{3^n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \left|\frac{x^{n+1}}{3^{n+1}}\cdot\frac{3^n}{x^n}\right|\)</span><span class="wn"></span></div><div class="wr"><span class="wl"></span><span class="we">=</span><span class="wv">\(\displaystyle \frac{|x|}{3}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \frac{|x|}{3}\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 1\)</span><span class="wn">Ratio Test needs L &lt; 1</span></div><div class="wr fin"><span class="wl">\(\displaystyle |x|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 3\), so \(\displaystyle R = 3\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(R = 3\)</span></p>
+<p class="q"><b>Q2. Find the radius of convergence of \(\sum_{n=0}^{\infty}\dfrac{x^n}{n!}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{|x|^{n+1}}{(n+1)!}\cdot\frac{n!}{|x|^n} = \frac{|x|}{n+1}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle \lim_{n\to\infty}\frac{|x|}{n+1}\)</span><span class="we">=</span><span class="wv">\(\displaystyle 0 < 1\) for every \(\displaystyle x\)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">\(\displaystyle R = \infty\): converges for all \(\displaystyle x\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(R = \infty\)</span></p>
+<p class="q"><b>Q3. For which \(x\) does \(\sum_{n=0}^{\infty} n!\,x^n\) converge?</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle (n+1)|x|\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">If \(\displaystyle x \ne 0\) this \(\displaystyle \to\infty\), so it diverges</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Only at \(\displaystyle x = 0\) (\(\displaystyle R = 0\))</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> Only \(x = 0\)</span></p>
+<h2>Medium</h2>
+<p class="q"><b>Q4. Find the interval of convergence of \(\sum_{n=1}^{\infty}\dfrac{x^n}{n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n}{n+1}|x| \to |x|\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |x|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 1\), so \(\displaystyle R = 1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = 1\): \(\displaystyle \sum\frac1n\) diverges (harmonic)</span><span class="wn">test right end</span></div><div class="wr full"><span class="wf">\(\displaystyle x = -1\): \(\displaystyle \sum\frac{(-1)^n}{n}\) converges (AST)</span><span class="wn">test left end</span></div><div class="wr fin full"><span class="wf">Interval \(\displaystyle [-1, 1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \([-1, 1)\)</span></p>
+<p class="q"><b>Q5. Find the interval of convergence of \(\sum_{n=1}^{\infty}\dfrac{(x-2)^n}{n^2}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n^2}{(n+1)^2}|x-2| \to |x-2|\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |x-2|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 1\) gives \(\displaystyle 1 < x < 3\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = 3\): \(\displaystyle \sum\frac{1}{n^2}\) converges</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = 1\): \(\displaystyle \sum\frac{(-1)^n}{n^2}\) converges absolutely</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Interval \(\displaystyle [1, 3]\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \([1, 3]\)</span></p>
+<p class="q"><b>Q6. Find the radius of convergence of \(\sum_{n=0}^{\infty}\dfrac{(3x+1)^n}{2^n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{|3x+1|}{2}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |3x+1|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 2\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle 3\left|x+\frac13\right|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 2\)</span><span class="wn">take out the 3</span></div><div class="wr fin"><span class="wl">\(\displaystyle \left|x+\frac13\right|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle \frac23\), so \(\displaystyle R = \frac23\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \(R = \frac23\), centred at \(x = -\frac13\)</span></p>
+<h2>Exam style</h2>
+<p class="q"><b>Q7. Find the interval of convergence of \(\sum_{n=1}^{\infty}\dfrac{(-1)^n (x+1)^n}{n\,4^n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \frac{n}{n+1}\cdot\frac{|x+1|}{4}\to\frac{|x+1|}{4}\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle |x+1|\)</span><span class="we">\(\displaystyle <\)</span><span class="wv">\(\displaystyle 4\) gives \(\displaystyle -5 < x < 3\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = 3\): \(\displaystyle \sum\frac{(-1)^n 4^n}{n 4^n} = \sum\frac{(-1)^n}{n}\) converges (AST)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = -5\): \(\displaystyle \sum\frac{(-1)^n(-4)^n}{n4^n} = \sum\frac{1}{n}\) diverges</span><span class="wn">(−1)ⁿ(−1)ⁿ = 1</span></div><div class="wr fin full"><span class="wf">Interval \(\displaystyle (-5, 3]\), \(\displaystyle R = 4\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \((-5, 3]\)</span></p>
+<p class="q"><b>Q8. Find the interval of convergence of \(\sum_{n=1}^{\infty}\dfrac{x^n}{\sqrt n}\).</b></p>
+<div class="copybook uni" aria-label="Working, as you would write it"><div class="wr"><span class="wl">\(\displaystyle \left|\frac{a_{n+1}}{a_n}\right|\)</span><span class="we">=</span><span class="wv">\(\displaystyle \sqrt{\frac{n}{n+1}}\,|x|\to|x|\)</span><span class="wn"></span></div><div class="wr"><span class="wl">\(\displaystyle R\)</span><span class="we">=</span><span class="wv">\(\displaystyle 1\)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = 1\): \(\displaystyle \sum\frac{1}{\sqrt n}\) diverges (p = ½)</span><span class="wn"></span></div><div class="wr full"><span class="wf">\(\displaystyle x = -1\): \(\displaystyle \sum\frac{(-1)^n}{\sqrt n}\) converges (AST)</span><span class="wn"></span></div><div class="wr fin full"><span class="wf">Interval \(\displaystyle [-1, 1)\)</span><span class="wn"></span></div></div>
+<p><span class="ans"><b>Answer:</b> \([-1, 1)\)</span></p>
+<p><b>Try it yourself:</b> Find the radius of convergence of \(\sum \frac{x^n}{5^n}\). (Answer: \(\frac{|x|}{5} < 1\), so \(R = 5\))</p>
+<section class="quiz" id="quiz" data-slug="u8-5"><script type="application/json">[{"q": "Radius of convergence of Σ xⁿ/2ⁿ?", "s": ["Ratio: |x|/2 < 1", "|x| < 2"], "hl": false, "u": "", "t": "num", "a": 2.0}, {"q": "Radius of convergence of Σ (x − 1)ⁿ/7ⁿ?", "s": ["Ratio: |x − 1|/7 < 1", "R = 7"], "hl": false, "u": "", "t": "num", "a": 7.0}, {"q": "Radius of convergence of Σ n xⁿ?", "s": ["Ratio: (n + 1)/n · |x| → |x|", "|x| < 1"], "hl": false, "u": "", "t": "num", "a": 1.0}, {"q": "Radius of convergence of Σ (2x)ⁿ?", "s": ["Ratio: |2x| < 1", "|x| < 1/2"], "hl": false, "u": "", "t": "num", "a": 0.5}, {"q": "Σ xⁿ/n² converges at x = 1?", "s": ["At x = 1: Σ 1/n², p = 2 > 1"], "hl": false, "u": "", "t": "mc", "c": ["Yes", "No"], "a": 0}]</script></section>
+</article></div>
+<script src="../ask.js" defer></script>
+<script src="../mg.js" defer></script>
+</body></html>
